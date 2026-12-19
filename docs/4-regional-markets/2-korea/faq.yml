@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: korea-market-share
         question:
           en: What is South Korea's search engine market share?
           cn: 韩国搜索引擎的市场份额是多少？
+          de: 'Wie hoch ist der Marktanteil der Suchmaschinen in Südkorea?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en Corea del Sur?'
+          ja: '韓国の検索エンジンの市場シェアはどのくらいですか?'
+          ko: '한국의 검색 엔진 점유율은 어느 정도인가요?'
+          pl: 'Jaki udział w rynku mają wyszukiwarki w Korei Południowej?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca na Coreia do Sul?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa na Coreia do Sul?'
         answer:
           en: |
             It depends on what you count, and the two credible trackers
@@ -39,6 +53,13 @@ data:
             点出引擎落到网站的点击。Naver 把很多韩国问题答在自家页面上，
             所以没有点击被记录。要估机会大小用查询量，要估流量大小用
             引荐量。
+          de: "Das hängt davon ab, was gezählt wird – und die beiden glaubwürdigen Tracker weichen für denselben Markt im selben Jahr um 17 Punkte voneinander ab.\n\n**Suchvolumen (InternetTrend, 2025):** Naver 62,9 %, Google 29,6 %, Bing 3,1 %, Daum 2,9 %.\n\n**Ausgehende Verweise (StatCounter, 2025):** Google 45,8 %, Naver 45,6 %, Bing 5,0 %, Daum 1,2 %, CocCoc 0,9 %.\n\nInternetTrend zählt jede eingegebene Suche; StatCounter zählt nur Klicks, die die Suchmaschine in Richtung einer Website verlassen. Naver beantwortet viele koreanische Fragen direkt auf den eigenen Seiten, sodass kein Klick registriert wird. Nutze die Suchvolumen-Zahl, um das Potenzial abzuschätzen, und die Verweis-Zahl, um den Traffic abzuschätzen."
+          es: "Depende de qué se cuente, y los dos medidores fiables difieren en 17 puntos sobre el mismo mercado en el mismo año.\n\n**Volumen de consultas (InternetTrend, 2025):** Naver 62,9 %, Google 29,6 %, Bing 3,1 %, Daum 2,9 %.\n\n**Referencias salientes (StatCounter, 2025):** Google 45,8 %, Naver 45,6 %, Bing 5,0 %, Daum 1,2 %, CocCoc 0,9 %.\n\nInternetTrend cuenta todas las búsquedas escritas; StatCounter solo cuenta los clics que salen del buscador hacia un sitio web. Naver responde muchas preguntas coreanas en sus propias páginas, por lo que no se registra ningún clic. Usa la cifra de consultas para dimensionar la oportunidad y la de referencias para dimensionar el tráfico."
+          ja: "何を数えるかによって変わります。信頼できる2つの調査会社の数値は、同じ市場・同じ年で17ポイントも食い違っています。\n\n**クエリ数(InternetTrend、2025年):** Naver 62.9%、Google 29.6%、Bing 3.1%、Daum 2.9%。\n\n**外部への参照(StatCounter、2025年):** Google 45.8%、Naver 45.6%、Bing 5.0%、Daum 1.2%、CocCoc 0.9%。\n\nInternetTrendは入力されたすべての検索を数え、StatCounterは検索エンジンからウェブサイトへ遷移したクリックだけを数えます。Naverは韓国語の多くの質問に自社のページ内で答えるため、クリックとして記録されません。市場機会の規模はクエリ数の数値で、トラフィックの規模は参照数の数値で見積もってください。"
+          ko: "무엇을 기준으로 세느냐에 따라 달라지며, 신뢰할 만한 두 조사 기관의 수치도 같은 시장, 같은 해에 17포인트나 차이가 납니다.\n\n**검색 쿼리 수(InternetTrend, 2025):** Naver 62.9%, Google 29.6%, Bing 3.1%, Daum 2.9%.\n\n**외부 유입(StatCounter, 2025):** Google 45.8%, Naver 45.6%, Bing 5.0%, Daum 1.2%, CocCoc 0.9%.\n\nInternetTrend는 입력된 모든 검색을 집계하고, StatCounter는 검색 엔진에서 웹사이트로 이동한 클릭만 집계합니다. Naver는 많은 한국어 질문에 자체 페이지에서 답하기 때문에 클릭이 기록되지 않습니다. 시장 기회의 규모는 쿼리 수치로, 트래픽 규모는 유입 수치로 가늠하세요."
+          pl: "To zależy od tego, co się liczy, a dwa wiarygodne źródła danych różnią się o 17 punktów dla tego samego rynku w tym samym roku.\n\n**Liczba zapytań (InternetTrend, 2025):** Naver 62,9%, Google 29,6%, Bing 3,1%, Daum 2,9%.\n\n**Przejścia na zewnątrz (StatCounter, 2025):** Google 45,8%, Naver 45,6%, Bing 5,0%, Daum 1,2%, CocCoc 0,9%.\n\nInternetTrend liczy każde wpisane wyszukiwanie, a StatCounter tylko kliknięcia, które prowadzą z wyszukiwarki na witrynę. Naver odpowiada na wiele koreańskich pytań na własnych stronach, więc kliknięcie nie jest rejestrowane. Dane o zapytaniach wykorzystaj do oceny potencjału, a dane o przejściach – do oceny ruchu."
+          pt-br: "Depende do que você conta, e os dois medidores confiáveis divergem em 17 pontos sobre o mesmo mercado no mesmo ano.\n\n**Volume de consultas (InternetTrend, 2025):** Naver 62,9%, Google 29,6%, Bing 3,1%, Daum 2,9%.\n\n**Referências de saída (StatCounter, 2025):** Google 45,8%, Naver 45,6%, Bing 5,0%, Daum 1,2%, CocCoc 0,9%.\n\nO InternetTrend conta cada busca digitada; o StatCounter conta apenas os cliques que saem do mecanismo de busca para um site. O Naver responde a muitas perguntas coreanas em suas próprias páginas, então nenhum clique é registrado. Use o número de consultas para dimensionar a oportunidade e o de referências para dimensionar o tráfego."
+          pt-pt: "Depende do que se conta, e os dois medidores credíveis divergem em 17 pontos sobre o mesmo mercado no mesmo ano.\n\n**Volume de pesquisas (InternetTrend, 2025):** Naver 62,9 %, Google 29,6 %, Bing 3,1 %, Daum 2,9 %.\n\n**Referências de saída (StatCounter, 2025):** Google 45,8 %, Naver 45,6 %, Bing 5,0 %, Daum 1,2 %, CocCoc 0,9 %.\n\nO InternetTrend conta todas as pesquisas escritas; o StatCounter conta apenas os cliques que saem do motor de pesquisa para um site. O Naver responde a muitas perguntas coreanas nas suas próprias páginas, pelo que não é registado nenhum clique. Utilize o valor de pesquisas para dimensionar a oportunidade e o de referências para dimensionar o tráfego."
         confidence: 9
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -48,6 +69,13 @@ data:
         question:
           en: Is Google 52.4% and Naver 38.2% in Korea?
           cn: 韩国是 Google 52.4%、Naver 38.2% 吗？
+          de: 'Liegt Google in Korea bei 52,4 % und Naver bei 38,2 %?'
+          es: '¿Google tiene un 52,4 % y Naver un 38,2 % en Corea?'
+          ja: '韓国ではGoogleが52.4%、Naverが38.2%というのは本当ですか?'
+          ko: '한국에서 Google이 52.4%, Naver가 38.2%라는 게 맞나요?'
+          pl: 'Czy w Korei Google ma 52,4%, a Naver 38,2%?'
+          pt-br: 'No mercado coreano, o Google tem 52,4% e o Naver 38,2%?'
+          pt-pt: 'Na Coreia, a Google tem 52,4 % e o Naver 38,2 %?'
         answer:
           en: |
             That pair circulates on blogs and aggregator sites, and it does
@@ -65,6 +93,13 @@ data:
             供参考，两个可信的 2025 读数是：查询量口径 Naver 62.9% /
             Google 29.6%；引荐口径 Google 45.8% / Naver 45.6%。一个不带
             来源、不带日期、不带口径的份额数字，通常是错的。
+          de: "Dieses Zahlenpaar kursiert in Blogs und auf Aggregator-Seiten und stimmt mit keinem der beiden großen Tracker überein – weder in der einen noch in der anderen Richtung, bei keiner Geräteaufteilung. Behandle es als nicht belegt.\n\nZum Vergleich: Die beiden glaubwürdigen Messungen für 2025 lauten Naver 62,9 % / Google 29,6 % beim Suchvolumen sowie Google 45,8 % / Naver 45,6 % bei den ausgehenden Verweisen. Wenn ein Marktanteil ohne Quelle, Datum und Messmethode auftaucht, ist er vermutlich falsch."
+          es: "Ese par de cifras circula en blogs y en sitios agregadores, y no coincide con ninguno de los dos medidores principales, en ningún sentido ni con ninguna división por dispositivo. Trátalo como no verificado.\n\nComo referencia, las dos lecturas fiables de 2025 son Naver 62,9 % / Google 29,6 % en volumen de consultas, y Google 45,8 % / Naver 45,6 % en referencias. Si una cifra de cuota llega sin fuente, fecha ni método de medición, probablemente es errónea."
+          ja: "この組み合わせはブログやアグリゲーターサイトで出回っていますが、主要な2つの調査会社のどちらの数値とも、どちらの方向でも、どのデバイス別集計でも一致しません。未検証の数字として扱ってください。\n\n参考までに、2025年の信頼できる数値は、クエリ数ではNaver 62.9%/Google 29.6%、外部への参照ではGoogle 45.8%/Naver 45.6%です。出典・日付・測定方法のないシェアの数字は、おそらく誤りです。"
+          ko: "이 수치 조합은 블로그와 애그리게이터 사이트에서 돌아다니지만, 두 주요 조사 기관 어느 쪽과도, 어느 방향으로도, 어떤 기기별 집계로도 일치하지 않습니다. 검증되지 않은 수치로 취급하세요.\n\n참고로 2025년의 신뢰할 만한 수치는 검색 쿼리 수 기준 Naver 62.9% / Google 29.6%, 외부 유입 기준 Google 45.8% / Naver 45.6%입니다. 출처, 날짜, 측정 방법이 없는 점유율 수치는 대체로 틀렸다고 보셔도 됩니다."
+          pl: "Ta para liczb krąży po blogach i serwisach agregujących, ale nie zgadza się z żadnym z dwóch głównych źródeł danych – w żadną stronę ani przy żadnym podziale na urządzenia. Traktuj ją jako niezweryfikowaną.\n\nDla porównania: dwa wiarygodne odczyty z 2025 roku to Naver 62,9% / Google 29,6% według liczby zapytań oraz Google 45,8% / Naver 45,6% według przejść na zewnątrz. Jeśli wartość udziału pojawia się bez źródła, daty i metody pomiaru, prawdopodobnie jest błędna."
+          pt-br: "Esse par de números circula em blogs e sites agregadores e não bate com nenhum dos dois principais medidores, em nenhuma direção nem em nenhuma divisão por dispositivo. Trate-o como não verificado.\n\nPara referência, as duas leituras confiáveis de 2025 são Naver 62,9% / Google 29,6% em volume de consultas e Google 45,8% / Naver 45,6% em referências. Se um número de participação chega sem fonte, data e método de medição, provavelmente está errado."
+          pt-pt: "Este par de valores circula em blogues e em sites agregadores e não coincide com nenhum dos dois principais medidores, em nenhum sentido nem com nenhuma divisão por dispositivo. Trate-o como não verificado.\n\nComo referência, as duas leituras credíveis de 2025 são Naver 62,9 % / Google 29,6 % em volume de pesquisas e Google 45,8 % / Naver 45,6 % em referências. Se um valor de quota surge sem fonte, data e método de medição, provavelmente está errado."
         confidence: 8
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -74,6 +109,13 @@ data:
         question:
           en: Which search engine wins on mobile in Korea, and which on desktop?
           cn: 韩国移动端和桌面端分别是谁赢？
+          de: 'Welche Suchmaschine liegt in Korea mobil vorn und welche auf dem Desktop?'
+          es: '¿Qué buscador gana en móvil en Corea y cuál en escritorio?'
+          ja: '韓国で、モバイルとデスクトップではそれぞれどの検索エンジンが優勢ですか?'
+          ko: '한국에서 모바일과 데스크톱 각각 어느 검색 엔진이 앞서나요?'
+          pl: 'Która wyszukiwarka wygrywa w Korei na urządzeniach mobilnych, a która na komputerach?'
+          pt-br: 'Qual mecanismo de busca vence no celular na Coreia e qual vence no desktop?'
+          pt-pt: 'Qual o motor de pesquisa que lidera no telemóvel na Coreia e qual lidera no computador?'
         answer:
           en: |
             Mobile: Naver 60.8%, Google 35.9% (2025 averages). Desktop:
@@ -91,6 +133,13 @@ data:
             也就是说，在韩国 Naver 是移动引擎，Google 是桌面引擎。Daum
             在移动端几乎归零——它是靠老电脑用户习惯活下来的桌面门户。
             只优化 Google 的韩国上线方案，优化的是这个市场里较小的一半。
+          de: "Mobil: Naver 60,8 %, Google 35,9 % (Durchschnitt 2025). Desktop: Google 58,6 %, Naver 26,1 %, Bing 10,8 %, Daum 2,8 %.\n\nIn Korea ist Naver also eine Mobil-Suchmaschine und Google eine Desktop-Suchmaschine. Daum spielt mobil kaum eine Rolle – es ist ein Desktop-Portal, das von alten PC-Gewohnheiten lebt. Wer einen Start in Korea nur auf Google ausrichtet, optimiert für die kleinere Hälfte des Marktes."
+          es: "Móvil: Naver 60,8 %, Google 35,9 % (promedios de 2025). Escritorio: Google 58,6 %, Naver 26,1 %, Bing 10,8 %, Daum 2,8 %.\n\nAsí, en Corea Naver es un buscador móvil y Google es un buscador de escritorio. Daum apenas cuenta en móvil: es un portal de escritorio que sobrevive por los hábitos de los PC antiguos. Un lanzamiento en Corea que solo optimiza para Google está optimizando para la mitad más pequeña del mercado."
+          ja: "モバイル:Naver 60.8%、Google 35.9%(2025年平均)。デスクトップ:Google 58.6%、Naver 26.1%、Bing 10.8%、Daum 2.8%。\n\nつまり韓国では、Naverはモバイルの検索エンジン、Googleはデスクトップの検索エンジンです。Daumはモバイルではほとんど存在感がなく、昔のPCの習慣で生き残っているデスクトップ向けポータルです。Googleだけに最適化して韓国で展開するのは、市場の小さいほうの半分に向けて最適化していることになります。"
+          ko: "모바일: Naver 60.8%, Google 35.9%(2025년 평균). 데스크톱: Google 58.6%, Naver 26.1%, Bing 10.8%, Daum 2.8%.\n\n즉 한국에서 Naver는 모바일 검색 엔진이고 Google은 데스크톱 검색 엔진입니다. Daum은 모바일에서 거의 존재감이 없으며, 예전 PC 습관에 기대어 살아남은 데스크톱 포털입니다. Google에만 맞춰 한국에 진출하면 시장의 작은 쪽 절반만 보고 최적화하는 셈입니다."
+          pl: "Urządzenia mobilne: Naver 60,8%, Google 35,9% (średnie z 2025 roku). Komputery: Google 58,6%, Naver 26,1%, Bing 10,8%, Daum 2,8%.\n\nW Korei Naver jest więc wyszukiwarką mobilną, a Google – wyszukiwarką na komputery. Daum prawie nie jest widoczny na urządzeniach mobilnych – to portal komputerowy, który przetrwał dzięki starym nawykom użytkowników PC. Start w Korei zoptymalizowany wyłącznie pod Google oznacza optymalizację pod mniejszą połowę rynku."
+          pt-br: "Celular: Naver 60,8%, Google 35,9% (médias de 2025). Desktop: Google 58,6%, Naver 26,1%, Bing 10,8%, Daum 2,8%.\n\nOu seja, na Coreia o Naver é um mecanismo de busca para celular e o Google é um mecanismo para desktop. O Daum mal aparece no celular: é um portal de desktop que sobrevive de hábitos antigos de PC. Um lançamento na Coreia que otimiza só para o Google está otimizando para a metade menor do mercado."
+          pt-pt: "Telemóvel: Naver 60,8 %, Google 35,9 % (médias de 2025). Computador: Google 58,6 %, Naver 26,1 %, Bing 10,8 %, Daum 2,8 %.\n\nOu seja, na Coreia o Naver é um motor de pesquisa para telemóvel e a Google é um motor para computador. O Daum mal se nota no telemóvel: é um portal para computador que sobrevive de hábitos antigos de PC. Um lançamento na Coreia que otimiza apenas para a Google está a otimizar para a metade mais pequena do mercado."
         confidence: 9
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -100,6 +149,13 @@ data:
         question:
           en: How does Naver rank things, and what are C-Rank and D.I.A.?
           cn: Naver 怎么排序？C-Rank 和 D.I.A. 是什么？
+          de: 'Wie rankt Naver Inhalte und was sind C-Rank und D.I.A.?'
+          es: '¿Cómo posiciona Naver los contenidos y qué son C-Rank y D.I.A.?'
+          ja: 'Naverはどのように順位を決めていますか?C-RankとD.I.A.とは何ですか?'
+          ko: 'Naver는 어떻게 순위를 정하며, C-Rank와 D.I.A.는 무엇인가요?'
+          pl: 'Jak Naver ustala pozycje i czym są C-Rank oraz D.I.A.?'
+          pt-br: 'Como o Naver ranqueia o conteúdo e o que são C-Rank e D.I.A.?'
+          pt-pt: 'Como é que o Naver classifica o conteúdo e o que são C-Rank e D.I.A.?'
         answer:
           en: |
             Naver assembles its result page from its own verticals rather
@@ -126,6 +182,13 @@ data:
             Naver 自己的团队把这称作 폐쇄형 생태계（封闭生态）：这里很大
             一部分内容 Google 根本爬不到，所以在这些垂类里缺席是永久性
             损失，而不是排名惩罚。
+          de: "Naver stellt seine Ergebnisseite aus eigenen Verticals zusammen, statt eine einzelne Linkliste auszugeben: VIEW (Blog- und Café-Ergebnisse), Knowledge iN (Q&A), Naver Blog, Naver Cafe, Naver Place, Shopping und News.\n\n**C-Rank** bewertet die Autorität eines Blogs und wie stark er auf sein Thema fokussiert ist. **D.I.A.** bewertet einen einzelnen Inhalt – Relevanz, Verweildauer, Kommentare und Shares.\n\nNavers eigenes Team nennt das Ergebnis ein geschlossenes Ökosystem (폐쇄형 생태계): Ein großer Teil dieser Inhalte kann von Google gar nicht gecrawlt werden, sodass die Abwesenheit in diesen Verticals ein dauerhafter Verlust ist und keine Ranking-Strafe."
+          es: "Naver arma su página de resultados a partir de sus propias verticales en lugar de devolver una única lista de enlaces: VIEW (resultados de blogs y cafés), Knowledge iN (preguntas y respuestas), Naver Blog, Naver Cafe, Naver Place, Shopping y News.\n\n**C-Rank** puntúa la autoridad de un blog y lo enfocado que está en su temática. **D.I.A.** puntúa un contenido individual: relevancia, tiempo de permanencia, comentarios y veces que se comparte.\n\nEl propio equipo de Naver llama al resultado un ecosistema cerrado (폐쇄형 생태계): gran parte de este contenido no puede ser rastreado por Google en absoluto, así que no aparecer en esas verticales es una pérdida permanente y no una penalización de posicionamiento."
+          ja: "Naverは、リンクを1つのリストで返すのではなく、自社のバーティカルから検索結果ページを組み立てます。VIEW(ブログとカフェの結果)、知識iN(Q&A)、Naverブログ、Naverカフェ、Naverプレイス、ショッピング、ニュースなどです。\n\n**C-Rank**は、ブログの権威性と、そのブログがトピックにどれだけ絞られているかを評価します。**D.I.A.**は、個々のコンテンツを評価します。評価の観点は、関連性、滞在時間、コメント、シェアです。\n\nNaver自身のチームはこの結果を閉鎖型のエコシステム(폐쇄형 생태계)と呼んでいます。こうしたコンテンツの多くはGoogleにはまったくクロールできないため、これらのバーティカルに存在しないことは、ランキング上のペナルティではなく恒久的な損失になります。"
+          ko: "Naver는 링크 목록 하나를 반환하는 대신 자체 버티컬로 검색 결과 페이지를 구성합니다. VIEW(블로그 + 카페 결과), 지식iN Q&A, 네이버 블로그, 네이버 카페, 네이버 플레이스, 쇼핑, 뉴스가 그것입니다.\n\n**C-Rank**는 블로그의 권위도와 주제에 얼마나 집중하는지를 평가합니다. **D.I.A.**는 개별 콘텐츠를 평가하며, 관련성, 체류 시간, 댓글, 공유 등을 봅니다.\n\nNaver 팀은 이 결과를 폐쇄형 생태계라고 부릅니다. 이런 콘텐츠의 상당수는 Google이 크롤링할 수 없으므로, 해당 버티컬에 없다는 것은 순위 페널티가 아니라 영구적인 손실입니다."
+          pl: "Naver buduje stronę wyników z własnych wertykałów, zamiast zwracać jedną listę linków: VIEW (wyniki z blogów i kawiarni), Knowledge iN (pytania i odpowiedzi), Naver Blog, Naver Cafe, Naver Place, Shopping i News.\n\n**C-Rank** ocenia autorytet bloga i to, jak bardzo jest skupiony na swoim temacie. **D.I.A.** ocenia pojedynczą treść – trafność, czas spędzony na stronie, komentarze i udostępnienia.\n\nZespół Navera nazywa ten rezultat zamkniętym ekosystemem (폐쇄형 생태계): duża część tych treści w ogóle nie może być crawlowana przez Google, więc brak w tych wertykałach to trwała strata, a nie kara rankingowa."
+          pt-br: "O Naver monta sua página de resultados a partir de verticais próprias, em vez de devolver uma única lista de links: VIEW (resultados de blogs e cafés), Knowledge iN (perguntas e respostas), Naver Blog, Naver Cafe, Naver Place, Shopping e News.\n\n**C-Rank** avalia a autoridade de um blog e o quanto ele é focado no tema. **D.I.A.** avalia um conteúdo individual: relevância, tempo de permanência, comentários e compartilhamentos.\n\nA própria equipe do Naver chama o resultado de ecossistema fechado (폐쇄형 생태계): boa parte desse conteúdo não pode ser rastreada pelo Google, então estar ausente dessas verticais é uma perda permanente, e não uma penalidade de ranqueamento."
+          pt-pt: "O Naver monta a sua página de resultados a partir de verticais próprias, em vez de devolver uma única lista de ligações: VIEW (resultados de blogues e cafés), Knowledge iN (perguntas e respostas), Naver Blog, Naver Cafe, Naver Place, Shopping e News.\n\n**C-Rank** avalia a autoridade de um blogue e o quão focado está no seu tema. **D.I.A.** avalia um conteúdo individual: relevância, tempo de permanência, comentários e partilhas.\n\nA própria equipa do Naver chama ao resultado um ecossistema fechado (폐쇄형 생태계): grande parte deste conteúdo não pode ser rastreada pela Google, pelo que estar ausente destas verticais é uma perda permanente e não uma penalização de classificação."
         confidence: 9
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -135,6 +198,13 @@ data:
         question:
           en: What is Naver Search Advisor, and does it replace Google Search Console?
           cn: Naver Search Advisor 是什么？能替代 Google Search Console 吗？
+          de: 'Was ist Naver Search Advisor und ersetzt er die Google Search Console?'
+          es: '¿Qué es Naver Search Advisor y reemplaza a Google Search Console?'
+          ja: 'Naver Search Advisorとは何ですか?Google Search Consoleの代わりになりますか?'
+          ko: 'Naver Search Advisor란 무엇이며 Google Search Console을 대체하나요?'
+          pl: 'Czym jest Naver Search Advisor i czy zastępuje Google Search Console?'
+          pt-br: 'O que é o Naver Search Advisor e ele substitui o Google Search Console?'
+          pt-pt: 'O que é o Naver Search Advisor e substitui o Google Search Console?'
         answer:
           en: |
             It is Naver's webmaster tool — the closest thing Korea has to
@@ -155,6 +225,13 @@ data:
             但它不能替代 Search Console：它只管 Naver 的外部网页这一层，
             完全不告诉你品牌是否出现在 Naver 自家的产品里——博客、Cafe、
             Place、Shopping，而韩国大量真实曝光恰恰在那里。
+          de: "Es ist das Webmaster-Tool von Naver – das, was der Google Search Console in Korea am nächsten kommt. Es bietet Inhaberverifizierung, Crawling- und Indexierungsberichte, URL-spezifische Prüfung mit Neuindexierungsanfragen sowie ein Tool zur Website-Prüfung und SEO-Grundlagen.\n\nEs ersetzt die Search Console nicht: Es steuert nur die Ebene des externen Webs bei Naver. Es sagt nichts darüber aus, ob deine Marke in Navers eigenen Produkten – Blog, Cafe, Place, Shopping – präsent ist, und genau dort findet ein Großteil der koreanischen Sichtbarkeit tatsächlich statt."
+          es: "Es la herramienta para webmasters de Naver: lo más parecido a Google Search Console que hay en Corea. Ofrece verificación de propiedad, informes de rastreo e indexación, inspección a nivel de URL y solicitudes de reindexación, además de una herramienta de revisión del sitio y nociones básicas de SEO.\n\nNo reemplaza a Search Console: solo gobierna la capa de la web externa de Naver. No dice nada sobre si tu marca está presente dentro de los productos propios de Naver (Blog, Cafe, Place, Shopping), que es donde se concentra buena parte de la visibilidad en Corea."
+          ja: "Naverのウェブマスター向けツールで、韓国におけるGoogle Search Consoleに最も近い存在です。所有権の確認、クロールとインデックスのレポート、URL単位の検査と再インデックスのリクエストに加え、サイトチェックツールやSEOの基礎情報も提供されます。\n\nSearch Consoleの代わりにはなりません。管理できるのはNaverの外部ウェブの層だけです。ブログ、カフェ、プレイス、ショッピングといったNaver自身のサービスの中でブランドが表示されているかどうかはわかりません。韓国での露出の多くは、実はそこにあります。"
+          ko: "Naver의 웹마스터 도구로, 한국에서 Google Search Console에 가장 가까운 서비스입니다. 소유권 인증, 크롤링 및 색인 보고서, URL 단위 검사와 재색인 요청, 그리고 사이트 점검 도구와 SEO 기초 가이드를 제공합니다.\n\nSearch Console을 대체하지는 않습니다. Naver의 외부 웹 영역만 다루기 때문입니다. 블로그, 카페, 플레이스, 쇼핑 같은 Naver 자체 서비스 안에서 브랜드가 노출되는지는 알려주지 않으며, 한국에서의 가시성은 상당 부분 바로 그곳에서 만들어집니다."
+          pl: "To narzędzie dla webmasterów od Navera – najbliższy odpowiednik Google Search Console w Korei. Oferuje weryfikację własności, raporty o crawlowaniu i indeksowaniu, inspekcję na poziomie adresu URL z prośbami o ponowne zaindeksowanie, a także narzędzie do kontroli witryny i podstawy SEO.\n\nNie zastępuje Search Console: obejmuje tylko warstwę zewnętrznego internetu w Naverze. Nie mówi nic o tym, czy Twoja marka jest obecna w produktach samego Navera – Blog, Cafe, Place, Shopping – a to właśnie tam toczy się duża część koreańskiej widoczności."
+          pt-br: "É a ferramenta para webmasters do Naver, o que a Coreia tem de mais próximo do Google Search Console. Oferece verificação de propriedade, relatórios de rastreamento e indexação, inspeção no nível de URL e pedidos de reindexação, além de uma ferramenta de verificação do site e noções básicas de SEO.\n\nEla não substitui o Search Console: governa apenas a camada da web externa do Naver. Não diz nada sobre a presença da sua marca dentro dos produtos do próprio Naver (Blog, Cafe, Place, Shopping), que é onde grande parte da visibilidade coreana de fato acontece."
+          pt-pt: "É a ferramenta para webmasters do Naver, o que a Coreia tem de mais próximo do Google Search Console. Oferece verificação de propriedade, relatórios de rastreio e indexação, inspeção ao nível do URL e pedidos de reindexação, além de uma ferramenta de verificação do site e noções básicas de SEO.\n\nNão substitui o Search Console: governa apenas a camada da web externa do Naver. Não diz nada sobre a presença da sua marca nos produtos do próprio Naver (Blog, Cafe, Place, Shopping), que é onde grande parte da visibilidade coreana realmente acontece."
         confidence: 9
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -164,6 +241,13 @@ data:
         question:
           en: What happened to Daum, and does it still matter in Korea?
           cn: Daum 现在怎么样了？在韩国还重要吗？
+          de: 'Was ist aus Daum geworden und spielt es in Korea noch eine Rolle?'
+          es: '¿Qué pasó con Daum y sigue importando en Corea?'
+          ja: 'Daumはどうなりましたか?韓国で今も重要ですか?'
+          ko: 'Daum은 어떻게 되었고, 한국에서 아직도 중요한가요?'
+          pl: 'Co stało się z Daum i czy nadal ma znaczenie w Korei?'
+          pt-br: 'O que aconteceu com o Daum e ele ainda importa na Coreia?'
+          pt-pt: 'O que aconteceu ao Daum e ainda é relevante na Coreia?'
         answer:
           en: |
             Daum was Korea's first portal and once its largest search
@@ -187,6 +271,13 @@ data:
             活下来的是在 KakaoTalk 里的位置，而不是搜索框——在聊天里敲
             `#` 会返回 Daum 结果，而 KakaoTalk 在韩国渗透率 90%–98%。
             把它当分发渠道，而不是要优化的搜索引擎。
+          de: "Daum war Koreas erstes Portal und einst die größte Suchmaschine des Landes. Kakao übernahm es 2014 und integrierte es in KakaoTalk; sein Anteil sank von grob 20–30 % um die Fusion herum auf heute 1–3 %, und Bing überholte es im Juli 2024. Kakao gliederte Daum im Dezember 2025 als AXZ aus; Upstage übernahm es am 7. Mai 2026 und benannte es im Juli 2026 in Daum Corporation um.\n\nÜbrig ist nicht das Suchfeld, sondern die Platzierung innerhalb von KakaoTalk, das in Korea eine Verbreitung von 90–98 % erreicht – wer in einem Chat `#` eintippt, bekommt Daum-Ergebnisse. Betrachte KakaoTalk als Vertriebskanal, nicht als Suchmaschine, für die du optimierst."
+          es: "Daum fue el primer portal de Corea y llegó a ser su mayor buscador. Kakao lo adquirió en 2014 y lo integró en KakaoTalk; su cuota cayó de aproximadamente el 20–30 % en torno a la fusión al 1–3 % actual, y Bing lo superó en julio de 2024. Kakao escindió Daum como AXZ en diciembre de 2025; Upstage lo adquirió el 7 de mayo de 2026 y lo rebautizó como Daum Corporation en julio de 2026.\n\nLo que sobrevive no es el cuadro de búsqueda, sino su ubicación dentro de KakaoTalk, que alcanza una penetración del 90–98 % en Corea: al escribir `#` en un chat se obtienen resultados de Daum. Trata KakaoTalk como un canal de distribución, no como un buscador para el que optimizar."
+          ja: "Daumは韓国初のポータルで、かつては国内最大の検索エンジンでした。Kakaoが2014年に買収してKakaoTalkに統合し、シェアは統合前後の約20〜30%から現在の1〜3%に低下、2024年7月にはBingに抜かれました。Kakaoは2025年12月にDaumをAXZとして分社化し、Upstageが2026年5月7日に買収して、2026年7月にDaum Corporationへ社名変更しました。\n\n現在も残っているのは検索ボックスそのものではなく、KakaoTalk内の配置です。KakaoTalkの韓国での普及率は90〜98%で、チャットで `#` を入力するとDaumの検索結果が表示されます。KakaoTalkは最適化する検索エンジンではなく、配信チャネルとして捉えてください。"
+          ko: "Daum은 한국 최초의 포털이자 한때 국내 최대 검색 엔진이었습니다. Kakao가 2014년에 인수해 KakaoTalk에 통합했고, 점유율은 합병 무렵 약 20~30%에서 현재 1~3%로 떨어졌으며, 2024년 7월에는 Bing에 추월당했습니다. Kakao는 2025년 12월 Daum을 AXZ로 분사했고, Upstage가 2026년 5월 7일 인수해 2026년 7월 Daum Corporation으로 사명을 변경했습니다.\n\n지금 남아 있는 것은 검색창이 아니라 KakaoTalk 안의 노출 위치입니다. KakaoTalk은 한국에서 90~98%의 보급률을 보이며, 채팅창에 `#`을 입력하면 Daum 검색 결과가 나옵니다. KakaoTalk은 최적화할 검색 엔진이 아니라 유통 채널로 보세요."
+          pl: "Daum był pierwszym koreańskim portalem i niegdyś największą wyszukiwarką w kraju. Kakao przejęło go w 2014 roku i włączyło do KakaoTalk; jego udział spadł z około 20–30% w okresie fuzji do 1–3% obecnie, a Bing wyprzedził go w lipcu 2024 roku. Kakao wydzieliło Daum jako AXZ w grudniu 2025 roku; Upstage przejął go 7 maja 2026 roku i w lipcu 2026 roku zmienił nazwę na Daum Corporation.\n\nPrzetrwało nie pole wyszukiwania, lecz miejsce w KakaoTalk, które w Korei ma 90–98% penetracji – wpisanie `#` w czacie zwraca wyniki z Daum. Traktuj KakaoTalk jako kanał dystrybucji, a nie wyszukiwarkę, pod którą się optymalizuje."
+          pt-br: "O Daum foi o primeiro portal da Coreia e já foi seu maior mecanismo de busca. O Kakao o adquiriu em 2014 e o integrou ao KakaoTalk; sua participação caiu de cerca de 20–30% na época da fusão para 1–3% hoje, e o Bing o ultrapassou em julho de 2024. O Kakao desmembrou o Daum como AXZ em dezembro de 2025; a Upstage o adquiriu em 7 de maio de 2026 e o renomeou como Daum Corporation em julho de 2026.\n\nO que sobrevive não é a caixa de busca, mas o posicionamento dentro do KakaoTalk, que tem penetração de 90–98% na Coreia: digitar `#` em uma conversa retorna resultados do Daum. Trate o KakaoTalk como um canal de distribuição, não como um mecanismo de busca para otimizar."
+          pt-pt: "O Daum foi o primeiro portal da Coreia e chegou a ser o seu maior motor de pesquisa. A Kakao adquiriu-o em 2014 e integrou-o no KakaoTalk; a sua quota caiu de cerca de 20–30 % na altura da fusão para 1–3 % atualmente, e o Bing ultrapassou-o em julho de 2024. A Kakao autonomizou o Daum como AXZ em dezembro de 2025; a Upstage adquiriu-o a 7 de maio de 2026 e mudou-lhe o nome para Daum Corporation em julho de 2026.\n\nO que sobrevive não é a caixa de pesquisa, mas a colocação dentro do KakaoTalk, que tem 90–98 % de penetração na Coreia: escrever `#` numa conversa devolve resultados do Daum. Trate o KakaoTalk como um canal de distribuição, não como um motor de pesquisa para otimizar."
         confidence: 9
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -196,6 +287,13 @@ data:
         question:
           en: I am launching in Korea. What is the priority order?
           cn: 我要在韩国上线，先后顺序该怎么排？
+          de: 'Ich starte in Korea. Was ist die Prioritätenfolge?'
+          es: 'Voy a lanzar en Corea. ¿Cuál es el orden de prioridad?'
+          ja: '韓国で展開する予定です。優先順位はどうなりますか?'
+          ko: '한국에 진출하려고 합니다. 우선순위는 어떻게 되나요?'
+          pl: 'Wchodzę na rynek koreański. Jaka jest kolejność priorytetów?'
+          pt-br: 'Vou lançar na Coreia. Qual é a ordem de prioridade?'
+          pt-pt: 'Vou lançar na Coreia. Qual é a ordem de prioridade?'
         answer:
           en: |
             Google first, always — it is still roughly half of outbound
@@ -218,6 +316,13 @@ data:
 
             两个提醒：韩国查询是句子，按本地人的问法来写；Naver 上来自
             韩国站点的链接，价值远高于同样的国际链接。
+          de: "Immer zuerst Google – es macht in Korea immer noch rund die Hälfte des ausgehenden Such-Traffics aus. Dann Bing: Mit 5 % kostet die Abdeckung über Bing Webmaster Tools und IndexNow fast nichts extra. Danach verifizierst du dich im Naver Search Advisor. Erst dann baust du innerhalb von Navers eigenen Verticals auf: Blog für Reichweite mit Inhalten, Place für lokale Präsenz, Shopping für den Handel, Knowledge iN dort, wo du wirklich Experten zum Antworten hast.\n\nZwei Warnungen: Koreanische Suchanfragen sind ganze Sätze, also schreibe so, wie ein Einheimischer fragt; und ein Link von einer koreanischen Website ist bei Naver deutlich mehr wert als derselbe Link aus dem Ausland."
+          es: "Google primero, siempre: sigue siendo aproximadamente la mitad del tráfico de búsqueda saliente en Corea. Luego añade Bing, que con un 5 % casi no cuesta nada cubrir con Bing Webmaster Tools e IndexNow. Después verifica el sitio en Naver Search Advisor. Solo entonces construye dentro de las verticales de Naver: Blog para alcance de contenido, Place para presencia local, Shopping para comercio, Knowledge iN donde de verdad tengas expertos que respondan.\n\nDos advertencias: las consultas en coreano son frases, así que escribe como pregunta un local; y un enlace desde un sitio coreano vale mucho más en Naver que el mismo enlace desde el extranjero."
+          ja: "まずは何があってもGoogleです。韓国でも外部への検索トラフィックの約半分を占めています。次にBingを追加します。シェアは5%ですが、Bing Webmaster ToolsとIndexNowでほぼ追加コストなしでカバーできます。その後、Naver Search Advisorで所有権を確認します。Naver自身のバーティカルでの展開はそのあとです。コンテンツのリーチにはブログ、ローカルでの存在感にはプレイス、コマースにはショッピング、回答できる専門家が本当にいる場合は知識iNを使います。\n\n注意点が2つあります。韓国語の検索クエリは文章なので、現地の人が尋ねるように書くこと。そして、韓国のサイトからのリンクは、海外からの同じリンクよりもNaverでははるかに価値が高いことです。"
+          ko: "무엇보다 Google이 먼저입니다. 한국에서도 외부 검색 트래픽의 약 절반을 차지합니다. 그다음 Bing을 추가하세요. 점유율이 5%라 Bing Webmaster Tools와 IndexNow로 거의 추가 비용 없이 대응할 수 있습니다. 이어서 Naver Search Advisor에서 사이트를 인증하세요. Naver 자체 버티컬에 진출하는 것은 그다음입니다. 콘텐츠 도달에는 블로그, 지역 노출에는 플레이스, 커머스에는 쇼핑, 답변할 전문가가 실제로 있다면 지식iN을 활용하세요.\n\n주의할 점이 두 가지 있습니다. 한국어 검색어는 문장이므로 현지인이 묻는 방식으로 작성하세요. 그리고 한국 사이트에서 온 링크는 같은 링크라도 해외에서 온 것보다 Naver에서 훨씬 더 높은 가치를 가집니다."
+          pl: "Zawsze najpierw Google – w Korei nadal odpowiada za mniej więcej połowę ruchu z wyszukiwarek. Potem dodaj Bing, którego pokrycie przy 5% udziału kosztuje prawie nic dzięki Bing Webmaster Tools i IndexNow. Następnie zweryfikuj witrynę w Naver Search Advisor. Dopiero potem buduj obecność w wertykałach Navera: Blog dla zasięgu treści, Place dla obecności lokalnej, Shopping dla handlu, Knowledge iN tam, gdzie naprawdę masz ekspertów do udzielania odpowiedzi.\n\nDwa zastrzeżenia: koreańskie zapytania to pełne zdania, więc pisz tak, jak pytają miejscowi; a link z koreańskiej witryny jest w Naverze wart znacznie więcej niż ten sam link z zagranicy."
+          pt-br: "Google primeiro, sempre: ele ainda é cerca de metade do tráfego de busca de saída na Coreia. Depois adicione o Bing, que, com 5%, quase não custa nada a mais para cobrir via Bing Webmaster Tools e IndexNow. Em seguida, verifique o site no Naver Search Advisor. Só então construa dentro das verticais do próprio Naver: Blog para alcance de conteúdo, Place para presença local, Shopping para comércio, Knowledge iN onde você realmente tiver especialistas para responder.\n\nDois cuidados: as consultas em coreano são frases, então escreva como um local pergunta; e um link de um site coreano vale muito mais no Naver do que o mesmo link vindo do exterior."
+          pt-pt: "Google primeiro, sempre: continua a representar cerca de metade do tráfego de pesquisa de saída na Coreia. Depois adicione o Bing, que, com 5 %, quase não custa nada a mais para cobrir através do Bing Webmaster Tools e do IndexNow. A seguir, verifique o site no Naver Search Advisor. Só então construa dentro das verticais do próprio Naver: Blog para alcance de conteúdo, Place para presença local, Shopping para comércio, Knowledge iN onde realmente tenha especialistas para responder.\n\nDois cuidados: as pesquisas em coreano são frases, por isso escreva como um local pergunta; e uma ligação de um site coreano vale muito mais no Naver do que a mesma ligação vinda do estrangeiro."
         confidence: 8
         reference:
           - docs/4-regional-markets/2-korea/en.md
@@ -227,6 +332,13 @@ data:
         question:
           en: Where does Google still beat Naver in Korea?
           cn: 在韩国，Google 在哪些地方仍然赢过 Naver？
+          de: 'Wo schlägt Google Naver in Korea weiterhin?'
+          es: '¿Dónde sigue Google superando a Naver en Corea?'
+          ja: '韓国で、GoogleがNaverを今も上回っているのはどの分野ですか?'
+          ko: '한국에서 Google이 여전히 Naver를 앞서는 분야는 어디인가요?'
+          pl: 'W jakich obszarach Google nadal wygrywa z Naverem w Korei?'
+          pt-br: 'Em que o Google ainda supera o Naver na Coreia?'
+          pt-pt: 'Onde é que a Google ainda supera o Naver na Coreia?'
         answer:
           en: |
             Clearly, in predictable places: developer and technical
@@ -245,6 +357,13 @@ data:
 
             它在韩国本地购物上最弱，约 18%。可行的分工是：英文、技术、
             学术、视频搜索归 Google；韩语、本地、消费与购物搜索归 Naver。
+          de: "Eindeutig, und zwar an vorhersehbaren Stellen: bei Entwickler- und technischen Suchanfragen (~95 %), englischen und globalen Inhalten (~88 %), Video (~98 %), akademischer Suche (~78 %) und Suchanfragen zu B2B-SaaS-Bewertungen (~70 %).\n\nAm schwächsten ist Google beim koreanischen lokalen Handel, mit rund 18 %. Die praktikable Aufteilung lautet: Englische, technische, akademische und Video-Suche bleibt bei Google; koreanischsprachige, lokale, Verbraucher- und Handelssuche gehört Naver."
+          es: "Con claridad, y en lugares predecibles: consultas de desarrolladores y técnicas (~95 %), contenido en inglés y global (~88 %), vídeo (~98 %), búsqueda académica (~78 %) y consultas de reseñas de SaaS B2B (~70 %).\n\nEs más débil en el comercio local coreano, con aproximadamente un 18 %. El reparto viable es este: la búsqueda en inglés, técnica, académica y de vídeo sigue siendo de Google; la búsqueda en coreano, local, de consumo y de comercio es de Naver."
+          ja: "はっきりと、予想どおりの分野で上回っています。開発者向け・技術系クエリ(約95%)、英語・グローバルコンテンツ(約88%)、動画(約98%)、学術検索(約78%)、B2B SaaSのレビュー系クエリ(約70%)です。\n\n最も弱いのは韓国のローカルコマースで、約18%にとどまります。現実的な棲み分けは次のとおりです。英語、技術、学術、動画の検索はGoogleのもの。韓国語、ローカル、コンシューマー、コマースの検索はNaverのものです。"
+          ko: "예상 가능한 분야에서 분명하게 앞섭니다. 개발자 및 기술 검색어(약 95%), 영어 및 글로벌 콘텐츠(약 88%), 동영상(약 98%), 학술 검색(약 78%), B2B SaaS 리뷰 검색어(약 70%)입니다.\n\n가장 약한 분야는 한국 지역 커머스로 약 18% 수준입니다. 현실적인 역할 분담은 이렇습니다. 영어, 기술, 학술, 동영상 검색은 Google 몫이고, 한국어, 지역, 소비자, 커머스 검색은 Naver 몫입니다."
+          pl: "Wyraźnie, i to w przewidywalnych miejscach: w zapytaniach deweloperskich i technicznych (~95%), treściach anglojęzycznych i globalnych (~88%), wideo (~98%), wyszukiwaniu akademickim (~78%) oraz zapytaniach o opinie o oprogramowaniu SaaS dla firm (B2B) (~70%).\n\nNajsłabszy jest w koreańskim handlu lokalnym, na poziomie około 18%. Praktyczny podział wygląda tak: wyszukiwanie anglojęzyczne, techniczne, akademickie i wideo zostaje po stronie Google; wyszukiwanie koreańskojęzyczne, lokalne, konsumenckie i zakupowe należy do Navera."
+          pt-br: "Com clareza, e em lugares previsíveis: consultas de desenvolvedores e técnicas (~95%), conteúdo em inglês e global (~88%), vídeo (~98%), busca acadêmica (~78%) e consultas de avaliações de SaaS B2B (~70%).\n\nEle é mais fraco no comércio local coreano, com cerca de 18%. A divisão viável é esta: busca em inglês, técnica, acadêmica e de vídeo continua com o Google; busca em coreano, local, de consumo e de comércio é do Naver."
+          pt-pt: "Claramente, e em locais previsíveis: pesquisas de programadores e técnicas (~95 %), conteúdo em inglês e global (~88 %), vídeo (~98 %), pesquisa académica (~78 %) e pesquisas de avaliações de SaaS B2B (~70 %).\n\nÉ mais fraca no comércio local coreano, com cerca de 18 %. A divisão viável é esta: a pesquisa em inglês, técnica, académica e de vídeo continua a ser da Google; a pesquisa em coreano, local, de consumo e de comércio é do Naver."
         confidence: 8
         reference:
           - docs/4-regional-markets/2-korea/en.md

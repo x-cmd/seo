@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: what-is-sogou
         question:
           en: What is Sogou?
           cn: 什么是搜狗？
+          de: 'Was ist Sogou?'
+          es: '¿Qué es Sogou?'
+          ja: 'Sogouとは何ですか?'
+          ko: 'Sogou란 무엇인가요?'
+          pl: 'Czym jest Sogou?'
+          pt-br: 'O que é o Sogou?'
+          pt-pt: 'O que é o Sogou?'
         answer:
           en: A Tencent-backed Chinese search engine (搜狗). Deep integration with WeChat 公众号 and QQ.com. Operates Sogou Search Console at zhanzhang.sogou.com.
           cn: 腾讯系中文搜索引擎。与微信公众号、QQ.com 深度集成。运营搜狗站长平台（zhanzhang.sogou.com）。
+          de: 'Eine chinesische Suchmaschine mit Tencent im Rücken. Sie ist tief in WeChat Official Accounts (gōngzhònghào) und QQ.com integriert und betreibt die Sogou Search Console unter zhanzhang.sogou.com.'
+          es: 'Un buscador chino respaldado por Tencent. Está profundamente integrado con las cuentas oficiales de WeChat (gōngzhònghào) y con QQ.com. Opera Sogou Search Console en zhanzhang.sogou.com.'
+          ja: 'Tencentが出資する中国の検索エンジンです。WeChatの公式アカウント(gōngzhònghào)やQQ.comと深く連携しています。zhanzhang.sogou.com でSogou Search Consoleを運営しています。'
+          ko: 'Tencent가 후원하는 중국 검색 엔진입니다. WeChat 공식 계정(gōngzhònghào) 및 QQ.com과 긴밀하게 통합되어 있으며, zhanzhang.sogou.com에서 Sogou Search Console을 운영합니다.'
+          pl: 'Chińska wyszukiwarka wspierana przez Tencent. Jest głęboko zintegrowana z oficjalnymi kontami WeChat (gōngzhònghào) i QQ.com. Prowadzi Sogou Search Console pod adresem zhanzhang.sogou.com.'
+          pt-br: 'Um mecanismo de busca chinês apoiado pela Tencent. Tem integração profunda com as contas oficiais do WeChat (gōngzhònghào) e com o QQ.com. Opera o Sogou Search Console em zhanzhang.sogou.com.'
+          pt-pt: 'Um motor de pesquisa chinês apoiado pela Tencent. Tem uma integração profunda com as contas oficiais do WeChat (gōngzhònghào) e com o QQ.com. Gere o Sogou Search Console em zhanzhang.sogou.com.'
         confidence: 9
         reference:
           - docs/3-china-engines/3-sogou/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How is Sogou SEO different from Baidu SEO?
           cn: 搜狗 SEO 与百度 SEO 有何不同？
+          de: 'Wie unterscheidet sich SEO für Sogou von SEO für Baidu?'
+          es: '¿En qué se diferencia el SEO para Sogou del SEO para Baidu?'
+          ja: 'Sogou向けSEOとBaidu向けSEOはどう違いますか?'
+          ko: 'Sogou SEO는 Baidu SEO와 어떻게 다른가요?'
+          pl: 'Czym SEO pod Sogou różni się od SEO pod Baidu?'
+          pt-br: 'Como o SEO para Sogou difere do SEO para Baidu?'
+          pt-pt: 'Em que difere o SEO para o Sogou do SEO para o Baidu?'
         answer:
           en: Both recommend ICP for mainland-China hosting and both favor Simplified Chinese content. Sogou additionally weights WeChat 公众号 + QQ.com presence heavily; Baidu weights its own Tieba / Baike / Zhidao ecosystem.
           cn: 两者都推荐大陆主机办理 ICP、都偏好简体中文内容。搜狗额外看重微信公众号 + QQ.com 存在；百度看重自家贴吧 / 百科 / 知道生态。
+          de: 'Beide empfehlen ICP für Hosting in Festlandchina, und beide bevorzugen Inhalte in vereinfachtem Chinesisch. Sogou gewichtet zusätzlich die Präsenz auf WeChat Official Accounts (gōngzhònghào) und QQ.com stark; Baidu gewichtet sein eigenes Ökosystem aus Tieba, Baike und Zhidao.'
+          es: 'Ambos recomiendan el ICP para alojar en China continental y ambos favorecen el contenido en chino simplificado. Sogou, además, da mucho peso a la presencia en las cuentas oficiales de WeChat (gōngzhònghào) y en QQ.com; Baidu da peso a su propio ecosistema de Tieba, Baike y Zhidao.'
+          ja: 'どちらも中国本土でのホスティングにはICPを推奨し、簡体字中国語のコンテンツを優遇します。Sogouはこれに加えて、WeChatの公式アカウント(gōngzhònghào)とQQ.comでの存在感を非常に重視します。Baiduは自社のエコシステムであるTieba、Baike、Zhidaoを重視します。'
+          ko: '두 엔진 모두 중국 본토 호스팅에는 ICP를 권장하며 간체 중국어 콘텐츠를 선호합니다. Sogou는 여기에 더해 WeChat 공식 계정(gōngzhònghào)과 QQ.com에서의 입지를 매우 중시하고, Baidu는 자사 생태계인 Tieba, Baike, Zhidao를 중시합니다.'
+          pl: 'Obie wyszukiwarki zalecają ICP przy hostingu w Chinach kontynentalnych i obie preferują treści w uproszczonym języku chińskim. Sogou dodatkowo przywiązuje dużą wagę do obecności w oficjalnych kontach WeChat (gōngzhònghào) i na QQ.com; Baidu premiuje własny ekosystem: Tieba, Baike i Zhidao.'
+          pt-br: 'Ambos recomendam o ICP para hospedagem na China continental e ambos favorecem conteúdo em chinês simplificado. O Sogou, além disso, dá muito peso à presença nas contas oficiais do WeChat (gōngzhònghào) e no QQ.com; o Baidu dá peso ao seu próprio ecossistema de Tieba, Baike e Zhidao.'
+          pt-pt: 'Ambos recomendam o ICP para alojamento na China continental e ambos favorecem conteúdo em chinês simplificado. O Sogou, além disso, dá muito peso à presença nas contas oficiais do WeChat (gōngzhònghào) e no QQ.com; o Baidu dá peso ao seu próprio ecossistema de Tieba, Baike e Zhidao.'
         confidence: 8
         reference:
           - docs/3-china-engines/3-sogou/en.md
@@ -31,14 +66,35 @@ data:
   - name:
       en: ecosystem
       cn: 生态
+      de: 'Ökosystem'
+      es: 'Ecosistema'
+      ja: 'エコシステム'
+      ko: '생태계'
+      pl: 'Ekosystem'
+      pt-br: 'Ecossistema'
+      pt-pt: 'Ecossistema'
     qa:
       - id: wechat-integration
         question:
           en: How does Sogou integrate with WeChat?
           cn: 搜狗如何与微信集成？
+          de: 'Wie ist Sogou in WeChat integriert?'
+          es: '¿Cómo se integra Sogou con WeChat?'
+          ja: 'SogouはWeChatとどのように連携していますか?'
+          ko: 'Sogou는 WeChat과 어떻게 연동되나요?'
+          pl: 'Jak Sogou integruje się z WeChat?'
+          pt-br: 'Como o Sogou se integra ao WeChat?'
+          pt-pt: 'Como é que o Sogou se integra com o WeChat?'
         answer:
           en: Sogou directly indexes WeChat 公众号 (official accounts) articles. Posts from active 公众号 can rank on Sogou even without a traditional website backlink profile — the strongest Sogou-unique ranking signal.
           cn: 搜狗直接收录微信公众号文章。活跃公众号的文章可以在搜狗上排名，无需传统网站的反向链接档案 —— 搜狗最强且独有的排名信号。
+          de: 'Sogou indexiert Artikel von WeChat Official Accounts (gōngzhònghào) direkt. Beiträge aktiver Official Accounts können bei Sogou auch ohne klassisches Backlink-Profil einer Website ranken – das stärkste Ranking-Signal, das nur Sogou kennt.'
+          es: 'Sogou indexa directamente los artículos de las cuentas oficiales de WeChat (gōngzhònghào). Las publicaciones de cuentas oficiales activas pueden posicionarse en Sogou incluso sin el perfil de backlinks de un sitio web tradicional: es la señal de posicionamiento más exclusiva de Sogou.'
+          ja: 'SogouはWeChatの公式アカウント(gōngzhònghào)の記事を直接インデックスします。アクティブな公式アカウントの投稿は、従来のウェブサイトのような被リンクがなくてもSogouで上位表示されることがあり、これはSogou独自の最も強いランキングシグナルです。'
+          ko: 'Sogou는 WeChat 공식 계정(gōngzhònghào)의 글을 직접 색인합니다. 활발한 공식 계정의 게시물은 일반 웹사이트 같은 백링크 프로필이 없어도 Sogou에서 상위에 노출될 수 있으며, 이는 Sogou만의 가장 강력한 순위 신호입니다.'
+          pl: 'Sogou bezpośrednio indeksuje artykuły z oficjalnych kont WeChat (gōngzhònghào). Wpisy aktywnych kont mogą pozycjonować się w Sogou nawet bez profilu linków zwrotnych typowego serwisu – to najsilniejszy sygnał rankingowy charakterystyczny wyłącznie dla Sogou.'
+          pt-br: 'O Sogou indexa diretamente os artigos das contas oficiais do WeChat (gōngzhònghào). Publicações de contas oficiais ativas podem ranquear no Sogou mesmo sem o perfil de backlinks de um site tradicional: é o sinal de ranqueamento mais exclusivo do Sogou.'
+          pt-pt: 'O Sogou indexa diretamente os artigos das contas oficiais do WeChat (gōngzhònghào). As publicações de contas oficiais ativas podem ser bem classificadas no Sogou mesmo sem o perfil de backlinks de um site tradicional: é o sinal de classificação mais exclusivo do Sogou.'
         confidence: 9
         reference:
           - docs/3-china-engines/3-sogou/en.md
@@ -47,9 +103,23 @@ data:
         question:
           en: What is Sogou Input's role in SEO?
           cn: 搜狗输入法在 SEO 中起什么作用？
+          de: 'Welche Rolle spielt Sogou Input für SEO?'
+          es: '¿Qué papel desempeña Sogou Input en el SEO?'
+          ja: 'SEOにおいてSogou Inputはどのような役割を果たしますか?'
+          ko: 'SEO에서 Sogou Input은 어떤 역할을 하나요?'
+          pl: 'Jaką rolę w SEO odgrywa Sogou Input?'
+          pt-br: 'Qual é o papel do Sogou Input no SEO?'
+          pt-pt: 'Qual é o papel do Sogou Input no SEO?'
         answer:
           en: Sogou Input (搜狗输入法) is the most popular Chinese IME on desktop and mobile. Its query stream feeds Sogou Search and surfaces trending Chinese-language search terms — a unique input-source signal vs Baidu.
           cn: 搜狗输入法是中英文输入法中最流行的。其查询流为搜狗搜索提供中文搜索热词数据 —— 相比百度独有的输入端信号。
+          de: 'Sogou Input ist die beliebteste chinesische Eingabemethode (IME) auf Desktop und Mobilgeräten. Ihr Anfragenstrom fließt in die Sogou-Suche ein und bringt aktuell gefragte chinesischsprachige Suchbegriffe zutage – ein Signal aus einer Eingabequelle, das es bei Baidu so nicht gibt.'
+          es: 'Sogou Input es el método de entrada (IME) chino más popular en escritorio y móvil. Su flujo de consultas alimenta Sogou Search y saca a la luz términos de búsqueda en chino que están en tendencia: una señal de fuente de entrada exclusiva frente a Baidu.'
+          ja: 'Sogou Inputは、デスクトップとモバイルで最も普及している中国語IMEです。そこで入力されたクエリはSogou検索に反映され、中国語で話題になっている検索語が浮かび上がります。これはBaiduにはない、入力ソースならではのシグナルです。'
+          ko: 'Sogou Input은 데스크톱과 모바일에서 가장 많이 쓰이는 중국어 IME입니다. 여기서 입력된 검색어가 Sogou 검색에 반영되어 중국어 인기 검색어를 드러내며, Baidu와 달리 입력 소스에서 얻는 고유한 신호입니다.'
+          pl: 'Sogou Input to najpopularniejszy chiński edytor metody wprowadzania (IME) na komputerach i urządzeniach mobilnych. Strumień wpisywanych w nim zapytań zasila wyszukiwarkę Sogou i ujawnia trendujące chińskie frazy – to unikalny sygnał ze źródła wprowadzania, którego nie ma w Baidu.'
+          pt-br: 'O Sogou Input é o método de entrada (IME) chinês mais popular em computadores e celulares. Seu fluxo de consultas alimenta o Sogou Search e revela termos de busca em chinês que estão em alta: um sinal de fonte de entrada exclusivo em relação ao Baidu.'
+          pt-pt: 'O Sogou Input é o método de introdução (IME) chinês mais popular em computadores e telemóveis. O seu fluxo de pesquisas alimenta o Sogou Search e revela termos de pesquisa em chinês que estão em alta: um sinal de fonte de introdução exclusivo em relação ao Baidu.'
         confidence: 8
         reference:
           - docs/3-china-engines/3-sogou/en.md
@@ -57,14 +127,35 @@ data:
   - name:
       en: submission
       cn: 提交
+      de: 'Einreichung'
+      es: 'Envío'
+      ja: '登録'
+      ko: '제출'
+      pl: 'Zgłaszanie'
+      pt-br: 'Envio'
+      pt-pt: 'Submissão'
     qa:
       - id: sogou-webmaster
         question:
           en: What is Sogou Search Console?
           cn: 什么是搜狗站长平台？
+          de: 'Was ist die Sogou Search Console?'
+          es: '¿Qué es Sogou Search Console?'
+          ja: 'Sogou Search Consoleとは何ですか?'
+          ko: 'Sogou Search Console이란 무엇인가요?'
+          pl: 'Czym jest Sogou Search Console?'
+          pt-br: 'O que é o Sogou Search Console?'
+          pt-pt: 'O que é o Sogou Search Console?'
         answer:
           en: Sogou's free webmaster tool at zhanzhang.sogou.com — verify site, submit sitemaps, submit individual URLs, monitor indexing.
           cn: 搜狗的免费站长工具 —— 验证站点、提交 sitemap、提交单个 URL、监控收录。
+          de: 'Das kostenlose Webmaster-Tool von Sogou unter zhanzhang.sogou.com – damit verifizierst du deine Website, reichst Sitemaps und einzelne URLs ein und überwachst die Indexierung.'
+          es: 'La herramienta gratuita para webmasters de Sogou en zhanzhang.sogou.com: permite verificar el sitio, enviar sitemaps, enviar URL individuales y supervisar la indexación.'
+          ja: 'zhanzhang.sogou.com で提供されているSogouの無料のウェブマスター向けツールです。サイトの所有権の確認、サイトマップの送信、個別URLの送信、インデックス登録状況の監視ができます。'
+          ko: 'zhanzhang.sogou.com에서 제공하는 Sogou의 무료 웹마스터 도구입니다. 사이트 인증, 사이트맵 제출, 개별 URL 제출, 색인 모니터링을 할 수 있습니다.'
+          pl: 'Bezpłatne narzędzie Sogou dla webmasterów, dostępne pod adresem zhanzhang.sogou.com – pozwala zweryfikować witrynę, zgłaszać mapy witryny i pojedyncze adresy URL oraz monitorować indeksowanie.'
+          pt-br: 'A ferramenta gratuita do Sogou para webmasters em zhanzhang.sogou.com: permite verificar o site, enviar sitemaps, enviar URLs individuais e monitorar a indexação.'
+          pt-pt: 'A ferramenta gratuita do Sogou para webmasters em zhanzhang.sogou.com: permite verificar o site, submeter sitemaps, submeter URLs individuais e monitorizar a indexação.'
         confidence: 9
         reference:
           - docs/3-china-engines/3-sogou/en.md
@@ -73,9 +164,23 @@ data:
         question:
           en: Do I need ICP filing for Sogou?
           cn: 搜狗需要 ICP 备案吗？
+          de: 'Brauche ich für Sogou eine ICP-Registrierung?'
+          es: '¿Necesito el registro ICP para Sogou?'
+          ja: 'SogouにはICP届出が必要ですか?'
+          ko: 'Sogou에 ICP 등록이 필요한가요?'
+          pl: 'Czy do Sogou potrzebuję rejestracji ICP?'
+          pt-br: 'Preciso do registro ICP para o Sogou?'
+          pt-pt: 'Preciso do registo ICP para o Sogou?'
         answer:
           en: For mainland-China hosting, ICP filing is recommended (same as Baidu). Sites on overseas servers don't need ICP; Sogou still indexes them.
           cn: 大陆主机推荐办理 ICP 备案（同百度）。海外服务器不需要；搜狗仍会收录。
+          de: 'Für Hosting in Festlandchina wird eine ICP-Registrierung empfohlen (wie bei Baidu). Websites auf Servern im Ausland brauchen kein ICP; Sogou indexiert sie trotzdem.'
+          es: 'Para alojar en China continental se recomienda el registro ICP (igual que en Baidu). Los sitios en servidores del extranjero no necesitan ICP; Sogou los indexa igualmente.'
+          ja: '中国本土でホスティングする場合はICP届出が推奨されます(Baiduと同様)。海外サーバー上のサイトにICPは不要で、Sogouはそうしたサイトもインデックスします。'
+          ko: '중국 본토 호스팅에는 ICP 등록을 권장합니다(Baidu와 동일). 해외 서버에 있는 사이트는 ICP가 필요 없으며, Sogou는 이런 사이트도 색인합니다.'
+          pl: 'Przy hostingu w Chinach kontynentalnych zaleca się rejestrację ICP (tak samo jak w Baidu). Witryny na serwerach zagranicznych nie potrzebują ICP – Sogou nadal je indeksuje.'
+          pt-br: 'Para hospedagem na China continental, o registro ICP é recomendado (igual ao Baidu). Sites em servidores no exterior não precisam de ICP; o Sogou os indexa mesmo assim.'
+          pt-pt: 'Para alojamento na China continental, recomenda-se o registo ICP (tal como no Baidu). Os sites em servidores no estrangeiro não precisam de ICP; o Sogou indexa-os na mesma.'
         confidence: 9
         reference:
           - docs/3-china-engines/3-sogou/en.md
