@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: do-i-need-more-than-google
         question:
           en: Do I need to optimize for a search engine other than Google?
           cn: 我需要做 Google 以外的搜索引擎吗？
+          de: 'Muss ich für eine andere Suchmaschine als Google optimieren?'
+          es: '¿Necesito optimizar para un motor de búsqueda que no sea Google?'
+          ja: 'Google以外の検索エンジンにも最適化する必要がありますか？'
+          ko: 'Google 이외의 검색 엔진도 최적화해야 하나요?'
+          pl: 'Czy muszę optymalizować stronę pod inną wyszukiwarkę niż Google?'
+          pt-br: 'Preciso otimizar para algum mecanismo de busca além do Google?'
+          pt-pt: 'Preciso de otimizar para algum motor de pesquisa além do Google?'
         answer:
           en: |
             Usually not. Google takes about 90% of searches worldwide, so
@@ -30,6 +44,13 @@ data:
 
             关键判断不是「它是不是本地的」，而是「它的索引你借不到吗」。
             如果它只是重新吐 Google 的结果，你的 Google 工作已经覆盖了它。
+          de: "Meistens nicht. Google hat weltweit rund 90 % der Suchanfragen, deshalb reicht in den meisten Märkten „einfach Google“. Eine zweite Strategie brauchst du nur dort, wo eine lokale Suchmaschine einen nennenswerten Marktanteil hält – Russland (Yandex ~73 %), Südkorea (Naver ~46–63 %), Taiwan (Yahoo! ~13 %), Tschechien (Seznam ~12 %), Japan (Yahoo! ~9 %) und Vietnam (Cốc Cốc ~4 %).\n\nEntscheidend ist nicht „ist sie lokal?“, sondern „hat sie einen Index, den ich nicht mitnutzen kann?“. Liefert die Suchmaschine lediglich Google-Ergebnisse aus, deckt deine Google-Arbeit sie bereits ab."
+          es: "Normalmente no. Google concentra cerca del 90 % de las búsquedas en todo el mundo, así que «basta con Google» es lo correcto en la mayoría de los mercados. Solo necesitas una segunda estrategia donde un motor local tenga una cuota real: Rusia (Yandex ~73 %), Corea (Naver ~46–63 %), Taiwán (Yahoo! ~13 %), República Checa (Seznam ~12 %), Japón (Yahoo! ~9 %) y Vietnam (Cốc Cốc ~4 %).\n\nLa prueba decisiva no es «¿es local?», sino «¿tiene un índice que no puedo aprovechar?». Si el motor se limita a reutilizar los resultados de Google, tu trabajo para Google ya lo cubre."
+          ja: "通常は不要です。Googleが世界の検索の約90%を占めるため、ほとんどの市場では「Googleだけ対応すれば十分」です。2つ目の戦略が必要になるのは、ローカルの検索エンジンが実際にシェアを持つ地域だけです。ロシア（Yandex 約73%）、韓国（Naver 約46〜63%）、台湾（Yahoo! 約13%）、チェコ（Seznam 約12%）、日本（Yahoo! 約9%）、ベトナム（Cốc Cốc 約4%）が該当します。\n\n判断の決め手は「ローカルかどうか」ではなく、「借りられない独自のインデックスを持っているかどうか」です。Googleの検索結果をそのまま提供しているだけなら、Google向けの対策がそのまま効きます。"
+          ko: "대개는 필요 없습니다. Google이 전 세계 검색의 약 90%를 차지하므로 대부분의 시장에서는 'Google만 챙기면' 충분합니다. 두 번째 전략이 필요한 곳은 현지 검색 엔진이 실제로 점유율을 가진 시장뿐입니다. 러시아(Yandex 약 73%), 한국(Naver 약 46~63%), 대만(Yahoo! 약 13%), 체코(Seznam 약 12%), 일본(Yahoo! 약 9%), 베트남(Cốc Cốc 약 4%)이 그렇습니다.\n\n핵심 기준은 '현지 엔진인가'가 아니라 '빌려 쓸 수 없는 자체 색인이 있는가'입니다. 엔진이 Google 결과를 그대로 보여 주는 것뿐이라면, 이미 해 둔 Google 작업으로 충분히 커버됩니다."
+          pl: "Zazwyczaj nie. Google obsługuje około 90% wyszukiwań na świecie, więc w większości rynków wystarczy „po prostu Google”. Druga strategia jest potrzebna tylko tam, gdzie lokalna wyszukiwarka ma realny udział: w Rosji (Yandex ~73%), Korei (Naver ~46–63%), na Tajwanie (Yahoo! ~13%), w Czechach (Seznam ~12%), Japonii (Yahoo! ~9%) i Wietnamie (Cốc Cốc ~4%).\n\nRozstrzygający test brzmi nie „czy jest lokalna?”, lecz „czy ma indeks, którego nie mogę wykorzystać?”. Jeśli wyszukiwarka jedynie ponownie serwuje wyniki Google, Twoja praca pod Google już ją obejmuje."
+          pt-br: "Normalmente não. O Google responde por cerca de 90% das buscas no mundo, então \"só fazer o Google\" é o certo na maioria dos mercados. Você só precisa de uma segunda estratégia onde um mecanismo local tenha participação real: Rússia (Yandex ~73%), Coreia (Naver ~46–63%), Taiwan (Yahoo! ~13%), República Tcheca (Seznam ~12%), Japão (Yahoo! ~9%) e Vietnã (Cốc Cốc ~4%).\n\nO teste decisivo não é \"é local?\", e sim \"tem um índice que eu não posso aproveitar?\". Se o mecanismo apenas reapresenta os resultados do Google, o seu trabalho para o Google já o cobre."
+          pt-pt: "Normalmente não. O Google responde por cerca de 90% das pesquisas a nível mundial, pelo que «basta fazer o Google» é o correto na maioria dos mercados. Só precisa de uma segunda estratégia onde um motor local tenha uma quota real: Rússia (Yandex ~73%), Coreia (Naver ~46–63%), Taiwan (Yahoo! ~13%), República Checa (Seznam ~12%), Japão (Yahoo! ~9%) e Vietname (Cốc Cốc ~4%).\n\nO teste decisivo não é «é local?», mas sim «tem um índice que não posso aproveitar?». Se o motor se limita a reapresentar os resultados do Google, o seu trabalho para o Google já o abrange."
         confidence: 9
         reference:
           - docs/4-regional-markets/1-overview/en.md
@@ -39,6 +60,13 @@ data:
         question:
           en: What kinds of local search engine are there, and do they all need separate SEO work?
           cn: 本地搜索引擎有哪几种形态？都要单独做 SEO 吗？
+          de: 'Welche Arten lokaler Suchmaschinen gibt es, und brauchen alle eigene SEO-Arbeit?'
+          es: '¿Qué tipos de motores de búsqueda locales existen y todos requieren un trabajo de SEO distinto?'
+          ja: 'ローカル検索エンジンにはどのような種類があり、すべて個別のSEO対応が必要ですか？'
+          ko: '현지 검색 엔진에는 어떤 유형이 있으며, 모두 별도의 SEO 작업이 필요한가요?'
+          pl: 'Jakie są rodzaje lokalnych wyszukiwarek i czy każda wymaga osobnych działań SEO?'
+          pt-br: 'Que tipos de mecanismo de busca local existem, e todos exigem um trabalho de SEO separado?'
+          pt-pt: 'Que tipos de motor de pesquisa local existem, e todos exigem um trabalho de SEO separado?'
         answer:
           en: |
             Three shapes, with very different consequences:
@@ -64,6 +92,13 @@ data:
               和垂类生态。
             - **元搜索**——Startpage、MetaGer 把查询转发给别的引擎。
               几乎免费：你已经在那儿了。
+          de: "Drei Typen mit sehr unterschiedlichen Folgen:\n\n- **Eigener Index** – Naver, Seznam, Cốc Cốc und Yandex crawlen und ranken das Web selbst. Nur dieser Typ braucht eine zweite SEO-Strategie, einen zweiten Einreichungsweg und ein eigenes Webmaster-Tool.\n- **Lizenzierter Wrapper** – Yahoo! JAPAN und Yahoo! Taiwan liefern den Index von Google aus; Ecosia läuft auf dem von Bing. Deine bisherige Arbeit gilt größtenteils weiter; unterschiedlich sind Darstellung und Vertikalen.\n- **Metasuche** – Startpage und MetaGer leiten Anfragen an andere Suchmaschinen weiter. Fast kostenlos: Dort bist du bereits gerankt."
+          es: "Tres formas, con consecuencias muy distintas:\n\n- **Índice independiente**: Naver, Seznam, Cốc Cốc y Yandex rastrean y posicionan la web por su cuenta. Es la única forma que exige una segunda estrategia de SEO, un segundo flujo de envío y su propia herramienta para webmasters.\n- **Envoltorio con licencia**: Yahoo! JAPAN y Yahoo! Taiwan sirven el índice de Google; Ecosia funciona con el de Bing. Tu trabajo actual se aprovecha en gran medida; lo que cambia es la presentación y los verticales.\n- **Metabuscador**: Startpage y MetaGer reenvían las consultas a otros motores. Casi gratis: ya estás posicionado ahí."
+          ja: "大きく3つのタイプがあり、対応の重さがまったく異なります。\n\n- **独自インデックス型** – Naver、Seznam、Cốc Cốc、Yandexは、自らウェブをクロールしてランキングします。2つ目のSEO戦略、2つ目の送信フロー、専用のウェブマスターツールが必要になるのは、このタイプだけです。\n- **ライセンス提供型（ラッパー）** – Yahoo! JAPANとYahoo! TaiwanはGoogleのインデックスを、EcosiaはBingのインデックスを利用しています。これまでの対策はほぼそのまま通用し、違いは表示の仕方とバーティカル（個別サービス）にあります。\n- **メタ検索型** – StartpageやMetaGerは、クエリを他の検索エンジンに転送します。ほぼ追加コストなしで、すでにそこで順位が付いています。"
+          ko: "세 가지 유형이 있으며, 대응 방식이 크게 다릅니다.\n\n- **독립 색인형** – Naver, Seznam, Cốc Cốc, Yandex는 웹을 직접 크롤링하고 순위를 매깁니다. 두 번째 SEO 전략, 별도의 제출 절차, 전용 웹마스터 도구가 필요한 것은 이 유형뿐입니다.\n- **라이선스 래퍼형** – Yahoo! JAPAN과 Yahoo! Taiwan은 Google의 색인을, Ecosia는 Bing의 색인을 사용합니다. 기존 작업이 대부분 그대로 적용되며, 달라지는 것은 표시 방식과 버티컬 서비스입니다.\n- **메타 검색형** – Startpage, MetaGer는 검색어를 다른 엔진으로 전달합니다. 사실상 추가 비용이 들지 않습니다. 이미 그곳에서 순위가 매겨져 있기 때문입니다."
+          pl: "Trzy rodzaje, o bardzo różnych konsekwencjach:\n\n- **Niezależny indeks** – Naver, Seznam, Cốc Cốc i Yandex same crawlują i oceniają sieć. Tylko ten rodzaj wymaga drugiej strategii SEO, drugiego procesu zgłaszania i własnego narzędzia dla webmasterów.\n- **Licencjonowana nakładka** – Yahoo! JAPAN i Yahoo! Taiwan serwują indeks Google; Ecosia działa na indeksie Binga. Dotychczasowa praca w dużej mierze się przenosi; różni się prezentacja i usługi wertykalne.\n- **Metawyszukiwarka** – Startpage i MetaGer przekazują zapytania do innych wyszukiwarek. Prawie za darmo: jesteś tam już ocenianym."
+          pt-br: "Três formatos, com consequências bem diferentes:\n\n- **Índice independente**: Naver, Seznam, Cốc Cốc e Yandex rastreiam e ranqueiam a web por conta própria. É o único formato que exige uma segunda estratégia de SEO, um segundo fluxo de envio e uma ferramenta própria para webmasters.\n- **Wrapper licenciado**: Yahoo! JAPAN e Yahoo! Taiwan servem o índice do Google; o Ecosia roda no do Bing. O seu trabalho atual se aproveita em grande parte; o que muda é a apresentação e os verticais.\n- **Metabusca**: Startpage e MetaGer encaminham as consultas para outros mecanismos. Quase de graça: você já está ranqueado lá."
+          pt-pt: "Três formatos, com consequências muito diferentes:\n\n- **Índice independente**: Naver, Seznam, Cốc Cốc e Yandex rastreiam e classificam a web por conta própria. É o único formato que exige uma segunda estratégia de SEO, um segundo fluxo de submissão e uma ferramenta própria para webmasters.\n- **Wrapper licenciado**: Yahoo! JAPAN e Yahoo! Taiwan servem o índice do Google; o Ecosia funciona com o do Bing. O seu trabalho atual aproveita-se em grande parte; o que muda é a apresentação e os verticais.\n- **Metapesquisa**: Startpage e MetaGer reencaminham as pesquisas para outros motores. Quase gratuito: já está classificado nesses motores."
         confidence: 9
         reference:
           - docs/4-regional-markets/1-overview/en.md
@@ -73,6 +108,13 @@ data:
         question:
           en: Why do different sources give different market share for the same country?
           cn: 为什么同一个市场，不同来源给出的份额不一样？
+          de: 'Warum nennen verschiedene Quellen für dasselbe Land unterschiedliche Marktanteile?'
+          es: '¿Por qué distintas fuentes dan cuotas de mercado diferentes para el mismo país?'
+          ja: '同じ国でも、情報源によって検索シェアが違うのはなぜですか？'
+          ko: '같은 나라인데 출처마다 시장 점유율이 다른 이유는 무엇인가요?'
+          pl: 'Dlaczego różne źródła podają różne udziały w rynku dla tego samego kraju?'
+          pt-br: 'Por que fontes diferentes dão participações de mercado diferentes para o mesmo país?'
+          pt-pt: 'Porque é que fontes diferentes dão quotas de mercado diferentes para o mesmo país?'
         answer:
           en: |
             Because they measure different things. StatCounter counts
@@ -95,6 +137,13 @@ data:
             45.6%，因为韩国用户可能在 Naver 自己的博客、Cafe、知识 iN 里
             就拿到完整答案，一次都没点出来。哪个数字对，取决于你想量的是
             「能赢下多少搜索」还是「能拿到多少访客」。
+          de: "Weil sie Unterschiedliches messen. StatCounter zählt ausgehende Referral-Klicks – also die Besuche, die die Suchmaschine tatsächlich verlassen. InternetTrend zählt Suchanfragen, auch solche, die komplett auf den eigenen Seiten der Suchmaschine beantwortet werden.\n\nIn Südkorea ist die Lücke am größten: Naver kommt bei den Suchanfragen auf 62,9 %, bei den Referrals aber nur auf 45,6 %, weil Nutzer in Korea eine vollständige Antwort aus Navers eigenen Blog-, Café- und Knowledge-iN-Ergebnissen bekommen können, ohne je weiterzuklicken. Welche Zahl die richtige ist, hängt davon ab, ob du die Suchanfragen messen willst, die du gewinnen könntest, oder die Besucher, die du bekommen könntest."
+          es: "Porque miden cosas distintas. StatCounter cuenta los clics de referencia salientes, es decir, las visitas que realmente salen del motor. InternetTrend cuenta consultas, incluidas las que se responden por completo en las páginas del propio motor.\n\nCorea es donde la brecha es mayor: Naver tiene el 62,9 % por volumen de consultas pero el 45,6 % por referencias, porque un usuario coreano puede obtener una respuesta completa en los resultados de blogs, cafés y Knowledge iN de Naver sin hacer clic en ningún enlace externo. Qué cifra es la correcta depende de si mides las búsquedas que podrías ganar o los visitantes que podrías conseguir."
+          ja: "計測対象が異なるためです。StatCounterは外部へ送られるリファラルのクリック、つまり実際に検索エンジンの外へ出た訪問を数えます。InternetTrendは、検索エンジン自身のページだけで完結したものも含め、クエリ数を数えます。\n\n差がもっとも大きいのは韓国です。Naverはクエリ数では62.9%ですが、リファラルでは45.6%です。韓国のユーザーは、Naver自身のブログ、カフェ、知識iN（Knowledge iN）の結果から、クリックして外へ出ることなく完全な答えを得られるためです。どちらの数字が正しいかは、獲得できる検索を測りたいのか、獲得できる訪問者を測りたいのかによって決まります。"
+          ko: "측정 대상이 다르기 때문입니다. StatCounter는 외부로 나가는 리퍼럴 클릭, 즉 실제로 검색 엔진을 떠난 방문을 집계합니다. InternetTrend는 검색 엔진 자체 페이지 안에서 답이 완결된 경우를 포함해 검색어 수를 집계합니다.\n\n격차가 가장 큰 곳은 한국입니다. Naver는 검색어 수 기준으로 62.9%이지만 리퍼럴 기준으로는 45.6%입니다. 한국 사용자는 Naver 자체의 블로그, 카페, 지식iN(Knowledge iN) 결과에서 클릭해 나가지 않고도 완전한 답을 얻을 수 있기 때문입니다. 어느 수치가 맞는지는 얻을 수 있는 검색을 측정하려는지, 얻을 수 있는 방문자를 측정하려는지에 달려 있습니다."
+          pl: "Ponieważ mierzą różne rzeczy. StatCounter liczy wychodzące kliknięcia referencyjne – wizyty, które faktycznie opuszczają wyszukiwarkę. InternetTrend liczy zapytania, również te, na które odpowiedź w całości znajduje się na stronach samej wyszukiwarki.\n\nNajwiększa rozbieżność dotyczy Korei: Naver ma 62,9% pod względem liczby zapytań, ale 45,6% pod względem ruchu odsyłanego, ponieważ koreański użytkownik może uzyskać pełną odpowiedź z wyników bloga, kawiarni (cafe) i Knowledge iN w Naverze, w ogóle nigdzie nie klikając. To, która liczba jest właściwa, zależy od tego, czy mierzysz wyszukiwania, które możesz wygrać, czy odwiedzających, których możesz zdobyć."
+          pt-br: "Porque medem coisas diferentes. O StatCounter conta os cliques de referência de saída, ou seja, as visitas que de fato saem do mecanismo de busca. O InternetTrend conta consultas, inclusive as respondidas inteiramente nas páginas do próprio mecanismo.\n\nA Coreia é onde a diferença é maior: o Naver tem 62,9% pelo volume de consultas, mas 45,6% pelas referências, porque um usuário coreano consegue uma resposta completa nos resultados de blog, café e Knowledge iN do próprio Naver sem clicar em nenhum link externo. Qual número está certo depende de você medir as buscas que poderia ganhar ou os visitantes que poderia conseguir."
+          pt-pt: "Porque medem coisas diferentes. O StatCounter conta os cliques de referência de saída, ou seja, as visitas que realmente saem do motor de pesquisa. O InternetTrend conta pesquisas, incluindo as respondidas inteiramente nas páginas do próprio motor.\n\nA Coreia é onde a diferença é maior: o Naver tem 62,9% pelo volume de pesquisas, mas 45,6% pelas referências, porque um utilizador coreano consegue uma resposta completa nos resultados de blogue, café e Knowledge iN do próprio Naver sem clicar em nenhuma ligação externa. Qual é o número certo depende de estar a medir as pesquisas que poderia ganhar ou os visitantes que poderia conseguir."
         confidence: 9
         reference:
           - docs/4-regional-markets/1-overview/en.md
@@ -104,6 +153,13 @@ data:
         question:
           en: One submission for many markets — does that work?
           cn: 一次提交能覆盖多个市场吗？
+          de: 'Eine Einreichung für viele Märkte – funktioniert das?'
+          es: '¿Un solo envío para muchos mercados? ¿Funciona?'
+          ja: '1回の送信で複数の市場をカバーできますか？'
+          ko: '한 번의 제출로 여러 시장을 커버할 수 있나요?'
+          pl: 'Jedno zgłoszenie dla wielu rynków – czy to działa?'
+          pt-br: 'Um único envio para vários mercados: isso funciona?'
+          pt-pt: 'Uma única submissão para vários mercados: funciona?'
         answer:
           en: |
             For the Bing-family markets, yes. Bing's index also supplies
@@ -125,6 +181,13 @@ data:
             IndexNow 也是同样的思路，Bing、Yandex、Seznam 都接受它。
             但对 Naver、Cốc Cốc、百度不管用——它们是自建索引，各有各的
             站长工具。
+          de: "Für die Bing-Märkte ja. Der Index von Bing versorgt auch Yahoo Search, DuckDuckGo und Ecosia; ein einziges Bing-Webmaster-Tools-Konto, eine Sitemap und IndexNow decken daher Deutschland, Frankreich, die Niederlande, Brasilien, die Philippinen, Indien, Indonesien und Thailand gleichzeitig ab.\n\nDer gleiche Trick funktioniert mit IndexNow, das Bing, Yandex und Seznam alle akzeptieren. Bei Naver, Cốc Cốc oder Baidu funktioniert er nicht: Sie betreiben eigene Indizes und brauchen eigene Webmaster-Tools."
+          es: "Para los mercados de la familia Bing, sí. El índice de Bing también alimenta Yahoo Search, DuckDuckGo y Ecosia, así que una sola cuenta de Bing Webmaster Tools, un sitemap e IndexNow cubren a la vez Alemania, Francia, los Países Bajos, Brasil, Filipinas, India, Indonesia y Tailandia.\n\nEl mismo truco funciona con IndexNow, que aceptan Bing, Yandex y Seznam. No funciona con Naver, Cốc Cốc ni Baidu, que tienen sus propios índices y necesitan sus propias herramientas para webmasters."
+          ja: "Bing系の市場では可能です。BingのインデックスはYahoo Search、DuckDuckGo、Ecosiaにも提供されているため、Bing Webmaster Toolsのアカウント1つ、サイトマップ1つ、そしてIndexNowで、ドイツ、フランス、オランダ、ブラジル、フィリピン、インド、インドネシア、タイを一度にカバーできます。\n\nIndexNowはBing、Yandex、Seznamのいずれも受け付けるので、同じ手法が使えます。一方、独自のインデックスを持つNaver、Cốc Cốc、Baiduには通用せず、それぞれ専用のウェブマスターツールが必要です。"
+          ko: "Bing 계열 시장에서는 가능합니다. Bing의 색인은 Yahoo Search, DuckDuckGo, Ecosia에도 공급되므로, Bing Webmaster Tools 계정 하나, 사이트맵 하나, IndexNow만으로 독일, 프랑스, 네덜란드, 브라질, 필리핀, 인도, 인도네시아, 태국을 한꺼번에 커버할 수 있습니다.\n\nIndexNow는 Bing, Yandex, Seznam이 모두 받아 주므로 같은 방법이 통합니다. 반면 자체 색인을 운영하는 Naver, Cốc Cốc, Baidu에는 통하지 않으며, 각각 전용 웹마스터 도구가 필요합니다."
+          pl: "W przypadku rynków z rodziny Bing – tak. Indeks Bing zasila również Yahoo Search, DuckDuckGo i Ecosię, więc jedno konto Bing Webmaster Tools, jedna mapa witryny i IndexNow obejmują jednocześnie Niemcy, Francję, Holandię, Brazylię, Filipiny, Indie, Indonezję i Tajlandię.\n\nTen sam trik działa z IndexNow, który akceptują Bing, Yandex i Seznam. Nie działa w przypadku Navera, Cốc Cốc ani Baidu, które mają własne indeksy i wymagają własnych narzędzi dla webmasterów."
+          pt-br: "Para os mercados da família Bing, sim. O índice do Bing também alimenta o Yahoo Search, o DuckDuckGo e o Ecosia, então uma única conta do Bing Webmaster Tools, um sitemap e o IndexNow cobrem Alemanha, França, Países Baixos, Brasil, Filipinas, Índia, Indonésia e Tailândia ao mesmo tempo.\n\nO mesmo truque vale para o IndexNow, aceito por Bing, Yandex e Seznam. Não funciona para Naver, Cốc Cốc nem Baidu, que têm índices próprios e precisam de ferramentas próprias para webmasters."
+          pt-pt: "Para os mercados da família Bing, sim. O índice do Bing também alimenta o Yahoo Search, o DuckDuckGo e o Ecosia, pelo que uma única conta do Bing Webmaster Tools, um sitemap e o IndexNow abrangem Alemanha, França, Países Baixos, Brasil, Filipinas, Índia, Indonésia e Tailândia em simultâneo.\n\nO mesmo truque funciona com o IndexNow, aceite por Bing, Yandex e Seznam. Não funciona para o Naver, o Cốc Cốc nem o Baidu, que têm índices próprios e precisam de ferramentas próprias para webmasters."
         confidence: 8
         reference:
           - docs/4-regional-markets/1-overview/en.md
@@ -134,6 +197,13 @@ data:
         question:
           en: How much of my traffic does a country need to be worth a second strategy?
           cn: 一个国家要占我多少流量，才值得做第二套策略？
+          de: 'Wie viel meines Traffics muss ein Land ausmachen, damit sich eine zweite Strategie lohnt?'
+          es: '¿Qué parte de mi tráfico debe aportar un país para que valga la pena una segunda estrategia?'
+          ja: '第2の戦略に値するには、その国がトラフィックのどれくらいを占める必要がありますか？'
+          ko: '두 번째 전략을 세울 가치가 있으려면 한 국가가 전체 트래픽의 얼마나 되어야 하나요?'
+          pl: 'Jaką część mojego ruchu musi stanowić dany kraj, żeby druga strategia się opłacała?'
+          pt-br: 'Quanto do meu tráfego um país precisa representar para justificar uma segunda estratégia?'
+          pt-pt: 'Que parte do meu tráfego tem de representar um país para justificar uma segunda estratégia?'
         answer:
           en: |
             A rough and useful threshold is 5% of sessions. Below that,
@@ -152,6 +222,13 @@ data:
             再对这个市场问三件事：本地引擎有没有自己的索引（没有的话
             Google 就覆盖了）、有没有自己的站长工具（没有就当跟班处理）、
             有没有自己的垂类生态（有的话要预算的是「出现」，不只是排名）。
+          de: "Ein grober, brauchbarer Schwellenwert sind 5 % der Sitzungen. Darunter ist die Obergrenze einer zweiten Suchmaschine zu niedrig, um die dafür nötigen Inhalte, Links und Tools zu rechtfertigen.\n\nPrüfe dann für den jeweiligen Markt drei Dinge: Hat die lokale Suchmaschine einen eigenen Index (wenn nicht, deckt Google sie ab)? Hat sie ein eigenes Webmaster-Tool (wenn nicht, behandle sie als Satelliten)? Und hat sie ein eigenes vertikales Ökosystem (wenn ja, plane Budget für Präsenz ein, nicht nur für Rankings)?"
+          es: "Un umbral aproximado y útil es el 5 % de las sesiones. Por debajo, el techo de un segundo motor es demasiado bajo para compensar el contenido, los enlaces y las herramientas que exige.\n\nLuego revisa tres cosas para ese mercado: ¿el motor local tiene su propio índice (si no, Google lo cubre)?, ¿tiene su propia herramienta para webmasters (si no, trátalo como un satélite)? y ¿tiene su propio ecosistema vertical (si es así, presupuesta la presencia, no solo el posicionamiento)?"
+          ja: "目安として使えるのは、セッションの5%という基準です。それを下回ると、2つ目のエンジンで得られる上限が低すぎて、必要になるコンテンツ、リンク、ツールのコストに見合いません。\n\nそのうえで、対象の市場について次の3点を確認します。ローカルエンジンは独自のインデックスを持っているか（持っていなければGoogleでカバーできます）。独自のウェブマスターツールを持っているか（持っていなければ衛星的な存在として扱います）。独自のバーティカルなエコシステムを持っているか（持っているなら、順位だけでなくプレゼンスにも予算を組みます）。"
+          ko: "대략적이고 쓸 만한 기준은 세션의 5%입니다. 그 아래에서는 두 번째 엔진으로 얻을 수 있는 상한이 낮아, 필요한 콘텐츠, 링크, 도구 비용을 감당하기 어렵습니다.\n\n그다음 해당 시장에서 세 가지를 확인하세요. 현지 엔진이 자체 색인을 가졌는가(없다면 Google이 커버합니다), 자체 웹마스터 도구가 있는가(없다면 위성 정도로 취급합니다), 자체 버티컬 생태계가 있는가(있다면 순위만이 아니라 입점·노출을 위한 예산도 잡아야 합니다)."
+          pl: "Przybliżonym, przydatnym progiem jest 5% sesji. Poniżej tej wartości pułap drugiej wyszukiwarki jest zbyt niski, by opłacały się wymagane treści, linki i narzędzia.\n\nNastępnie sprawdź dla danego rynku trzy rzeczy: czy lokalna wyszukiwarka ma własny indeks (jeśli nie, pokrywa ją Google), czy ma własne narzędzie dla webmasterów (jeśli nie, traktuj ją jako satelitę) oraz czy ma własny ekosystem wertykalny (jeśli tak, zaplanuj budżet na obecność, a nie tylko na pozycje)."
+          pt-br: "Um limite aproximado e útil é 5% das sessões. Abaixo disso, o teto de um segundo mecanismo é baixo demais para compensar o conteúdo, os links e as ferramentas que ele exige.\n\nDepois, verifique três coisas nesse mercado: o mecanismo local tem índice próprio (se não, o Google o cobre)? Tem ferramenta própria para webmasters (se não, trate-o como satélite)? E tem ecossistema vertical próprio (se sim, reserve orçamento para presença, não só para ranqueamento)?"
+          pt-pt: "Um limiar aproximado e útil é 5% das sessões. Abaixo disso, o teto de um segundo motor é demasiado baixo para compensar o conteúdo, as ligações e as ferramentas que exige.\n\nDepois, verifique três coisas nesse mercado: o motor local tem índice próprio (se não, o Google abrange-o)? Tem ferramenta própria para webmasters (se não, trate-o como satélite)? E tem ecossistema vertical próprio (se sim, reserve orçamento para presença, não apenas para classificação)?"
         confidence: 8
         reference:
           - docs/4-regional-markets/1-overview/en.md
@@ -161,6 +238,13 @@ data:
         question:
           en: Are Ecosia, Startpage, Qwant and MetaGer worth optimizing for?
           cn: Ecosia、Startpage、Qwant、MetaGer 值得优化吗？
+          de: 'Lohnt es sich, für Ecosia, Startpage, Qwant und MetaGer zu optimieren?'
+          es: '¿Vale la pena optimizar para Ecosia, Startpage, Qwant y MetaGer?'
+          ja: 'Ecosia、Startpage、Qwant、MetaGerへの最適化は価値がありますか？'
+          ko: 'Ecosia, Startpage, Qwant, MetaGer를 위한 최적화는 할 만한가요?'
+          pl: 'Czy warto optymalizować stronę pod Ecosię, Startpage, Qwant i MetaGer?'
+          pt-br: 'Vale a pena otimizar para Ecosia, Startpage, Qwant e MetaGer?'
+          pt-pt: 'Vale a pena otimizar para o Ecosia, o Startpage, o Qwant e o MetaGer?'
         answer:
           en: |
             Not on their own. They sit between 1% and 2% in Germany, France,
@@ -178,6 +262,13 @@ data:
             它们的意义在另外两点：一是标示那几个国家隐私议题的强度；
             二是其中两个（Ecosia，以及离开 Bing 之后的 Qwant）跑的索引
             你可能已经覆盖了。
+          de: "Für sich genommen nicht. In Deutschland, Frankreich, den Niederlanden und Österreich liegen sie zwischen 1 % und 2 % – real genug für eine Tabelle, aber zu klein für eine eigene Strategie.\n\nAus zwei anderen Gründen sind sie dennoch relevant: Sie zeigen, wie stark die Datenschutzdebatte in diesen Märkten ist, und zwei von ihnen (Ecosia und Qwant, seit es Bing hinter sich gelassen hat) laufen auf einem Index, den du womöglich schon abdeckst."
+          es: "No por sí solos. Se sitúan entre el 1 % y el 2 % en Alemania, Francia, los Países Bajos y Austria: lo bastante reales para aparecer en una tabla, pero demasiado pequeños para justificar una estrategia aparte.\n\nImportan por otras dos razones: muestran lo fuerte que es la conversación sobre privacidad en esos mercados, y dos de ellos (Ecosia y Qwant, desde que dejó atrás Bing) funcionan con un índice que quizá ya tengas cubierto."
+          ja: "それ単体では価値は高くありません。ドイツ、フランス、オランダ、オーストリアでのシェアは1〜2%で、表に載せる程度の存在感はあるものの、独自の戦略を立てるには小さすぎます。\n\nただし、別の2つの理由で意味があります。これらの市場でプライバシーへの関心がどれほど強いかを示していること、そしてそのうち2つ（Ecosiaと、Bingから離れて以降のQwant）は、すでに対策済みかもしれないインデックスで動いていることです。"
+          ko: "그 자체로는 가치가 크지 않습니다. 독일, 프랑스, 네덜란드, 오스트리아에서 1~2% 수준으로, 표에 올릴 만큼은 실재하지만 별도 전략을 세우기에는 너무 작습니다.\n\n다만 다른 두 가지 이유로 의미가 있습니다. 해당 시장에서 개인정보 보호 논의가 얼마나 강한지를 보여 주고, 그중 둘(Ecosia와, Bing을 떠난 이후의 Qwant)은 이미 대응했을 수도 있는 색인 위에서 동작한다는 점입니다."
+          pl: "Same w sobie – nie. W Niemczech, Francji, Holandii i Austrii mają od 1% do 2% – dość, by pojawić się w tabeli, ale za mało, by uzasadnić osobną strategię.\n\nMają znaczenie z dwóch innych powodów: pokazują, jak silna jest na tych rynkach dyskusja o prywatności, a dwie z nich (Ecosia oraz Qwant, odkąd porzucił Bing) działają na indeksie, który być może już obejmujesz."
+          pt-br: "Não por si sós. Elas ficam entre 1% e 2% na Alemanha, França, Países Baixos e Áustria: reais o bastante para aparecer numa tabela, mas pequenas demais para justificar uma estratégia separada.\n\nImportam por outras duas razões: mostram o quanto a conversa sobre privacidade é forte nesses mercados, e duas delas (Ecosia e o Qwant, desde que deixou o Bing para trás) rodam num índice que você talvez já tenha coberto."
+          pt-pt: "Não por si só. Ficam entre 1% e 2% na Alemanha, França, Países Baixos e Áustria: reais o suficiente para aparecer numa tabela, mas demasiado pequenos para justificar uma estratégia separada.\n\nImportam por duas outras razões: mostram o quão forte é a conversa sobre privacidade nesses mercados, e dois deles (o Ecosia e o Qwant, desde que deixou o Bing para trás) funcionam num índice que talvez já tenha abrangido."
         confidence: 8
         reference:
           - docs/4-regional-markets/1-overview/en.md

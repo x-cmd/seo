@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: vietnam-market-share
         question:
           en: What is Vietnam's search engine market share?
           cn: 越南搜索引擎的市场份额是多少？
+          de: 'Wie sehen die Marktanteile der Suchmaschinen in Vietnam aus?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en Vietnam?'
+          ja: 'ベトナムの検索エンジンの市場シェアはどうなっていますか?'
+          ko: '베트남의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jaki jest udział wyszukiwarek w rynku w Wietnamie?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca no Vietnã?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa no Vietname?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Google
@@ -25,6 +39,13 @@ data:
 
             Bing 在这里反常地小——0.7%，而全球平均约 4%——说明光靠
             Windows 默认设置撑不起一个市场。
+          de: "Jahresdurchschnitt 2025, alle Geräte, laut StatCounter: Google 94,2 %, CocCoc 4,4 %, Bing 0,7 %, Yahoo! 0,5 %, DuckDuckGo 0,1 %. Cốc Cốc stieg in derselben Datenreihe bis Herbst 2025 auf etwa 5,6 %.\n\nBing ist hier ungewöhnlich klein – 0,7 % gegenüber einem weltweiten Durchschnitt von rund 4 % –, was zeigt, dass Windows-Standardeinstellungen allein keinen Markt tragen."
+          es: "Medias anuales de 2025, todos los dispositivos, según StatCounter: Google 94,2 %, CocCoc 4,4 %, Bing 0,7 %, Yahoo! 0,5 %, DuckDuckGo 0,1 %. Cốc Cốc subió hasta cerca del 5,6 % en otoño de 2025 en la misma serie.\n\nBing es inusualmente pequeño aquí (0,7 % frente a una media mundial de ~4 %), lo que demuestra que los valores predeterminados de Windows por sí solos no sostienen un mercado."
+          ja: "StatCounter による 2025 年通年の平均値(全デバイス)は、Google 94.2%、CocCoc 4.4%、Bing 0.7%、Yahoo! 0.5%、DuckDuckGo 0.1% です。同じ集計で、Cốc Cốc は 2025 年の秋に約 5.6% まで上昇しました。\n\nBing は世界平均の約 4% に対してここでは 0.7% と、異例に小さい水準です。Windows の既定設定だけでは市場を握れないことが分かります。"
+          ko: "StatCounter 기준 2025년 연평균(전체 기기)은 Google 94.2%, CocCoc 4.4%, Bing 0.7%, Yahoo! 0.5%, DuckDuckGo 0.1%입니다. 같은 통계에서 Cốc Cốc은 2025년 가을 약 5.6%까지 올랐습니다.\n\nBing은 전 세계 평균 약 4%에 비해 0.7%로 이례적으로 작은데, Windows 기본 설정만으로는 시장을 장악할 수 없음을 보여 줍니다."
+          pl: "Średnie roczne za 2025 r., wszystkie urządzenia, według StatCounter: Google 94,2%, CocCoc 4,4%, Bing 0,7%, Yahoo! 0,5%, DuckDuckGo 0,1%. Cốc Cốc w tej samej serii danych wzrósł do ok. 5,6% jesienią 2025 r.\n\nBing jest tu niezwykle mały – 0,7% wobec ok. 4% średniej światowej – co pokazuje, że same ustawienia domyślne Windows nie wystarczą, by zdobyć rynek."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 94,2%, CocCoc 4,4%, Bing 0,7%, Yahoo! 0,5%, DuckDuckGo 0,1%. O Cốc Cốc subiu para cerca de 5,6% no outono de 2025 na mesma série.\n\nO Bing é incomumente pequeno aqui (0,7% contra uma média global de ~4%), o que mostra que os padrões do Windows, por si sós, não sustentam um mercado."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 94,2 %, CocCoc 4,4 %, Bing 0,7 %, Yahoo! 0,5 %, DuckDuckGo 0,1 %. O Cốc Cốc subiu para cerca de 5,6 % no outono de 2025 na mesma série.\n\nO Bing é invulgarmente pequeno aqui (0,7 % contra uma média mundial de ~4 %), o que mostra que as predefinições do Windows, por si sós, não sustentam um mercado."
         confidence: 9
         reference:
           - docs/4-regional-markets/5-vietnam/en.md
@@ -34,6 +55,13 @@ data:
         question:
           en: Does Cốc Cốc have its own search index?
           cn: Cốc Cốc 有自己的搜索索引吗？
+          de: 'Hat Cốc Cốc einen eigenen Suchindex?'
+          es: '¿Cốc Cốc tiene su propio índice de búsqueda?'
+          ja: 'Cốc Cốc は独自の検索インデックスを持っていますか?'
+          ko: 'Cốc Cốc은 자체 검색 색인을 갖고 있나요?'
+          pl: 'Czy Cốc Cốc ma własny indeks wyszukiwania?'
+          pt-br: 'O Cốc Cốc tem o próprio índice de busca?'
+          pt-pt: 'O Cốc Cốc tem o seu próprio índice de pesquisa?'
         answer:
           en: |
             Yes. Cốc Cốc crawls the Vietnamese web with its own bot
@@ -52,6 +80,13 @@ data:
 
             目前还在自爬自排、达到国家级规模的引擎名单很短：Google、
             Bing、Yandex、百度、Naver、Seznam，再加 Cốc Cốc。
+          de: "Ja. Cốc Cốc crawlt das vietnamesische Web mit einem eigenen Bot (coccocbot / coccocbot-web) und rankt seinen eigenen Index mit auf Vietnamesisch abgestimmten Signalen. Es ist weder ein Wrapper noch eine Metasuche und wird in einem eigenen Chromium-basierten Browser ausgeliefert.\n\nDie Liste der Suchmaschinen, die ihr nationales Web noch in großem Maßstab selbst crawlen und ranken, ist kurz: Google, Bing, Yandex, Baidu, Naver, Seznam und Cốc Cốc."
+          es: "Sí. Cốc Cốc rastrea la web vietnamita con su propio bot (coccocbot / coccocbot-web) y posiciona su propio índice con señales ajustadas al vietnamita. No es un wrapper ni un metabuscador, y viene integrado en su propio navegador basado en Chromium.\n\nLa lista de buscadores que aún rastrean y posicionan a gran escala su web nacional es corta: Google, Bing, Yandex, Baidu, Naver, Seznam y Cốc Cốc."
+          ja: "はい。Cốc Cốc は独自のボット(coccocbot / coccocbot-web)でベトナム語のウェブをクロールし、ベトナム語向けに調整したシグナルで独自のインデックスをランキングしています。他社エンジンのラッパーでもメタ検索でもなく、Chromium ベースの独自ブラウザーに組み込まれて提供されています。\n\n自国のウェブを大規模に自前でクロールしてランキングしている検索エンジンは多くなく、Google、Bing、Yandex、Baidu、Naver、Seznam、そして Cốc Cốc だけです。"
+          ko: "네. Cốc Cốc은 자체 봇(coccocbot / coccocbot-web)으로 베트남어 웹을 크롤링하고, 베트남어에 맞게 조정한 신호로 자체 색인의 순위를 매깁니다. 래퍼도 메타 검색도 아니며, Chromium 기반의 자체 브라우저에 포함되어 제공됩니다.\n\n자국 웹을 대규모로 직접 크롤링하고 순위를 매기는 검색 엔진은 Google, Bing, Yandex, Baidu, Naver, Seznam, Cốc Cốc 정도로 많지 않습니다."
+          pl: "Tak. Cốc Cốc indeksuje wietnamski internet własnym robotem (coccocbot / coccocbot-web) i szereguje wyniki z własnego indeksu, używając sygnałów dostrojonych do języka wietnamskiego. Nie jest nakładką na inną wyszukiwarkę ani metawyszukiwarką, a dostarczany jest we własnej przeglądarce opartej na Chromium.\n\nLista wyszukiwarek, które nadal samodzielnie przeszukują i oceniają krajowy internet na dużą skalę, jest krótka: Google, Bing, Yandex, Baidu, Naver, Seznam i Cốc Cốc."
+          pt-br: "Sim. O Cốc Cốc rastreia a web vietnamita com o próprio bot (coccocbot / coccocbot-web) e ranqueia o próprio índice com sinais ajustados para o vietnamita. Não é um wrapper nem um metabuscador, e vem embutido em um navegador próprio baseado em Chromium.\n\nA lista de mecanismos que ainda rastreiam e ranqueiam a web nacional em larga escala por conta própria é curta: Google, Bing, Yandex, Baidu, Naver, Seznam e Cốc Cốc."
+          pt-pt: "Sim. O Cốc Cốc rastreia a web vietnamita com o seu próprio bot (coccocbot / coccocbot-web) e classifica o seu próprio índice com sinais ajustados ao vietnamita. Não é um wrapper nem um metamotor de pesquisa, e vem integrado num navegador próprio baseado em Chromium.\n\nA lista de motores que ainda rastreiam e classificam a web nacional em grande escala por conta própria é curta: Google, Bing, Yandex, Baidu, Naver, Seznam e Cốc Cốc."
         confidence: 9
         reference:
           - docs/4-regional-markets/5-vietnam/en.md
@@ -61,6 +96,13 @@ data:
         question:
           en: How should I handle Vietnamese diacritics in content and URLs?
           cn: 越南语的声调符号在内容和 URL 里该怎么处理？
+          de: 'Wie gehe ich mit vietnamesischen Diakritika in Inhalten und URLs um?'
+          es: '¿Cómo debo tratar los signos diacríticos del vietnamita en el contenido y las URL?'
+          ja: 'コンテンツや URL のベトナム語の発音記号はどう扱うべきですか?'
+          ko: '콘텐츠와 URL에서 베트남어 성조·발음 부호는 어떻게 처리해야 하나요?'
+          pl: 'Jak postępować z wietnamskimi znakami diakrytycznymi w treściach i adresach URL?'
+          pt-br: 'Como devo tratar os diacríticos do vietnamita em conteúdo e URLs?'
+          pt-pt: 'Como devo tratar os diacríticos do vietnamita no conteúdo e nos URL?'
         answer:
           en: |
             Content: keep full, correct Vietnamese with all tone and
@@ -80,6 +122,13 @@ data:
 
             URL：转写成 ASCII（nha-hang-ha-noi），并让 CMS 一致地执行。
             要避免的错误是不一致——同一个词一处带符号一处不带。
+          de: "Inhalt: Schreibe vollständiges, korrektes Vietnamesisch mit allen Ton- und Vokalzeichen – in Titeln, Beschreibungen, Fließtext und Alt-Texten. Nutzer tippen Suchanfragen oft ohne Diakritika (nha hang statt nhà hàng), aber das Matching ist das Problem der Suchmaschine – kein Grund, die Zeichen aus deinen Inhalten zu entfernen.\n\nURLs: Transliteriere nach ASCII (nha-hang-ha-noi) und lass das CMS das durchgängig erledigen. Zu vermeiden ist Inkonsistenz – dasselbe Wort an einer Stelle mit und an anderer ohne Zeichen."
+          es: "Contenido: mantén el vietnamita completo y correcto, con todas las marcas de tono y vocales, en títulos, descripciones, cuerpo y texto alternativo. Los usuarios suelen escribir sus consultas sin diacríticos (nha hang por nhà hàng), pero ese es un problema de coincidencia que debe resolver el buscador, no un motivo para quitar las marcas de tu contenido.\n\nURL: translitera a ASCII (nha-hang-ha-noi) y haz que el CMS lo haga de forma coherente. El error que hay que evitar es la incoherencia: la misma palabra con marcas en un sitio y sin ellas en otro."
+          ja: "コンテンツ:タイトル、ディスクリプション、本文、alt テキストのいずれでも、声調記号と母音記号をすべて含めた正しいベトナム語で書いてください。ユーザーは発音記号なしでクエリを入力することがよくあります(nhà hàng を nha hang と入力するなど)が、それは検索エンジン側が解決すべきマッチングの問題であり、コンテンツから記号を取り除く理由にはなりません。\n\nURL:ASCII に変換(nha-hang-ha-noi)し、CMS で一貫して処理させてください。避けるべきなのは不統一で、同じ単語を場所によって記号ありと記号なしで混在させることです。"
+          ko: "콘텐츠: 제목, 설명, 본문, 대체 텍스트 모두에서 성조와 모음 부호를 빠짐없이 갖춘 정확한 베트남어로 작성하세요. 사용자는 검색어를 부호 없이 입력하는 경우가 많지만(nhà hàng 대신 nha hang), 이는 검색 엔진이 해결해야 할 매칭 문제이지 콘텐츠에서 부호를 지울 이유가 아닙니다.\n\nURL: ASCII로 음역(nha-hang-ha-noi)하고 CMS가 일관되게 처리하도록 하세요. 피해야 할 것은 불일치로, 같은 단어를 어떤 곳에서는 부호를 붙이고 다른 곳에서는 빼는 경우입니다."
+          pl: "Treść: zachowaj pełny, poprawny język wietnamski ze wszystkimi znakami tonów i samogłosek – w tytułach, opisach, tekście głównym i tekstach alternatywnych. Użytkownicy często wpisują zapytania bez znaków diakrytycznych (nha hang zamiast nhà hàng), ale dopasowanie to problem wyszukiwarki, a nie powód, by usuwać znaki z treści.\n\nAdresy URL: transliteruj do ASCII (nha-hang-ha-noi) i niech CMS robi to konsekwentnie. Błędem, którego należy unikać, jest niekonsekwencja – to samo słowo ze znakami w jednym miejscu i bez w innym."
+          pt-br: "Conteúdo: mantenha o vietnamita completo e correto, com todas as marcas de tom e de vogal, em títulos, descrições, corpo do texto e texto alternativo. Os usuários costumam digitar consultas sem diacríticos (nha hang em vez de nhà hàng), mas esse é um problema de correspondência que o mecanismo de busca deve resolver, não um motivo para remover as marcas do seu conteúdo.\n\nURLs: transliterar para ASCII (nha-hang-ha-noi) e fazer o CMS fazer isso de forma consistente. O erro a evitar é a inconsistência: a mesma palavra com marcas em um lugar e sem marcas em outro."
+          pt-pt: "Conteúdo: mantenha o vietnamita completo e correto, com todas as marcas de tom e de vogal, em títulos, descrições, corpo do texto e texto alternativo. Os utilizadores costumam escrever pesquisas sem diacríticos (nha hang em vez de nhà hàng), mas esse é um problema de correspondência que o motor de pesquisa deve resolver, não um motivo para remover as marcas do seu conteúdo.\n\nURL: transliterar para ASCII (nha-hang-ha-noi) e fazer com que o CMS o faça de forma consistente. O erro a evitar é a inconsistência: a mesma palavra com marcas num sítio e sem marcas noutro."
         confidence: 9
         reference:
           - docs/4-regional-markets/5-vietnam/en.md
@@ -89,6 +138,13 @@ data:
         question:
           en: Is Cốc Cốc worth optimizing for?
           cn: Cốc Cốc 值得优化吗？
+          de: 'Lohnt sich die Optimierung für Cốc Cốc?'
+          es: '¿Vale la pena optimizar para Cốc Cốc?'
+          ja: 'Cốc Cốc 向けに最適化する価値はありますか?'
+          ko: 'Cốc Cốc 최적화는 할 만한 가치가 있나요?'
+          pl: 'Czy warto optymalizować pod Cốc Cốc?'
+          pt-br: 'Vale a pena otimizar para o Cốc Cốc?'
+          pt-pt: 'Vale a pena otimizar para o Cốc Cốc?'
         answer:
           en: |
             It costs almost nothing, so yes. There is no separate
@@ -106,6 +162,13 @@ data:
 
             但不要为它单独建内容策略。为 Google 写好越南语，Cốc Cốc 的
             爬虫自然会找到并排序同样的页面。
+          de: "Es kostet fast nichts, also ja. Ein eigenes Einreichungsportal wie die Search Console gibt es nicht – der Weg hinein ist die Crawlbarkeit: Erlaube coccocbot in der robots.txt. Diese eine Zeile deckt die 4–6 % der vietnamesischen Suche ab, die Cốc Cốc hält.\n\nBaue dafür keine separate Content-Strategie auf. Schreibe gutes Vietnamesisch für Google, und der Crawler von Cốc Cốc findet und rankt dieselben Seiten."
+          es: "Cuesta casi nada, así que sí. No hay un portal de envío independiente comparable a Search Console: la vía de entrada es ser rastreable, es decir, permitir coccocbot en robots.txt. Esa única línea cubre el 4-6 % de la búsqueda vietnamita que tiene Cốc Cốc.\n\nNo construyas una estrategia de contenido aparte para él. Escribe buen vietnamita para Google y el rastreador de Cốc Cốc encontrará y posicionará las mismas páginas."
+          ja: "ほとんどコストがかからないので、やる価値はあります。Search Console に相当する独立した送信ポータルはなく、入口はクロール可能であることです。robots.txt で coccocbot を許可してください。この 1 行で、Cốc Cốc が占めるベトナムの検索の 4~6% をカバーできます。\n\n専用のコンテンツ戦略を立てる必要はありません。Google 向けに質の高いベトナム語で書けば、Cốc Cốc のクローラーも同じページを見つけてランキングします。"
+          ko: "비용이 거의 들지 않으니 할 만합니다. Search Console에 필적하는 별도의 제출 포털은 없고, 진입 방법은 크롤링이 가능하도록 하는 것입니다. robots.txt에서 coccocbot을 허용하세요. 이 한 줄로 Cốc Cốc이 차지하는 베트남 검색의 4~6%를 커버할 수 있습니다.\n\n별도의 콘텐츠 전략을 세울 필요는 없습니다. Google을 위해 좋은 베트남어 콘텐츠를 쓰면 Cốc Cốc의 크롤러도 같은 페이지를 찾아 순위를 매깁니다."
+          pl: "Kosztuje to prawie nic, więc tak. Nie ma osobnego portalu do zgłoszeń porównywalnego z Search Console – wejściem jest bycie dostępnym dla robota: zezwól coccocbotowi w pliku robots.txt. Ta jedna linijka obejmuje 4–6% wietnamskiego wyszukiwania, które należy do Cốc Cốc.\n\nNie buduj dla niego osobnej strategii treści. Pisz dobrą wietnamszczyznę pod Google, a robot Cốc Cốc znajdzie i oceni te same strony."
+          pt-br: "Custa quase nada, então sim. Não há um portal de envio separado comparável ao Search Console; a porta de entrada é ser rastreável: permita o coccocbot no robots.txt. Essa única linha cobre os 4–6% da busca vietnamita que o Cốc Cốc detém.\n\nNão monte uma estratégia de conteúdo separada para ele. Escreva um bom vietnamita para o Google, e o rastreador do Cốc Cốc encontrará e ranqueará as mesmas páginas."
+          pt-pt: "Custa quase nada, por isso sim. Não existe um portal de submissão separado comparável à Search Console; a porta de entrada é ser rastreável: permita o coccocbot no robots.txt. Essa única linha cobre os 4–6 % da pesquisa vietnamita que o Cốc Cốc detém.\n\nNão crie uma estratégia de conteúdo separada para ele. Escreva bom vietnamita para a Google, e o rastreador do Cốc Cốc encontrará e classificará as mesmas páginas."
         confidence: 8
         reference:
           - docs/4-regional-markets/5-vietnam/en.md
@@ -115,6 +178,13 @@ data:
         question:
           en: Will my English-language site reach Vietnamese users?
           cn: 我的英文站能覆盖到越南用户吗？
+          de: 'Erreicht meine englischsprachige Website vietnamesische Nutzer?'
+          es: '¿Mi sitio en inglés llegará a los usuarios vietnamitas?'
+          ja: '英語のサイトでベトナムのユーザーにリーチできますか?'
+          ko: '영어로 된 내 사이트가 베트남 사용자에게 도달할까요?'
+          pl: 'Czy moja anglojęzyczna witryna dotrze do wietnamskich użytkowników?'
+          pt-br: 'Meu site em inglês alcançará usuários vietnamitas?'
+          pt-pt: 'O meu site em inglês chegará aos utilizadores vietnamitas?'
         answer:
           en: |
             Assume not, organically. Vietnamese users search in
@@ -133,6 +203,13 @@ data:
 
             这和韩国、日本、捷克的规则一样：本地语言是入场券，而机器
             翻译对用户和对引擎读起来都是机器翻译。
+          de: "Geh davon aus: organisch nein. Vietnamesische Nutzer suchen auf Vietnamesisch, und eine Seite ganz ohne Vietnamesisch hat nichts, womit die Suchanfrage übereinstimmen könnte. Wenn der Markt wichtig ist, müssen die Inhalte auf Vietnamesisch geschrieben sein – nicht Wort für Wort übersetzt.\n\nEs gilt dieselbe Regel wie in Korea, Japan und Tschechien: Die Landessprache ist die Eintrittskarte, und maschinelle Übersetzung wirkt auf Nutzer und Suchmaschine gleichermaßen wie maschinelle Übersetzung."
+          es: "Asume que no, de forma orgánica. Los usuarios vietnamitas buscan en vietnamita, y una página sin nada de vietnamita no tiene nada con lo que pueda coincidir la consulta. Si el mercado te importa, el contenido tiene que estar escrito en vietnamita, no traducido palabra por palabra.\n\nEs la misma regla que en Corea, Japón y la República Checa: el idioma local es la entrada, y la traducción automática se nota como traducción automática tanto para el usuario como para el buscador."
+          ja: "オーガニックではリーチできないと考えてください。ベトナムのユーザーはベトナム語で検索するため、ベトナム語が一切ないページにはクエリと一致する要素がありません。その市場が重要なら、単語ごとに訳すのではなく、ベトナム語として書かれたコンテンツが必要です。\n\nこれは韓国、日本、チェコと同じルールです。現地の言語が入場券であり、機械翻訳は、ユーザーにも検索エンジンにも機械翻訳だと見抜かれます。"
+          ko: "자연 검색으로는 도달하지 못한다고 보는 것이 좋습니다. 베트남 사용자는 베트남어로 검색하기 때문에, 베트남어가 전혀 없는 페이지에는 검색어와 일치할 요소가 없습니다. 그 시장이 중요하다면 단어 단위로 번역한 글이 아니라 처음부터 베트남어로 쓴 콘텐츠가 필요합니다.\n\n한국, 일본, 체코와 같은 원칙입니다. 현지 언어가 입장권이며, 기계 번역은 사용자와 검색 엔진 모두에게 기계 번역으로 읽힙니다."
+          pl: "Załóż, że organicznie nie. Wietnamscy użytkownicy szukają po wietnamsku, a strona bez ani jednego słowa po wietnamsku nie ma niczego, do czego mogłoby się dopasować zapytanie. Jeśli ten rynek jest dla Ciebie ważny, treści muszą być napisane po wietnamsku, a nie tłumaczone słowo po słowie.\n\nTa sama zasada obowiązuje w Korei, Japonii i Czechach: język lokalny to bilet wstępu, a tłumaczenie maszynowe czyta się jak tłumaczenie maszynowe – zarówno dla użytkownika, jak i dla wyszukiwarki."
+          pt-br: "Presuma que não, de forma orgânica. Usuários vietnamitas pesquisam em vietnamita, e uma página sem nenhum vietnamita não tem nada com que a consulta possa corresponder. Se o mercado importa, o conteúdo precisa ser escrito em vietnamita, e não traduzido palavra por palavra.\n\nÉ a mesma regra da Coreia, do Japão e da República Tcheca: o idioma local é o ingresso, e a tradução automática é percebida como tradução automática tanto pelo usuário quanto pelo mecanismo de busca."
+          pt-pt: "Parta do princípio de que não, de forma orgânica. Os utilizadores vietnamitas pesquisam em vietnamita, e uma página sem qualquer vietnamita não tem nada com que a pesquisa possa corresponder. Se o mercado é importante, o conteúdo tem de ser escrito em vietnamita, e não traduzido palavra a palavra.\n\nÉ a mesma regra da Coreia, do Japão e da República Checa: a língua local é o bilhete de entrada, e a tradução automática é percebida como tradução automática tanto pelo utilizador como pelo motor de pesquisa."
         confidence: 9
         reference:
           - docs/4-regional-markets/5-vietnam/en.md

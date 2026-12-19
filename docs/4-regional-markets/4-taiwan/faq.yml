@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: taiwan-market-share
         question:
           en: What is Taiwan's search engine market share?
           cn: 台湾搜索引擎的市场份额是多少？
+          de: 'Wie hoch sind die Marktanteile der Suchmaschinen in Taiwan?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en Taiwán?'
+          ja: '台湾の検索エンジン市場のシェアはどうなっていますか？'
+          ko: '대만의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jakie są udziały wyszukiwarek w rynku na Tajwanie?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca em Taiwan?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa em Taiwan?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Google
@@ -26,6 +40,13 @@ data:
             设备拆分更重要：桌面端是 Google 65.7%、Yahoo! 17.1%、
             Bing 16.7%——真正的三方竞争；移动端则是 Google 87.6%。
             只有当台湾流量在桌面端时，Bing 才值得覆盖。
+          de: "Jahresdurchschnitt 2025, alle Geräte, laut StatCounter: Google 79,6 %, Yahoo! Taiwan 13,3 %, Bing 6,5 %. Alles andere liegt unter 0,5 %.\n\nDie Aufteilung nach Geräten ist wichtig: Auf dem Desktop kommt Google auf 65,7 %, Yahoo! auf 17,1 % und Bing auf 16,7 % – ein echter Dreikampf –, mobil sind es dagegen 87,6 % Google. Bing lohnt sich nur, wenn dein taiwanischer Traffic vom Desktop kommt."
+          es: "Promedios de todo 2025, en todos los dispositivos, según StatCounter: Google 79,6 %, Yahoo! Taiwan 13,3 %, Bing 6,5 %. Todo lo demás está por debajo del 0,5 %.\n\nLa división por dispositivo importa: en escritorio, Google tiene el 65,7 %, Yahoo! el 17,1 % y Bing el 16,7 %, una verdadera contienda a tres bandas, mientras que en móvil Google alcanza el 87,6 %. Cubrir Bing solo vale la pena si tu tráfico taiwanés es de escritorio."
+          ja: "StatCounter による2025年通年・全デバイスの平均は、Google 79.6%、Yahoo! Taiwan 13.3%、Bing 6.5%で、それ以外はすべて0.5%未満です。\n\nデバイス別の内訳が重要です。デスクトップでは Google 65.7%、Yahoo! 17.1%、Bing 16.7%と三つ巴の争いですが、モバイルでは Google が87.6%を占めます。Bing への対応が意味を持つのは、台湾からのトラフィックがデスクトップ中心の場合だけです。"
+          ko: "StatCounter의 2025년 연간 평균(전체 기기 기준)은 Google 79.6%, Yahoo! Taiwan 13.3%, Bing 6.5%이며, 나머지는 모두 0.5% 미만입니다.\n\n기기별 구성이 중요합니다. 데스크톱에서는 Google 65.7%, Yahoo! 17.1%, Bing 16.7%로 3파전이지만, 모바일에서는 Google이 87.6%입니다. Bing은 대만 트래픽이 데스크톱 위주일 때만 대응할 가치가 있습니다."
+          pl: "Średnie roczne za 2025 rok, wszystkie urządzenia, według StatCounter: Google 79,6%, Yahoo! Taiwan 13,3%, Bing 6,5%. Wszystko inne jest poniżej 0,5%.\n\nPodział według urządzeń ma znaczenie: na desktopie Google ma 65,7%, Yahoo! 17,1%, a Bing 16,7% – to prawdziwa walka trójstronna – natomiast na urządzeniach mobilnych Google ma 87,6%. Bing warto obsługiwać tylko wtedy, gdy twój ruch z Tajwanu pochodzi z desktopa."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 79,6%, Yahoo! Taiwan 13,3%, Bing 6,5%. Todo o resto fica abaixo de 0,5%.\n\nA divisão por dispositivo importa: no desktop, o Google tem 65,7%, o Yahoo! 17,1% e o Bing 16,7%, uma disputa de verdade entre três; no celular, o Google chega a 87,6%. Cobrir o Bing só vale a pena se o seu tráfego de Taiwan for de desktop."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 79,6 %, Yahoo! Taiwan 13,3 %, Bing 6,5 %. Todo o resto fica abaixo de 0,5 %.\n\nA divisão por dispositivo importa: no computador, a Google tem 65,7 %, o Yahoo! 17,1 % e o Bing 16,7 %, uma disputa a três a sério; no telemóvel, a Google chega aos 87,6 %. Cobrir o Bing só compensa se o seu tráfego de Taiwan for de computador."
         confidence: 9
         reference:
           - docs/4-regional-markets/4-taiwan/en.md
@@ -35,6 +56,13 @@ data:
         question:
           en: Does Yahoo! Taiwan use Google's search results, like Yahoo! JAPAN?
           cn: Yahoo! 台湾和 Yahoo! JAPAN 一样用 Google 的结果吗？
+          de: 'Nutzt Yahoo! Taiwan wie Yahoo! JAPAN die Suchergebnisse von Google?'
+          es: '¿Yahoo! Taiwan usa los resultados de búsqueda de Google, como Yahoo! JAPAN?'
+          ja: 'Yahoo! Taiwan は Yahoo! JAPAN と同じように、Google の検索結果を使っていますか？'
+          ko: 'Yahoo! Taiwan도 Yahoo! JAPAN처럼 Google의 검색 결과를 사용하나요?'
+          pl: 'Czy Yahoo! Taiwan, podobnie jak Yahoo! JAPAN, korzysta z wyników wyszukiwania Google?'
+          pt-br: 'O Yahoo! Taiwan usa os resultados de busca do Google, como o Yahoo! JAPAN?'
+          pt-pt: 'O Yahoo! Taiwan usa os resultados de pesquisa da Google, como o Yahoo! JAPAN?'
         answer:
           en: |
             Yes — Yahoo! Taiwan serves organic results from Google's index,
@@ -52,6 +80,13 @@ data:
 
             不同的是呈现：检查标题和描述在 Yahoo! 台湾版式里怎么渲染，
             和日本一样是标题标签的功夫。
+          de: "Ja – Yahoo! Taiwan liefert organische Ergebnisse aus dem Index von Google, im selben Wrapper-Modell wie in Japan. Es gibt also kein Webmaster-Tool von Yahoo! Taiwan zum Einreichen, keinen separaten Index, in dem man gefunden werden müsste, und kein zweites Linkprofil, das man aufbauen müsste. Die Arbeit für Google zahlt auch hier ein.\n\nAnders ist die Darstellung: Prüfe, wie deine Titel und Beschreibungen im Layout von Yahoo! Taiwan angezeigt werden – dieselbe Sorgfalt beim Title-Tag wie in Japan."
+          es: "Sí: Yahoo! Taiwan sirve resultados orgánicos del índice de Google, con el mismo esquema de envoltorio que en Japón. Por eso no hay una herramienta para webmasters de Yahoo! Taiwan donde enviar contenido, ni un índice aparte en el que aparecer, ni un segundo perfil de enlaces que construir. El trabajo hecho para Google se traslada.\n\nLo que cambia es la presentación: revisa cómo se muestran tus títulos y descripciones en el diseño de Yahoo! Taiwan, con el mismo cuidado de la etiqueta de título que en Japón."
+          ja: "はい。Yahoo! Taiwan は Google のインデックスから得たオーガニック検索結果を表示しており、日本と同じラッパー型のサービスです。そのため、送信先となる Yahoo! Taiwan のウェブマスターツールも、別個のインデックスも、2つ目の被リンクプロファイルを築く必要もありません。Google 向けの施策がそのまま通用します。\n\n違うのは見せ方です。Yahoo! Taiwan のレイアウトでタイトルやディスクリプションがどう表示されるかを確認してください。日本と同様に、タイトルタグへの配慮が必要です。"
+          ko: "네. Yahoo! Taiwan은 일본과 같은 래퍼 구조로 Google의 색인에서 가져온 자연 검색 결과를 제공합니다. 따라서 제출할 Yahoo! Taiwan 웹마스터 도구도, 별도로 노출되어야 할 색인도, 새로 쌓아야 할 두 번째 링크 프로필도 없습니다. Google을 위해 한 작업이 그대로 적용됩니다.\n\n다른 점은 표시 방식입니다. Yahoo! Taiwan의 레이아웃에서 제목과 설명이 어떻게 표시되는지 확인하세요. 일본에서와 마찬가지로 title 태그를 신경 써야 합니다."
+          pl: "Tak – Yahoo! Taiwan wyświetla wyniki organiczne z indeksu Google, w takim samym modelu nakładki jak w Japonii. Nie ma więc narzędzia Yahoo! Taiwan dla webmasterów, do którego można coś zgłosić, osobnego indeksu, w którym trzeba się znaleźć, ani drugiego profilu linków do zbudowania. Praca włożona w Google przenosi się dalej.\n\nRóżni się prezentacja: sprawdź, jak tytuły i opisy wyglądają w układzie Yahoo! Taiwan – to ta sama dbałość o tag title co w Japonii."
+          pt-br: "Sim — o Yahoo! Taiwan exibe resultados orgânicos do índice do Google, no mesmo formato de camada sobre o Google usado no Japão. Portanto, não há ferramenta para webmasters do Yahoo! Taiwan para enviar conteúdo, nem um índice separado em que aparecer, nem um segundo perfil de links para construir. O trabalho feito para o Google se aproveita.\n\nO que muda é a apresentação: veja como seus títulos e descrições aparecem no layout do Yahoo! Taiwan, com o mesmo cuidado com a title tag que no Japão."
+          pt-pt: "Sim — o Yahoo! Taiwan apresenta resultados orgânicos do índice da Google, no mesmo formato de camada sobre a Google usado no Japão. Por isso, não existe ferramenta para webmasters do Yahoo! Taiwan para submeter conteúdo, nem um índice separado em que aparecer, nem um segundo perfil de ligações para construir. O trabalho feito para a Google aproveita-se.\n\nO que muda é a apresentação: veja como os seus títulos e descrições aparecem no layout do Yahoo! Taiwan, com o mesmo cuidado com a title tag que no Japão."
         confidence: 9
         reference:
           - docs/4-regional-markets/4-taiwan/en.md
@@ -61,6 +96,13 @@ data:
         question:
           en: Can I serve Simplified Chinese content to Taiwan, or convert it?
           cn: 台湾可以直接用简体内容或转换版吗？
+          de: 'Kann ich Taiwan mit Inhalten in vereinfachtem Chinesisch bedienen oder diese konvertieren?'
+          es: '¿Puedo servir contenido en chino simplificado a Taiwán, o convertirlo?'
+          ja: '台湾向けに簡体字のコンテンツを出したり、変換したりしてもよいですか？'
+          ko: '대만 사용자에게 중국어 간체 콘텐츠를 제공하거나 변환해서 써도 되나요?'
+          pl: 'Czy mogę udostępniać na Tajwanie treści w chińskim uproszczonym albo je konwertować?'
+          pt-br: 'Posso servir conteúdo em chinês simplificado para Taiwan, ou convertê-lo?'
+          pt-pt: 'Posso servir conteúdo em chinês simplificado para Taiwan, ou convertê-lo?'
         answer:
           en: |
             You can, and it will underperform. Traditional Chinese
@@ -83,6 +125,13 @@ data:
             读者一眼就看出来。转换是兜底，不是策略。用繁体字和台湾自己的
             用词——軟體而非软件、影片而非视频——写进标题、描述、正文、
             alt 文本和结构化数据，并声明 zh-TW。
+          de: "Du kannst es, aber es schneidet schlechter ab. Traditionelles Chinesisch (zh-TW) und vereinfachtes Chinesisch (zh-CN) sind unterschiedliche Suchanfragen und keine Varianten derselben Anfrage – wer 網路 sucht, will Seiten, die 網路 schreiben, nicht 网络.\n\nDie Schriftkonvertierung von Google ordnet deine vereinfachte Seite zwar einer traditionellen Anfrage zu, aber der Leser, der darauf landet, bemerkt es sofort. Konvertierung ist ein Notbehelf, keine Strategie. Schreibe in traditionellen Schriftzeichen mit dem eigenen Vokabular Taiwans – 軟體 statt 软件, 影片 statt 视频 – in Titel, Beschreibung, Fließtext, Alt-Text und strukturierten Daten und deklariere zh-TW."
+          es: "Puedes, y rendirá peor. El chino tradicional (zh-TW) y el chino simplificado (zh-CN) son consultas distintas, no variantes de una misma consulta: un usuario que busca 網路 quiere páginas escritas con 網路, no con 网络.\n\nLa conversión de escritura de Google hará coincidir tu página en chino simplificado con una consulta en chino tradicional, pero el lector que llegue a ella lo notará de inmediato. La conversión es un recurso de emergencia, no una estrategia. Escribe en caracteres tradicionales con el vocabulario propio de Taiwán (軟體 y no 软件, 影片 y no 视频) en el título, la descripción, el cuerpo, el texto alternativo y los datos estructurados, y declara zh-TW."
+          ja: "できますが、成果は劣ります。繁体字中国語（zh-TW）と簡体字中国語（zh-CN）は、1つのクエリの表記違いではなく、別のクエリです。「網路」と検索するユーザーは、「网络」ではなく「網路」と書かれたページを求めています。\n\nGoogle の文字変換によって、簡体字のページが繁体字のクエリにマッチすることはありますが、そのページにたどり着いた読者はすぐに気づきます。変換はあくまで次善策であり、戦略ではありません。タイトル、ディスクリプション、本文、alt テキスト、構造化データのすべてを、台湾独自の語彙（「软件」ではなく「軟體」、「视频」ではなく「影片」）を使った繁体字で書き、zh-TW を宣言してください。"
+          ko: "가능하지만 성과는 떨어집니다. 중국어 번체(zh-TW)와 간체(zh-CN)는 하나의 검색어를 표기만 달리한 것이 아니라 서로 다른 검색어입니다. “網路”를 검색하는 사용자는 “网络”가 아니라 “網路”라고 쓴 페이지를 원합니다.\n\nGoogle의 문자 변환은 간체 페이지를 번체 검색어와 연결해 주지만, 그 페이지에 도착한 독자는 곧바로 알아차립니다. 변환은 차선책일 뿐 전략이 아닙니다. 제목, 설명, 본문, alt 텍스트, 구조화된 데이터를 모두 대만 고유의 어휘(“软件”이 아니라 “軟體”, “视频”가 아니라 “影片”)를 쓴 번체로 작성하고 zh-TW를 지정하세요."
+          pl: "Możesz, ale wypadnie to gorzej. Chiński tradycyjny (zh-TW) i uproszczony (zh-CN) to różne zapytania, a nie warianty jednego – użytkownik wpisujący 網路 chce stron, na których napisano 網路, a nie 网络.\n\nKonwersja pisma w Google dopasuje twoją stronę w chińskim uproszczonym do zapytania w tradycyjnym, ale czytelnik, który na nią trafi, od razu to zauważy. Konwersja to rozwiązanie awaryjne, a nie strategia. Pisz znakami tradycyjnymi i słownictwem używanym na Tajwanie – 軟體, a nie 软件, 影片, a nie 视频 – w tytule, opisie, treści, tekście alternatywnym i danych strukturalnych oraz zadeklaruj zh-TW."
+          pt-br: "Pode, e vai render menos. Chinês tradicional (zh-TW) e chinês simplificado (zh-CN) são consultas diferentes, não variantes de uma mesma consulta: um usuário que busca 網路 quer páginas escritas com 網路, não com 网络.\n\nA conversão de escrita do Google vai associar sua página em chinês simplificado a uma consulta em chinês tradicional, mas o leitor que chegar nela percebe na hora. Conversão é um recurso de emergência, não uma estratégia. Escreva em caracteres tradicionais com o vocabulário próprio de Taiwan (軟體 e não 软件, 影片 e não 视频) no título, na descrição, no corpo, no texto alternativo e nos dados estruturados, e declare zh-TW."
+          pt-pt: "Pode, e vai ter pior desempenho. O chinês tradicional (zh-TW) e o chinês simplificado (zh-CN) são consultas diferentes, não variantes de uma mesma consulta: um utilizador que pesquisa 網路 quer páginas escritas com 網路, não com 网络.\n\nA conversão de escrita da Google vai associar a sua página em chinês simplificado a uma consulta em chinês tradicional, mas o leitor que chegar a ela repara de imediato. A conversão é um recurso de emergência, não uma estratégia. Escreva em carateres tradicionais com o vocabulário próprio de Taiwan (軟體 e não 软件, 影片 e não 视频) no título, na descrição, no corpo, no texto alternativo e nos dados estruturados, e declare zh-TW."
         confidence: 9
         reference:
           - docs/4-regional-markets/4-taiwan/en.md
@@ -92,6 +141,13 @@ data:
         question:
           en: Should I optimize for Baidu to reach Taiwan?
           cn: 要覆盖台湾，需要做百度吗？
+          de: 'Sollte ich für Baidu optimieren, um Taiwan zu erreichen?'
+          es: '¿Debo optimizar para Baidu para llegar a Taiwán?'
+          ja: '台湾向けに Baidu 対策をするべきですか？'
+          ko: '대만을 공략하려면 Baidu에 최적화해야 하나요?'
+          pl: 'Czy powinienem optymalizować pod Baidu, żeby dotrzeć do Tajwanu?'
+          pt-br: 'Devo otimizar para o Baidu para alcançar Taiwan?'
+          pt-pt: 'Devo otimizar para o Baidu para chegar a Taiwan?'
         answer:
           en: |
             No. Baidu's share in Taiwan is negligible, because it indexes
@@ -103,6 +159,13 @@ data:
             不需要。百度在台湾的份额可以忽略，因为它索引的是大陆网络而非
             台湾的。百度、神马、搜狗属于大陆策略；对台湾来说，目标是
             Google（以及它的套壳 Yahoo! 台湾），桌面流量再加一个 Bing。
+          de: 'Nein. Der Anteil von Baidu in Taiwan ist vernachlässigbar, weil es das Web des chinesischen Festlands indexiert und nicht das Taiwans. Baidu, Shenma und Sogou gehören in eine Strategie für Festlandchina; für Taiwan sind Google (samt seinem Yahoo!-Taiwan-Wrapper) und – für Desktop-Traffic – Bing die Ziele.'
+          es: 'No. La cuota de Baidu en Taiwán es insignificante, porque indexa la web de China continental y no la de Taiwán. Baidu, Shenma y Sogou pertenecen a una estrategia para China continental; para Taiwán, los objetivos son Google (y su envoltorio Yahoo! Taiwan) y, para el tráfico de escritorio, Bing.'
+          ja: 'いいえ。Baidu は台湾ではなく中国本土のウェブをインデックスしているため、台湾でのシェアはごくわずかです。Baidu、Shenma、Sogou は中国本土向けの戦略に含めるべきもので、台湾向けの対象は Google（およびそのラッパーである Yahoo! Taiwan）と、デスクトップ向けの Bing です。'
+          ko: '아니요. Baidu는 대만이 아니라 중국 본토의 웹을 색인하기 때문에 대만에서의 점유율은 미미합니다. Baidu, Shenma, Sogou는 중국 본토 전략에 속하며, 대만에서는 Google(및 이를 감싼 Yahoo! Taiwan)과 데스크톱 트래픽의 경우 Bing이 대상입니다.'
+          pl: 'Nie. Udział Baidu na Tajwanie jest pomijalny, ponieważ indeksuje ono sieć Chin kontynentalnych, a nie Tajwanu. Baidu, Shenma i Sogou należą do strategii dla Chin kontynentalnych; na Tajwanie celem są Google (wraz z nakładką Yahoo! Taiwan) oraz – dla ruchu z desktopa – Bing.'
+          pt-br: 'Não. A participação do Baidu em Taiwan é desprezível, porque ele indexa a web da China continental e não a de Taiwan. Baidu, Shenma e Sogou pertencem a uma estratégia para a China continental; para Taiwan, os alvos são o Google (e sua camada Yahoo! Taiwan) e, para o tráfego de desktop, o Bing.'
+          pt-pt: 'Não. A quota do Baidu em Taiwan é desprezável, porque ele indexa a web da China continental e não a de Taiwan. Baidu, Shenma e Sogou pertencem a uma estratégia para a China continental; para Taiwan, os alvos são a Google (e a sua camada Yahoo! Taiwan) e, para o tráfego de computador, o Bing.'
         confidence: 9
         reference:
           - docs/4-regional-markets/4-taiwan/en.md
@@ -112,6 +175,13 @@ data:
         question:
           en: What are the local-search surfaces in Taiwan?
           cn: 台湾的本地搜索入口有哪些？
+          de: 'Welche Flächen für die lokale Suche gibt es in Taiwan?'
+          es: '¿Cuáles son las superficies de búsqueda local en Taiwán?'
+          ja: '台湾のローカル検索の主な接点は何ですか？'
+          ko: '대만의 로컬 검색 채널에는 어떤 것이 있나요?'
+          pl: 'Jakie są powierzchnie wyszukiwania lokalnego na Tajwanie?'
+          pt-br: 'Quais são as superfícies de busca local em Taiwan?'
+          pt-pt: 'Quais são as superfícies de pesquisa local em Taiwan?'
         answer:
           en: |
             Google Business Profile and the map pack, working the same way
@@ -129,6 +199,13 @@ data:
             台湾数字生活的另一半是 LINE，它在台湾的主导程度远超多数市场。
             对台湾的生意来说，开一个 LINE 官方账号往往比再做一轮页面优化
             更划算。
+          de: "Das Google-Unternehmensprofil und das Map Pack funktionieren wie in den USA; die Zitierungen (Name, Adresse, Telefonnummer) sollten in taiwanischen Branchenverzeichnissen und Bewertungsportalen einheitlich sein.\n\nDie andere Hälfte des digitalen Lebens in Taiwan ist LINE, das dort viel dominanter ist als in den meisten Märkten. Ein LINE Official Account ist für ein taiwanisches Unternehmen oft der wirksamere Hebel als eine weitere Runde OnPage-Arbeit."
+          es: "El perfil de empresa de Google y el map pack funcionan igual que en Estados Unidos, con citas (nombre, dirección, teléfono) coherentes en los directorios de empresas y sitios de reseñas de Taiwán.\n\nLa otra mitad de la vida digital taiwanesa es LINE, mucho más dominante allí que en la mayoría de los mercados. Una cuenta oficial de LINE suele ser una jugada de mayor impacto para una empresa taiwanesa que otra ronda de trabajo on-page."
+          ja: "Google ビジネス プロフィールとマップパックが、米国と同じように機能します。名前・住所・電話番号（NAP）の引用情報は、台湾のビジネスディレクトリやレビューサイトの間で統一しておきます。\n\n台湾のデジタル生活のもう一つの柱が LINE で、他の多くの市場よりはるかに強い存在感があります。台湾の事業者にとっては、ページ内の対策をもう一巡するよりも、LINE 公式アカウントのほうが効果の大きい施策になることがよくあります。"
+          ko: "Google 비즈니스 프로필과 지도 팩(map pack)은 미국과 같은 방식으로 작동하며, 대만의 업체 디렉터리와 리뷰 사이트 전반에서 인용 정보(상호, 주소, 전화번호)를 일관되게 유지해야 합니다.\n\n대만 디지털 생활의 나머지 절반은 LINE이며, 다른 대부분의 시장보다 훨씬 압도적입니다. 대만 업체에는 온페이지 작업을 한 번 더 하는 것보다 LINE 공식 계정이 더 효과가 큰 선택인 경우가 많습니다."
+          pl: "Profil Firmy w Google i map pack działają tak samo jak w USA, a cytowania (nazwa, adres, telefon) powinny być spójne w tajwańskich katalogach firm i serwisach z opiniami.\n\nDrugą połową cyfrowego życia na Tajwanie jest LINE, który dominuje tam znacznie bardziej niż na większości rynków. Oficjalne konto LINE jest dla tajwańskiej firmy często skuteczniejszym ruchem niż kolejna runda prac on-page."
+          pt-br: "O Perfil da Empresa no Google e o map pack funcionam como nos Estados Unidos, com as citações (nome, endereço, telefone) mantidas consistentes nos diretórios de empresas e sites de avaliações de Taiwan.\n\nA outra metade da vida digital taiwanesa é o LINE, muito mais dominante lá do que na maioria dos mercados. Uma conta oficial do LINE costuma ser uma jogada de maior impacto para uma empresa taiwanesa do que mais uma rodada de trabalho on-page."
+          pt-pt: "O Perfil da Empresa na Google e o map pack funcionam como nos Estados Unidos, com as citações (nome, morada, telefone) mantidas consistentes nos diretórios de empresas e sítios de avaliações de Taiwan.\n\nA outra metade da vida digital taiwanesa é o LINE, muito mais dominante lá do que na maioria dos mercados. Uma conta oficial do LINE costuma ser uma jogada de maior impacto para uma empresa taiwanesa do que mais uma ronda de trabalho on-page."
         confidence: 8
         reference:
           - docs/4-regional-markets/4-taiwan/en.md

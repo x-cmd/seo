@@ -4,11 +4,25 @@ data:
   - name:
       en: the table
       cn: 这张表
+      de: 'Die Tabelle'
+      es: 'La tabla'
+      ja: '表について'
+      ko: '표'
+      pl: 'Tabela'
+      pt-br: 'A tabela'
+      pt-pt: 'A tabela'
     qa:
       - id: how-many-own-index-engines
         question:
           en: How many search engines actually have their own index?
           cn: 世界上到底有几个引擎有自己的索引？
+          de: 'Wie viele Suchmaschinen haben tatsächlich einen eigenen Index?'
+          es: '¿Cuántos buscadores tienen realmente un índice propio?'
+          ja: '独自のインデックスを持つ検索エンジンは、実際にはいくつありますか？'
+          ko: '자체 색인을 가진 검색 엔진은 실제로 몇 개일까요?'
+          pl: 'Ile wyszukiwarek faktycznie ma własny indeks?'
+          pt-br: 'Quantos mecanismos de busca realmente têm um índice próprio?'
+          pt-pt: 'Quantos motores de pesquisa têm realmente um índice próprio?'
         answer:
           en: |
             About seven at national scale or larger: Google, Bing, Yandex,
@@ -28,6 +42,13 @@ data:
             MetaGer 是元搜索。
 
             这就是表里「收录方式」不断重复的原因——前门一共只有七扇。
+          de: "Etwa sieben im nationalen Maßstab oder größer: Google, Bing, Yandex, Baidu, Naver, Seznam und Cốc Cốc – dazu der Index von Qwant, der zwar echt, aber klein ist. Jede andere Suchmaschine ist ein Produkt auf Basis eines dieser Indizes: DuckDuckGo, Yahoo! Search und Ecosia liefern den Index von Bing aus; Yahoo! JAPAN, Yahoo! Taiwan und Startpage den von Google; MetaGer ist eine Metasuchmaschine.\n\nDeshalb wiederholen sich die Einreichungswege in der Tabelle – es gibt nur sieben Eingangstüren."
+          es: "Unos siete a escala nacional o mayor: Google, Bing, Yandex, Baidu, Naver, Seznam y Cốc Cốc, además del índice de Qwant, que es real pero pequeño. Todos los demás buscadores son productos construidos sobre alguno de esos índices: DuckDuckGo, Yahoo! Search y Ecosia sirven el de Bing; Yahoo! JAPAN, Yahoo! Taiwan y Startpage sirven el de Google; MetaGer es un metabuscador.\n\nPor eso las vías de envío se repiten en la tabla: solo hay siete puertas de entrada."
+          ja: "国単位以上の規模で見ると、約7つです。Google、Bing、Yandex、Baidu、Naver、Seznam、Cốc Cốc、そして規模は小さいものの実在する Qwant のインデックスです。それ以外の検索エンジンはすべて、これらのインデックスの上に作られたサービスです。DuckDuckGo、Yahoo! Search、Ecosia は Bing のインデックスを、Yahoo! JAPAN、Yahoo! Taiwan、Startpage は Google のインデックスを提供しており、MetaGer はメタ検索エンジンです。\n\n表の中で送信経路が繰り返し登場するのはそのためです。入り口は7つしかありません。"
+          ko: "국가 단위 이상의 규모로 보면 약 7개입니다. Google, Bing, Yandex, Baidu, Naver, Seznam, Cốc Cốc, 그리고 규모는 작지만 실재하는 Qwant의 색인입니다. 그 밖의 모든 검색 엔진은 이 색인 중 하나를 기반으로 만든 서비스입니다. DuckDuckGo, Yahoo! Search, Ecosia는 Bing의 색인을, Yahoo! JAPAN, Yahoo! Taiwan, Startpage는 Google의 색인을 제공하며, MetaGer는 메타 검색 엔진입니다.\n\n표에서 제출 경로가 반복되는 이유가 이 때문입니다. 입구는 일곱 개뿐입니다."
+          pl: "Około siedmiu w skali krajowej lub większej: Google, Bing, Yandex, Baidu, Naver, Seznam i Cốc Cốc – plus indeks Qwant, który jest prawdziwy, ale niewielki. Każda inna wyszukiwarka to produkt zbudowany na jednym z tych indeksów: DuckDuckGo, Yahoo! Search i Ecosia korzystają z indeksu Binga; Yahoo! JAPAN, Yahoo! Taiwan i Startpage – z indeksu Google; MetaGer to metawyszukiwarka.\n\nDlatego ścieżki zgłaszania w tabeli się powtarzają – są tylko siedem wejść."
+          pt-br: "Cerca de sete em escala nacional ou maior: Google, Bing, Yandex, Baidu, Naver, Seznam e Cốc Cốc — além do índice do Qwant, que é real, mas pequeno. Todos os outros mecanismos de busca são produtos construídos sobre um desses índices: DuckDuckGo, Yahoo! Search e Ecosia usam o do Bing; Yahoo! JAPAN, Yahoo! Taiwan e Startpage usam o do Google; o MetaGer é um metabuscador.\n\nÉ por isso que as vias de envio se repetem na tabela: existem só sete portas de entrada."
+          pt-pt: "Cerca de sete à escala nacional ou superior: Google, Bing, Yandex, Baidu, Naver, Seznam e Cốc Cốc — além do índice do Qwant, que é real, mas pequeno. Todos os outros motores de pesquisa são produtos construídos sobre um desses índices: DuckDuckGo, Yahoo! Search e Ecosia servem o do Bing; Yahoo! JAPAN, Yahoo! Taiwan e Startpage servem o do Google; o MetaGer é um metamotor de pesquisa.\n\nÉ por isso que as vias de submissão se repetem na tabela: existem apenas sete portas de entrada."
         confidence: 9
         reference:
           - docs/1-fundamentals/3-search-engines/en.md
@@ -37,6 +58,13 @@ data:
         question:
           en: Why do some engines have a webmaster tool and others don't?
           cn: 为什么有的引擎有站长工具、有的没有？
+          de: 'Warum haben manche Suchmaschinen ein Webmaster-Tool und andere nicht?'
+          es: '¿Por qué algunos buscadores tienen una herramienta para webmasters y otros no?'
+          ja: 'ウェブマスターツールがある検索エンジンとない検索エンジンがあるのはなぜですか？'
+          ko: '어떤 검색 엔진에는 웹마스터 도구가 있고 어떤 검색 엔진에는 없는 이유는 무엇인가요?'
+          pl: 'Dlaczego niektóre wyszukiwarki mają narzędzie dla webmasterów, a inne nie?'
+          pt-br: 'Por que alguns mecanismos de busca têm uma ferramenta para webmasters e outros não?'
+          pt-pt: 'Porque é que alguns motores de pesquisa têm uma ferramenta para webmasters e outros não?'
         answer:
           en: |
             Because a webmaster tool only exists where there is an index to
@@ -50,6 +78,13 @@ data:
             Seznam、Yandex、百度、Bing 各自爬、各排各的索引，所以各自有
             提交与诊断工具。没有工具的引擎——Yahoo! JAPAN、Yahoo! 台湾、
             Ecosia、Startpage、DuckDuckGo——无一例外都在骑别人家的索引。
+          de: 'Weil ein Webmaster-Tool nur dort existiert, wo es einen Index gibt, an den man etwas einreichen kann. Naver, Seznam, Yandex, Baidu und Bing crawlen und ranken jeweils ihren eigenen Index und betreiben deshalb ein Tool für Einreichung und Diagnose. Suchmaschinen ohne Tool – Yahoo! JAPAN, Yahoo! Taiwan, Ecosia, Startpage, DuckDuckGo – nutzen ausnahmslos den Index eines anderen.'
+          es: 'Porque una herramienta para webmasters solo existe cuando hay un índice al que enviar contenido. Naver, Seznam, Yandex, Baidu y Bing rastrean y posicionan cada uno su propio índice, así que cada uno ofrece una herramienta de envío y diagnóstico. Los buscadores sin herramienta —Yahoo! JAPAN, Yahoo! Taiwan, Ecosia, Startpage, DuckDuckGo— se apoyan en el índice de otro, sin excepción.'
+          ja: 'ウェブマスターツールは、送信先となるインデックスがある場合にしか存在しないからです。Naver、Seznam、Yandex、Baidu、Bing はそれぞれ独自のインデックスをクロールしてランキングしているため、送信と診断のためのツールを運営しています。ツールのない Yahoo! JAPAN、Yahoo! Taiwan、Ecosia、Startpage、DuckDuckGo は、例外なく他社のインデックスを利用しています。'
+          ko: '웹마스터 도구는 제출할 대상 색인이 있는 곳에만 존재하기 때문입니다. Naver, Seznam, Yandex, Baidu, Bing은 각자 자체 색인을 크롤링하고 순위를 매기므로 제출 및 진단 도구를 운영합니다. 도구가 없는 Yahoo! JAPAN, Yahoo! Taiwan, Ecosia, Startpage, DuckDuckGo는 예외 없이 다른 검색 엔진의 색인을 사용합니다.'
+          pl: 'Ponieważ narzędzie dla webmasterów istnieje tylko tam, gdzie jest indeks, do którego można coś zgłosić. Naver, Seznam, Yandex, Baidu i Bing same crawlują i rankingują własny indeks, więc każda z nich prowadzi narzędzie do zgłaszania i diagnostyki. Wyszukiwarki bez takiego narzędzia – Yahoo! JAPAN, Yahoo! Taiwan, Ecosia, Startpage, DuckDuckGo – bez wyjątku korzystają z cudzego indeksu.'
+          pt-br: 'Porque uma ferramenta para webmasters só existe onde há um índice para o qual enviar conteúdo. Naver, Seznam, Yandex, Baidu e Bing rastreiam e ranqueiam cada um o seu próprio índice, então cada um mantém uma ferramenta de envio e diagnóstico. Os mecanismos sem ferramenta — Yahoo! JAPAN, Yahoo! Taiwan, Ecosia, Startpage, DuckDuckGo — usam o índice de outra empresa, sem exceção.'
+          pt-pt: 'Porque uma ferramenta para webmasters só existe onde há um índice para o qual submeter conteúdo. Naver, Seznam, Yandex, Baidu e Bing rastreiam e classificam cada um o seu próprio índice, pelo que cada um mantém uma ferramenta de submissão e diagnóstico. Os motores sem ferramenta — Yahoo! JAPAN, Yahoo! Taiwan, Ecosia, Startpage, DuckDuckGo — usam o índice de outra empresa, sem exceção.'
         confidence: 9
         reference:
           - docs/1-fundamentals/3-search-engines/en.md
@@ -59,6 +94,13 @@ data:
         question:
           en: The Share and Users columns — are they comparable across rows?
           cn: 份额列和用户列能横向比较吗？
+          de: 'Die Spalten „Share“ und „Users“ – sind sie zeilenübergreifend vergleichbar?'
+          es: 'Las columnas Share y Users: ¿son comparables entre filas?'
+          ja: '「Share」列と「Users」列は、行をまたいで比較できますか？'
+          ko: 'Share 열과 Users 열은 행 간에 비교할 수 있나요?'
+          pl: 'Czy kolumny Share i Users można porównywać między wierszami?'
+          pt-br: 'As colunas Share e Users são comparáveis entre as linhas?'
+          pt-pt: 'As colunas Share e Users são comparáveis entre as linhas?'
         answer:
           en: |
             No, and not meant to be. Share is the engine's slice of home-market
@@ -74,6 +116,13 @@ data:
             引荐口径 45.6%，查询量口径 62.9%）。用户数来自口径各异的公开
             来源——App 月活、站点访问、每日查询估计——只能当数量级参考。
             没有可靠公开数字的格子写「—」。
+          de: 'Nein, und das ist auch nicht beabsichtigt. „Share“ ist der Anteil der Suchanfragen im Heimatmarkt, basierend auf den Outbound-Referral-Durchschnitten von StatCounter für 2025 – Suchmaschinen, die Anfragen direkt auf ihren eigenen Seiten beantworten, werden dadurch unterschätzt (Naver kommt bei Referrals auf 45,6 %, beim koreanischen Suchvolumen aber auf 62,9 %). „Users“ stammt aus gemischten veröffentlichten Quellen – App-MAU, Website-Besuche, geschätzte tägliche Suchanfragen – und dient daher nur als Orientierung für die Größenordnung. Zellen ohne belastbare veröffentlichte Zahl enthalten „—“.'
+          es: 'No, y no pretenden serlo. Share es la porción de búsquedas del mercado local de cada buscador según los promedios de referencias salientes de StatCounter en 2025; subestima a los buscadores que responden las consultas en sus propias páginas (Naver aparece con un 45,6 % en referencias, pero con un 62,9 % del volumen de consultas en coreano). Users procede de fuentes publicadas muy distintas (MAU de apps, visitas al sitio, estimaciones de consultas diarias), así que esa columna solo sirve como contexto de orden de magnitud. Las celdas sin una cifra publicada sólida muestran «—».'
+          ja: 'いいえ、比較することを意図していません。Share は、StatCounter の2025年のアウトバウンド参照（リファラル）平均に基づく、各検索エンジンの自国市場での検索シェアです。自社ページ上でクエリに回答する検索エンジンは過小に評価されます（Naver はリファラルでは45.6%ですが、韓国での検索クエリ量では62.9%です）。Users は、アプリの MAU、サイト訪問数、1日あたりのクエリ推定数など、異なる公開情報を組み合わせたものなので、桁数を把握するための目安にすぎません。信頼できる公開数値がないセルは「—」としています。'
+          ko: '아니요, 비교하도록 만든 열이 아닙니다. Share는 StatCounter의 2025년 아웃바운드 리퍼럴 평균을 기준으로 한 해당 검색 엔진의 자국 시장 검색 점유율이며, 검색어에 자체 페이지에서 직접 답하는 검색 엔진은 낮게 집계됩니다(Naver는 리퍼럴 기준 45.6%이지만 한국 검색 쿼리 기준으로는 62.9%입니다). Users는 앱 MAU, 사이트 방문 수, 일일 쿼리 추정치처럼 서로 다른 공개 자료를 섞어 사용하므로, 규모의 자릿수를 가늠하는 참고용일 뿐입니다. 신뢰할 만한 공개 수치가 없는 셀은 “—”로 표시했습니다.'
+          pl: 'Nie i nie ma takiego założenia. Share to udział wyszukiwarki w wyszukiwaniach na jej rodzimym rynku, liczony na podstawie średnich z wychodzących odesłań (outbound referrals) StatCounter z 2025 roku – zaniża to wyniki wyszukiwarek, które odpowiadają na zapytania na własnych stronach (Naver ma 45,6 % według odesłań, ale 62,9 % według wolumenu zapytań w Korei). Users pochodzi z różnych opublikowanych źródeł – MAU aplikacji, odwiedzin witryn, szacunków dziennych zapytań – więc ta kolumna daje wyłącznie rząd wielkości. Komórki bez wiarygodnej opublikowanej liczby zawierają „—”.'
+          pt-br: 'Não, e não foram feitas para isso. Share é a fatia das buscas do mercado de origem de cada mecanismo, calculada com base nas médias de referências de saída do StatCounter em 2025; ela subestima os mecanismos que respondem às consultas nas próprias páginas (o Naver aparece com 45,6% em referências, mas com 62,9% do volume de consultas em coreano). Users vem de fontes publicadas variadas — MAU de apps, visitas ao site, estimativas de consultas diárias —, então a coluna serve só como contexto de ordem de grandeza. Células sem um número publicado confiável mostram “—”.'
+          pt-pt: 'Não, e não foram pensadas para isso. Share é a fatia das pesquisas do mercado de origem de cada motor, calculada com base nas médias de referências de saída do StatCounter em 2025; subestima os motores que respondem às consultas nas próprias páginas (o Naver aparece com 45,6 % em referências, mas com 62,9 % do volume de consultas em coreano). Users provém de fontes publicadas variadas — MAU de aplicações, visitas ao sítio, estimativas de consultas diárias —, pelo que a coluna serve apenas como contexto de ordem de grandeza. As células sem um número publicado fiável mostram «—».'
         confidence: 9
         reference:
           - docs/1-fundamentals/3-search-engines/en.md
@@ -83,6 +132,13 @@ data:
         question:
           en: How does a site get into Cốc Cốc if it has no webmaster portal?
           cn: Cốc Cốc 没有提交门户，站点怎么进它的索引？
+          de: 'Wie kommt eine Website in Cốc Cốc, wenn es kein Webmaster-Portal gibt?'
+          es: '¿Cómo entra un sitio en Cốc Cốc si no tiene portal para webmasters?'
+          ja: 'ウェブマスター向けポータルがない Cốc Cốc に、サイトを登録するにはどうすればよいですか？'
+          ko: '웹마스터 포털이 없는 Cốc Cốc에는 사이트가 어떻게 등록되나요?'
+          pl: 'Jak strona trafia do Cốc Cốc, skoro nie ma portalu dla webmasterów?'
+          pt-br: 'Como um site entra no Cốc Cốc se ele não tem portal para webmasters?'
+          pt-pt: 'Como é que um sítio entra no Cốc Cốc se este não tem portal para webmasters?'
         answer:
           en: |
             By being crawlable. Cốc Cốc discovers Vietnamese-language sites
@@ -93,6 +149,13 @@ data:
             靠「可以被爬到」。Cốc Cốc 用自己的爬虫 coccocbot 发现越南语站点
             ——在 robots.txt 里放行它，剩下的爬虫自己会做。没有类似
             Search Console 的独立提交门户，也不需要。
+          de: 'Indem er crawlbar ist. Cốc Cốc entdeckt vietnamesischsprachige Websites mit dem eigenen Bot coccocbot – erlaube ihn in der robots.txt, den Rest erledigt der Crawler. Ein separates Einreichungsportal wie die Search Console gibt es nicht, und man braucht auch keins.'
+          es: 'Siendo rastreable. Cốc Cốc descubre los sitios en vietnamita con su propio bot, coccocbot: permítelo en robots.txt y el rastreador hace el resto. No existe un portal de envío independiente comparable a Search Console, y tampoco hace falta.'
+          ja: 'クロールできる状態にしておくことです。Cốc Cốc は独自のボット coccocbot でベトナム語のサイトを発見します。robots.txt で許可しておけば、あとはクローラーが処理します。Search Console のような独立した送信ポータルはなく、必要もありません。'
+          ko: '크롤링할 수 있는 상태로 두면 됩니다. Cốc Cốc은 자체 봇인 coccocbot으로 베트남어 사이트를 찾아내므로, robots.txt에서 허용해 두면 나머지는 크롤러가 알아서 처리합니다. Search Console에 해당하는 별도의 제출 포털은 없으며, 필요하지도 않습니다.'
+          pl: 'Wystarczy, że jest dostępna dla crawlera. Cốc Cốc wykrywa strony w języku wietnamskim własnym botem coccocbot – zezwól mu w robots.txt, a resztę zrobi crawler. Osobnego portalu do zgłaszania stron na wzór Search Console nie ma i nie jest potrzebny.'
+          pt-br: 'Sendo rastreável. O Cốc Cốc descobre sites em vietnamita com o próprio bot, o coccocbot: permita-o no robots.txt e o rastreador faz o resto. Não existe um portal de envio separado comparável ao Search Console, e também não é necessário.'
+          pt-pt: 'Sendo rastreável. O Cốc Cốc descobre sítios em vietnamita com o seu próprio bot, o coccocbot: permita-o no robots.txt e o rastreador faz o resto. Não existe um portal de submissão separado comparável ao Search Console, nem é necessário.'
         confidence: 9
         reference:
           - docs/1-fundamentals/3-search-engines/en.md
@@ -102,6 +165,13 @@ data:
         question:
           en: Why does the page list TikTok and WhatsApp if they aren't search engines?
           cn: TikTok、WhatsApp 不是搜索引擎，为什么也上表？
+          de: 'Warum listet die Seite TikTok und WhatsApp auf, obwohl sie keine Suchmaschinen sind?'
+          es: '¿Por qué la página incluye TikTok y WhatsApp si no son buscadores?'
+          ja: '検索エンジンではない TikTok や WhatsApp が、このページに載っているのはなぜですか？'
+          ko: '검색 엔진이 아닌 TikTok과 WhatsApp이 이 페이지에 나오는 이유는 무엇인가요?'
+          pl: 'Dlaczego na stronie są TikTok i WhatsApp, skoro to nie wyszukiwarki?'
+          pt-br: 'Por que a página lista o TikTok e o WhatsApp se eles não são mecanismos de busca?'
+          pt-pt: 'Porque é que a página lista o TikTok e o WhatsApp se não são motores de pesquisa?'
         answer:
           en: |
             Because a share table only counts searches that went through a
@@ -119,6 +189,13 @@ data:
             查询；KakaoTalk 的 `#` 在聊天里直接作答；WhatsApp Business 是
             巴西和印度搜索流量转化的落点。少了它们，这张地图就标错了
             查询的去向。
+          de: 'Weil eine Marktanteilstabelle nur Suchanfragen zählt, die über eine Suchmaschine liefen – und in mehreren Märkten läuft ein wachsender Teil des Nachschlagens daran vorbei. Bei der Suchleiste von TikTok beginnen viele jüngere Nutzer ihre Suche; Shopee, Lazada, Tokopedia und Mercado Livre nehmen Produktanfragen auf; die `#`-Suche von KakaoTalk liefert Antworten direkt im Chat; über WhatsApp Business konvertiert der brasilianische und indische Suchverkehr. Eine Karte ohne sie zeigt falsch, wohin die Anfragen gegangen sind.'
+          es: 'Porque una tabla de cuota de mercado solo cuenta las búsquedas que pasaron por un buscador, y en varios mercados una parte creciente de las consultas ya no pasa por ahí. La barra de búsqueda de TikTok es donde empiezan muchos usuarios jóvenes; Shopee, Lazada, Tokopedia y Mercado Livre absorben las búsquedas de productos; la búsqueda con `#` de KakaoTalk responde dentro del chat; y WhatsApp Business es donde convierte el tráfico de búsqueda de Brasil y la India. Un mapa que los omita etiqueta mal adónde fueron las consultas.'
+          ja: 'シェア表がカウントするのは検索エンジン経由の検索だけですが、複数の市場では、調べ物のうち検索エンジンを通らない割合が増えているためです。TikTok の検索バーは多くの若いユーザーにとっての出発点で、Shopee、Lazada、Tokopedia、Mercado Livre は商品検索を引き受け、KakaoTalk の `#` 検索はチャット内で回答し、WhatsApp Business はブラジルやインドで検索トラフィックがコンバージョンにつながる場所です。これらを除いた地図では、クエリの行き先を正しく示せません。'
+          ko: '점유율 표는 검색 엔진을 거친 검색만 집계하는데, 여러 시장에서 정보를 찾는 행동 중 검색 엔진을 거치지 않는 비중이 커지고 있기 때문입니다. TikTok의 검색창은 많은 젊은 사용자가 검색을 시작하는 곳이고, Shopee, Lazada, Tokopedia, Mercado Livre는 상품 검색을 흡수하며, KakaoTalk의 `#` 검색은 채팅 안에서 바로 답을 줍니다. WhatsApp Business는 브라질과 인도의 검색 트래픽이 전환으로 이어지는 곳입니다. 이들을 빼면 검색어가 어디로 갔는지를 잘못 보여 주게 됩니다.'
+          pl: 'Ponieważ tabela udziałów liczy tylko wyszukiwania przeprowadzone przez wyszukiwarkę, a na kilku rynkach rosnąca część szukania informacji w ogóle jej omija. Pasek wyszukiwania TikToka to miejsce, od którego zaczyna wielu młodszych użytkowników; Shopee, Lazada, Tokopedia i Mercado Livre przejmują zapytania o produkty; wyszukiwanie `#` w KakaoTalk odpowiada wewnątrz czatu; a WhatsApp Business to miejsce, w którym ruch z wyszukiwania w Brazylii i Indiach się konwertuje. Mapa, która je pomija, błędnie pokazuje, dokąd trafiły zapytania.'
+          pt-br: 'Porque uma tabela de participação de mercado só conta as buscas que passaram por um mecanismo de busca, e em vários mercados uma parcela crescente das consultas nem passa por ele. A barra de pesquisa do TikTok é onde muitos usuários mais jovens começam; Shopee, Lazada, Tokopedia e Mercado Livre absorvem as buscas por produtos; a busca com `#` do KakaoTalk responde dentro do chat; e o WhatsApp Business é onde o tráfego de busca do Brasil e da Índia converte. Um mapa que os omita rotula errado para onde as consultas foram.'
+          pt-pt: 'Porque uma tabela de quota de mercado só conta as pesquisas que passaram por um motor de pesquisa, e em vários mercados uma parte crescente das consultas nem passa por ele. A barra de pesquisa do TikTok é onde muitos utilizadores mais jovens começam; Shopee, Lazada, Tokopedia e Mercado Livre absorvem as pesquisas de produtos; a pesquisa com `#` do KakaoTalk responde dentro da conversa; e o WhatsApp Business é onde o tráfego de pesquisa do Brasil e da Índia converte. Um mapa que os omita rotula mal o destino das consultas.'
         confidence: 8
         reference:
           - docs/1-fundamentals/3-search-engines/en.md

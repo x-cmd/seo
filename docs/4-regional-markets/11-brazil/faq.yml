@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: brazil-market-share
         question:
           en: What is Brazil's search engine market share?
           cn: 巴西搜索引擎的市场份额是多少？
+          de: 'Wie sehen die Marktanteile der Suchmaschinen in Brasilien aus?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en Brasil?'
+          ja: 'ブラジルの検索エンジンの市場シェアはどうなっていますか?'
+          ko: '브라질의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jaki jest udział wyszukiwarek w rynku w Brazylii?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca no Brasil?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa no Brasil?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Google
@@ -26,6 +40,13 @@ data:
 
             设备拆分重要：桌面端 Bing 2025 年平均 13.5%，2026 年继续向
             16% 爬——是本章所有市场里最强的表现；移动端则不到 1%。
+          de: "Jahresdurchschnitt 2025, alle Geräte, laut StatCounter: Google 92,0 %, Bing 5,9 %, Yahoo! 1,6 %, Yandex 0,2 %, DuckDuckGo 0,2 %. Eine nennenswerte brasilianische Suchmaschine gibt es nicht.\n\nDie Aufteilung nach Geräten ist wichtig: Bing lag auf dem Desktop 2025 im Schnitt bei 13,5 % und stieg im Lauf von 2026 auf fast 16 % – der stärkste Wert unter allen Märkten in diesem Kapitel –, während Bing mobil unter 1 % liegt."
+          es: "Medias anuales de 2025, todos los dispositivos, según StatCounter: Google 92,0 %, Bing 5,9 %, Yahoo! 1,6 %, Yandex 0,2 %, DuckDuckGo 0,2 %. No existe ningún buscador brasileño de peso.\n\nLa división por dispositivos importa: Bing en escritorio promedió un 13,5 % en 2025 y subió hacia el 16 % a lo largo de 2026 —su mejor resultado en cualquier mercado de este capítulo—, mientras que Bing en móvil está por debajo del 1 %."
+          ja: "StatCounter による 2025 年通年の平均値(全デバイス)は、Google 92.0%、Bing 5.9%、Yahoo! 1.6%、Yandex 0.2%、DuckDuckGo 0.2% です。有力なブラジル国産の検索エンジンはありません。\n\nデバイス別の内訳が重要です。デスクトップの Bing は 2025 年の平均で 13.5% で、2026 年にかけて 16% 近くまで上昇しました。これは本章で扱うどの市場よりも高い値です。一方、モバイルの Bing は 1% 未満です。"
+          ko: "StatCounter 기준 2025년 연평균(전체 기기)은 Google 92.0%, Bing 5.9%, Yahoo! 1.6%, Yandex 0.2%, DuckDuckGo 0.2%입니다. 의미 있는 브라질 자국 검색 엔진은 없습니다.\n\n기기별 구성이 중요합니다. 데스크톱 Bing은 2025년 평균 13.5%였고 2026년에 걸쳐 16% 가까이 올랐는데, 이는 이 장에서 다루는 모든 시장 중 가장 높은 수치입니다. 반면 모바일 Bing은 1% 미만입니다."
+          pl: "Średnie roczne za 2025 r., wszystkie urządzenia, według StatCounter: Google 92,0%, Bing 5,9%, Yahoo! 1,6%, Yandex 0,2%, DuckDuckGo 0,2%. Nie ma żadnej liczącej się brazylijskiej wyszukiwarki.\n\nPodział na urządzenia ma znaczenie: Bing na desktopie miał w 2025 r. średnio 13,5%, a w 2026 r. zbliżył się do 16% – to najlepszy wynik spośród wszystkich rynków omawianych w tym rozdziale – natomiast na urządzeniach mobilnych Bing ma poniżej 1%."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 92,0%, Bing 5,9%, Yahoo! 1,6%, Yandex 0,2%, DuckDuckGo 0,2%. Não existe nenhum mecanismo de busca brasileiro relevante.\n\nA divisão por dispositivo importa: o Bing no desktop teve média de 13,5% em 2025 e subiu para perto de 16% ao longo de 2026, o melhor desempenho entre todos os mercados deste capítulo, enquanto o Bing no celular fica abaixo de 1%."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 92,0 %, Bing 5,9 %, Yahoo! 1,6 %, Yandex 0,2 %, DuckDuckGo 0,2 %. Não existe nenhum motor de pesquisa brasileiro relevante.\n\nA divisão por dispositivo é importante: o Bing no computador teve uma média de 13,5 % em 2025 e subiu para perto de 16 % ao longo de 2026, o melhor resultado de todos os mercados abordados neste capítulo, enquanto o Bing no telemóvel fica abaixo de 1 %."
         confidence: 9
         reference:
           - docs/4-regional-markets/11-brazil/en.md
@@ -35,6 +56,13 @@ data:
         question:
           en: Can I use the same content for Brazil and the rest of Latin America?
           cn: 巴西和拉美其他地方能用同一份内容吗？
+          de: 'Kann ich für Brasilien und das restliche Lateinamerika dieselben Inhalte verwenden?'
+          es: '¿Puedo usar el mismo contenido para Brasil y el resto de Latinoamérica?'
+          ja: 'ブラジルとその他のラテンアメリカで同じコンテンツを使えますか?'
+          ko: '브라질과 나머지 중남미에서 같은 콘텐츠를 써도 되나요?'
+          pl: 'Czy mogę użyć tych samych treści dla Brazylii i reszty Ameryki Łacińskiej?'
+          pt-br: 'Posso usar o mesmo conteúdo para o Brasil e o resto da América Latina?'
+          pt-pt: 'Posso usar o mesmo conteúdo para o Brasil e para o resto da América Latina?'
         answer:
           en: |
             No. Brazil is Portuguese and the rest of Latin America is
@@ -54,6 +82,13 @@ data:
 
             如果也服务葡萄牙，pt-BR 与 pt-PT 之间用 hreflang。它们是
             词汇不同的两个市场，不是一份页面的两种拼法。
+          de: "Nein. In Brasilien spricht man Portugiesisch, im restlichen Lateinamerika Spanisch. Und beim Portugiesischen solltest du brasilianisches Portugiesisch (pt-BR) schreiben – es unterscheidet sich vom europäischen Portugiesisch in Wortschatz, Rechtschreibung und Redewendungen: celular statt telemóvel, ônibus statt autocarro, trem statt comboio.\n\nWenn du auch Portugal bedienst, setze hreflang zwischen pt-BR und pt-PT. Das sind unterschiedliche Märkte mit unterschiedlichem Wortschatz, nicht zwei Schreibweisen derselben Seite."
+          es: "No. Brasil es portugués y el resto de Latinoamérica es español. Y dentro del portugués, escribe en portugués de Brasil (pt-BR): se diferencia del portugués europeo en vocabulario, ortografía y expresiones: celular y no telemóvel, ônibus y no autocarro, trem y no comboio.\n\nSi además atiendes Portugal, usa hreflang entre pt-BR y pt-PT. Son mercados distintos con vocabulario distinto, no dos grafías de una misma página."
+          ja: "いいえ。ブラジルはポルトガル語、その他のラテンアメリカはスペイン語です。さらにポルトガル語の中でも、ブラジルポルトガル語(pt-BR)で書いてください。ヨーロッパのポルトガル語とは語彙、綴り、言い回しが異なります(celular であって telemóvel ではなく、ônibus であって autocarro ではなく、trem であって comboio ではありません)。\n\nポルトガルも対象にする場合は、pt-BR と pt-PT の間に hreflang を設定してください。これらは語彙が異なる別々の市場であり、1 つのページの表記違いではありません。"
+          ko: "아니요. 브라질은 포르투갈어권이고 나머지 중남미는 스페인어권입니다. 포르투갈어 안에서도 브라질 포르투갈어(pt-BR)로 작성해야 합니다. 유럽 포르투갈어와는 어휘, 철자, 관용 표현이 다릅니다(celular이지 telemóvel이 아니고, ônibus이지 autocarro가 아니며, trem이지 comboio가 아닙니다).\n\n포르투갈도 대상으로 한다면 pt-BR과 pt-PT 사이에 hreflang을 설정하세요. 두 곳은 어휘가 다른 별개의 시장이며, 한 페이지의 표기만 다른 것이 아닙니다."
+          pl: "Nie. W Brazylii mówi się po portugalsku, a w reszcie Ameryki Łacińskiej po hiszpańsku. A w obrębie portugalskiego pisz po brazylijsku (pt-BR) – różni się od europejskiego portugalskiego słownictwem, pisownią i idiomami: celular, nie telemóvel; ônibus, nie autocarro; trem, nie comboio.\n\nJeśli obsługujesz też Portugalię, użyj hreflang między pt-BR a pt-PT. To różne rynki z różnym słownictwem, a nie dwie odmiany pisowni tej samej strony."
+          pt-br: "Não. O Brasil fala português e o resto da América Latina, espanhol. E dentro do português, escreva em português brasileiro (pt-BR): ele difere do português europeu em vocabulário, ortografia e expressões: celular, não telemóvel; ônibus, não autocarro; trem, não comboio.\n\nSe você também atende Portugal, use hreflang entre pt-BR e pt-PT. São mercados diferentes, com vocabulário diferente, e não duas grafias de uma mesma página."
+          pt-pt: "Não. O Brasil fala português e o resto da América Latina, espanhol. E dentro do português, escreva em português do Brasil (pt-BR): difere do português europeu no vocabulário, na ortografia e nas expressões: celular e não telemóvel, ônibus e não autocarro, trem e não comboio.\n\nSe também serve Portugal, use hreflang entre pt-BR e pt-PT. São mercados diferentes, com vocabulário diferente, e não duas grafias da mesma página."
         confidence: 9
         reference:
           - docs/4-regional-markets/11-brazil/en.md
@@ -63,6 +98,13 @@ data:
         question:
           en: Is Bing worth optimizing for in Brazil?
           cn: 在巴西值得做 Bing 吗？
+          de: 'Lohnt sich die Optimierung für Bing in Brasilien?'
+          es: '¿Vale la pena optimizar para Bing en Brasil?'
+          ja: 'ブラジルで Bing 向けに最適化する価値はありますか?'
+          ko: '브라질에서 Bing 최적화는 할 만한 가치가 있나요?'
+          pl: 'Czy w Brazylii warto optymalizować pod Binga?'
+          pt-br: 'Vale a pena otimizar para o Bing no Brasil?'
+          pt-pt: 'Vale a pena otimizar para o Bing no Brasil?'
         answer:
           en: |
             Depends entirely on your device mix. Bing holds 13.5% of
@@ -79,6 +121,13 @@ data:
 
             无论哪种，成本都只是一个 Bing 站长工具账号加 IndexNow——
             便宜到直接做掉就行。
+          de: "Das hängt ganz von deinem Geräte-Mix ab. Bing hat 13,5 % der brasilianischen Desktop-Suche (Durchschnitt 2025, 2026 weiter steigend), aber unter 1 % mobil. Eine B2B- oder Büro-Desktop-Zielgruppe sieht einen spürbaren Anteil; eine mobile Endkundenzielgruppe praktisch keinen.\n\nIn jedem Fall kostet es nur ein Bing-Webmaster-Tools-Konto plus IndexNow – so günstig, dass du es einfach tun kannst."
+          es: "Depende por completo de tu mezcla de dispositivos. Bing tiene el 13,5 % de la búsqueda de escritorio en Brasil (media de 2025, y sigue subiendo en 2026), pero menos del 1 % en móvil. Una audiencia B2B o de escritorio de oficina ve una parte real; una audiencia de consumo móvil, ninguna.\n\nEn cualquier caso, el coste es una cuenta de Bing Webmaster Tools más IndexNow: lo bastante barato como para hacerlo sin más."
+          ja: "ターゲットのデバイス構成次第です。Bing はブラジルのデスクトップ検索で 13.5%(2025 年の平均で、2026 年も上昇中)を占めますが、モバイルでは 1% 未満です。B2B やオフィスのデスクトップ利用者が中心なら無視できない割合になりますが、モバイル中心の一般消費者向けではほぼゼロです。\n\nいずれにせよ、必要なのは Bing Webmaster Tools のアカウントと IndexNow だけで、手間が小さいので取り組んでおいて損はありません。"
+          ko: "기기 구성에 전적으로 달려 있습니다. Bing은 브라질 데스크톱 검색의 13.5%(2025년 평균, 2026년에도 상승 중)를 차지하지만 모바일에서는 1% 미만입니다. B2B나 사무용 데스크톱 이용자가 중심이면 상당한 비중이 되고, 모바일 소비자가 중심이면 거의 없습니다.\n\n어느 쪽이든 필요한 것은 Bing Webmaster Tools 계정과 IndexNow뿐이라 비용이 적으니 그냥 해 두는 편이 좋습니다."
+          pl: "To zależy wyłącznie od struktury urządzeń odbiorców. Bing ma 13,5% brazylijskiego wyszukiwania na desktopie (średnia za 2025 r., w 2026 r. nadal rośnie), ale poniżej 1% na urządzeniach mobilnych. Odbiorcy B2B lub pracujący przy biurkowych komputerach zobaczą realny udział; mobilni konsumenci – żaden.\n\nTak czy inaczej koszt to jedno konto w Bing Webmaster Tools plus IndexNow – na tyle niski, że warto po prostu to zrobić."
+          pt-br: "Depende inteiramente do seu mix de dispositivos. O Bing tem 13,5% da busca em desktop no Brasil (média de 2025, ainda subindo em 2026), mas menos de 1% no celular. Um público B2B ou de desktop de escritório vê uma fatia real; um público consumidor mobile não vê nenhuma.\n\nDe qualquer forma, o custo é uma conta no Bing Webmaster Tools mais o IndexNow, barato o bastante para simplesmente fazer."
+          pt-pt: "Depende inteiramente da sua combinação de dispositivos. O Bing tem 13,5 % da pesquisa em computador no Brasil (média de 2025, ainda a subir em 2026), mas menos de 1 % em telemóvel. Um público B2B ou de computadores de escritório vê uma fatia real; um público de consumidores em dispositivos móveis não vê nenhuma.\n\nDe qualquer forma, o custo é uma conta no Bing Webmaster Tools mais o IndexNow, suficientemente barato para fazer sem hesitar."
         confidence: 9
         reference:
           - docs/4-regional-markets/11-brazil/en.md
@@ -88,6 +137,13 @@ data:
         question:
           en: Why does WhatsApp matter for Brazilian SEO?
           cn: 为什么 WhatsApp 对巴西 SEO 重要？
+          de: 'Warum ist WhatsApp für SEO in Brasilien wichtig?'
+          es: '¿Por qué importa WhatsApp para el SEO en Brasil?'
+          ja: 'ブラジルの SEO で WhatsApp が重要なのはなぜですか?'
+          ko: '브라질 SEO에서 WhatsApp이 중요한 이유는 무엇인가요?'
+          pl: 'Dlaczego WhatsApp ma znaczenie dla SEO w Brazylii?'
+          pt-br: 'Por que o WhatsApp importa para o SEO no Brasil?'
+          pt-pt: 'Porque é que o WhatsApp é importante para o SEO no Brasil?'
         answer:
           en: |
             WhatsApp reaches over 90% of Brazilian internet users, so it
@@ -102,6 +158,13 @@ data:
             落点，而不是搜索引擎本身。WhatsApp Business 和点击即聊链接
             是转化与客服渠道——在商业页面合适的位置放进标题、描述和
             结构化数据，并把点击即聊当作别处电话号码那样的行动召唤。
+          de: 'WhatsApp erreicht über 90 % der brasilianischen Internetnutzer und ist damit die Oberfläche, auf der Suchtraffic landet, und keine Suchmaschine an sich. WhatsApp Business und Click-to-Chat-Links sind der Conversion- und Support-Kanal – setze sie dort, wo es passt, in Titel, Beschreibungen und strukturierte Daten kommerzieller Seiten und behandle den Click-to-Chat als den Call-to-Action, den anderswo eine Telefonnummer übernimmt.'
+          es: 'WhatsApp llega a más del 90 % de los usuarios de internet de Brasil, así que es la superficie donde aterriza el tráfico de búsqueda, no un buscador en sí. WhatsApp Business y los enlaces de clic para chatear son el canal de conversión y soporte: colócalos donde corresponda en títulos, descripciones y datos estructurados de las páginas comerciales, y trata el clic para chatear como la llamada a la acción que en otros lugares sería un número de teléfono.'
+          ja: 'WhatsApp はブラジルのインターネット利用者の 90% 超にリーチしており、検索エンジンそのものではなく、検索トラフィックが着地する先になっています。WhatsApp Business とクリックして話す(click-to-chat)リンクは、コンバージョンとサポートの窓口です。商用ページのタイトル、ディスクリプション、構造化データの適切な箇所に入れ、他の地域なら電話番号が担う行動喚起(CTA)として click-to-chat を位置づけてください。'
+          ko: 'WhatsApp은 브라질 인터넷 사용자의 90% 이상에 도달하므로, 검색 엔진 자체가 아니라 검색 트래픽이 도착하는 접점입니다. WhatsApp Business와 click-to-chat 링크는 전환과 고객 지원 채널입니다. 상업용 페이지의 제목, 설명, 구조화된 데이터에서 적절한 곳에 넣고, 다른 지역에서는 전화번호가 맡는 행동 유도 요소(CTA)를 click-to-chat이 대신하도록 하세요.'
+          pl: 'WhatsApp dociera do ponad 90% brazylijskich internautów, więc to na nim ląduje ruch z wyszukiwania – sam nie jest wyszukiwarką. WhatsApp Business i linki click-to-chat to kanał konwersji i obsługi klienta: umieszczaj je tam, gdzie to stosowne, w tytułach, opisach i danych strukturalnych stron komercyjnych, a click-to-chat traktuj jako wezwanie do działania, które gdzie indziej pełni numer telefonu.'
+          pt-br: 'O WhatsApp alcança mais de 90% dos usuários de internet do Brasil, então é a superfície onde o tráfego de busca aterrissa, e não um mecanismo de busca em si. O WhatsApp Business e os links de clique para conversar são o canal de conversão e suporte: coloque-os onde fizer sentido em títulos, descrições e dados estruturados das páginas comerciais, e trate o clique para conversar como a chamada para ação que, em outros lugares, é um número de telefone.'
+          pt-pt: 'O WhatsApp chega a mais de 90 % dos utilizadores de internet do Brasil, pelo que é a superfície onde o tráfego de pesquisa aterra, e não um motor de pesquisa em si. O WhatsApp Business e as ligações de clique para conversar são o canal de conversão e de apoio: coloque-os onde fizer sentido em títulos, descrições e dados estruturados das páginas comerciais, e trate o clique para conversar como o apelo à ação que, noutros locais, é um número de telefone.'
         confidence: 8
         reference:
           - docs/4-regional-markets/11-brazil/en.md

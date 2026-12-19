@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: is-da-from-google
         question:
           en: Is DA from Google?
           cn: DA 是 Google 的分数吗？
+          de: 'Stammt der DA von Google?'
+          es: '¿El DA es de Google?'
+          ja: 'DAはGoogleの指標ですか?'
+          ko: 'DA는 Google의 지표인가요?'
+          pl: 'Czy DA pochodzi od Google?'
+          pt-br: 'O DA é do Google?'
+          pt-pt: 'O DA é da Google?'
         answer:
           en: No. DA is made by Moz (a third-party SEO tool company), not by Google or any search engine. DR is made by Ahrefs. Neither score is used by Google when deciding where to rank your page.
           cn: 不是。DA 是 Moz（一家第三方 SEO 工具公司）打的分，Google 和任何搜索引擎都不做 DA。DR 是 Ahrefs 做的。Google 排名时不会查 DA 或 DR。
+          de: 'Nein. Der DA stammt von Moz (einem SEO-Tool-Anbieter, der nichts mit Google zu tun hat), nicht von Google oder einer anderen Suchmaschine. Der DR kommt von Ahrefs. Google zieht keinen der beiden Werte heran, wenn es entscheidet, wo deine Seite rankt.'
+          es: 'No. El DA lo calcula Moz (una empresa de herramientas SEO ajena a Google), no Google ni ningún buscador. El DR lo calcula Ahrefs. Google no usa ninguna de las dos puntuaciones para decidir en qué posición aparece tu página.'
+          ja: 'いいえ。DAはGoogleや検索エンジンではなく、サードパーティのSEOツール会社であるMozが提供する指標です。DRはAhrefsの指標です。どちらのスコアも、Googleがページの掲載順位を決める際には使われていません。'
+          ko: '아니요. DA는 Google이나 검색 엔진이 아니라 서드파티 SEO 도구 회사인 Moz가 만든 지표입니다. DR은 Ahrefs가 만든 지표입니다. Google은 페이지 순위를 정할 때 두 점수 중 어느 것도 사용하지 않습니다.'
+          pl: 'Nie. DA jest metryką firmy Moz (zewnętrznego dostawcy narzędzi SEO), a nie Google ani żadnej wyszukiwarki. DR pochodzi z Ahrefs. Google nie korzysta z żadnego z tych wskaźników przy ustalaniu pozycji Twojej strony.'
+          pt-br: 'Não. O DA é da Moz (uma empresa de ferramentas de SEO independente), não do Google nem de nenhum mecanismo de busca. O DR é da Ahrefs. O Google não usa nenhuma das duas pontuações para decidir em que posição sua página aparece.'
+          pt-pt: 'Não. O DA é da Moz (uma empresa de ferramentas de SEO independente), não da Google nem de nenhum motor de pesquisa. O DR é da Ahrefs. A Google não utiliza nenhuma das duas pontuações para decidir a posição da sua página.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: What is DA (Domain Authority)?
           cn: 什么是 DA（Domain Authority）？
+          de: 'Was ist der DA (Domain Authority)?'
+          es: '¿Qué es el DA (Domain Authority)?'
+          ja: 'DA(ドメインオーソリティ)とは何ですか?'
+          ko: 'DA(Domain Authority)란 무엇인가요?'
+          pl: 'Czym jest DA (Domain Authority)?'
+          pt-br: 'O que é o DA (Domain Authority)?'
+          pt-pt: 'O que é o DA (Domain Authority)?'
         answer:
           en: Moz's third-party metric for SEO link authority. Scored 0–100 on a logarithmic scale. Combines unique root-domain backlinks, the DA of those domains, and a few secondary signals. Useful for relative comparison, not as a direct ranking factor.
           cn: Moz 的第三方 SEO 链接权重指标。0–100 对数刻度。综合唯一根域名反向链接、这些根域名自身的 DA 以及几个次要信号。适合做相对对比，不是直接的排名因子。
+          de: 'Die Kennzahl von Moz für die Linkstärke einer Domain im SEO – ein Drittanbieter-Wert. Sie wird auf einer logarithmischen Skala von 0 bis 100 vergeben und kombiniert Backlinks von einzigartigen Root-Domains, den DA dieser Domains und einige sekundäre Signale. Nützlich für relative Vergleiche, aber kein direkter Rankingfaktor.'
+          es: 'La métrica de terceros de Moz para la autoridad de enlaces en SEO. Se puntúa de 0 a 100 en una escala logarítmica y combina los backlinks de dominios raíz únicos, el DA de esos dominios y algunas señales secundarias. Es útil para comparaciones relativas, pero no es un factor de posicionamiento directo.'
+          ja: 'MozによるSEO向けのリンク権威性のサードパーティ指標です。0〜100の対数スケールでスコア化され、ユニークなルートドメインからの被リンク、それらのドメインのDA、いくつかの補助的なシグナルを組み合わせて算出されます。相対的な比較には役立ちますが、直接的なランキング要因ではありません。'
+          ko: 'Moz가 만든 SEO 링크 권위도 서드파티 지표입니다. 0~100 범위의 로그 스케일로 점수를 매기며, 고유 루트 도메인에서 오는 백링크, 해당 도메인들의 DA, 그리고 몇 가지 보조 신호를 종합합니다. 상대적인 비교에는 유용하지만 직접적인 순위 요인은 아닙니다.'
+          pl: 'Zewnętrzna metryka firmy Moz opisująca autorytet linkowy w SEO. Wartość mieści się w skali logarytmicznej od 0 do 100 i łączy linki zwrotne z unikalnych domen głównych, DA tych domen oraz kilka dodatkowych sygnałów. Przydaje się do porównań względnych, ale nie jest bezpośrednim czynnikiem rankingowym.'
+          pt-br: 'A métrica de terceiros da Moz para a autoridade de links em SEO. Tem pontuação de 0 a 100 em escala logarítmica e combina backlinks de domínios raiz únicos, o DA desses domínios e alguns sinais secundários. É útil para comparações relativas, mas não é um fator de ranqueamento direto.'
+          pt-pt: 'A métrica de terceiros da Moz para a autoridade de ligações em SEO. Tem pontuação de 0 a 100 numa escala logarítmica e combina ligações de entrada (backlinks) de domínios de raiz únicos, o DA desses domínios e alguns sinais secundários. É útil para comparações relativas, mas não é um fator de classificação direto.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -32,9 +67,23 @@ data:
         question:
           en: What is DR (Domain Rating)?
           cn: 什么是 DR（Domain Rating）？
+          de: 'Was ist der DR (Domain Rating)?'
+          es: '¿Qué es el DR (Domain Rating)?'
+          ja: 'DR(ドメインレーティング)とは何ですか?'
+          ko: 'DR(Domain Rating)이란 무엇인가요?'
+          pl: 'Czym jest DR (Domain Rating)?'
+          pt-br: 'O que é o DR (Domain Rating)?'
+          pt-pt: 'O que é o DR (Domain Rating)?'
         answer:
           en: Ahrefs's third-party metric for SEO link authority. Scored 0–100 on a logarithmic scale. Built only from dofollow referring domains and their DR — closer to a pure link-graph measurement than DA.
           cn: Ahrefs 的第三方 SEO 链接权重指标。0–100 对数刻度。只看 dofollow 引用域名及其 DR，比 DA 更接近纯链接图测量。
+          de: 'Die Kennzahl von Ahrefs für die Linkstärke einer Domain im SEO – ebenfalls ein Drittanbieter-Wert. Sie wird auf einer logarithmischen Skala von 0 bis 100 vergeben und basiert ausschließlich auf verweisenden Domains mit Dofollow-Links und deren DR. Damit kommt sie einer reinen Messung des Linkgraphen näher als der DA.'
+          es: 'La métrica de terceros de Ahrefs para la autoridad de enlaces en SEO. Se puntúa de 0 a 100 en una escala logarítmica. Se basa únicamente en los dominios de referencia con enlaces dofollow y en su DR, por lo que se acerca más a una medición pura del grafo de enlaces que el DA.'
+          ja: 'AhrefsによるSEO向けのリンク権威性のサードパーティ指標です。0〜100の対数スケールでスコア化されます。dofollowの参照ドメインとそのDRだけから算出されるため、DAよりも純粋なリンクグラフの測定に近い指標です。'
+          ko: 'Ahrefs가 만든 SEO 링크 권위도 서드파티 지표입니다. 0~100 범위의 로그 스케일로 점수를 매깁니다. dofollow 참조 도메인과 그 DR만으로 계산하므로 DA보다 순수한 링크 그래프 측정값에 가깝습니다.'
+          pl: 'Zewnętrzna metryka firmy Ahrefs opisująca autorytet linkowy w SEO. Wartość mieści się w skali logarytmicznej od 0 do 100. Opiera się wyłącznie na domenach odsyłających z linkami dofollow i ich DR, więc jest bliższa czystemu pomiarowi grafu linków niż DA.'
+          pt-br: 'A métrica de terceiros da Ahrefs para a autoridade de links em SEO. Tem pontuação de 0 a 100 em escala logarítmica. É calculada apenas a partir de domínios de referência com links dofollow e do DR deles, o que a deixa mais próxima de uma medição pura do grafo de links do que o DA.'
+          pt-pt: 'A métrica de terceiros da Ahrefs para a autoridade de ligações em SEO. Tem pontuação de 0 a 100 numa escala logarítmica. É calculada apenas a partir de domínios de referência com ligações dofollow e do DR desses domínios, o que a aproxima mais de uma medição pura do grafo de ligações do que o DA.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -43,9 +92,23 @@ data:
         question:
           en: Can I see what Google thinks of my site's authority?
           cn: 我能看到 Google 怎么看我网站的权威度吗？
+          de: 'Kann ich sehen, wie Google die Autorität meiner Website einschätzt?'
+          es: '¿Puedo ver qué opina Google de la autoridad de mi sitio?'
+          ja: 'Googleが自分のサイトの権威性をどう評価しているか確認できますか?'
+          ko: 'Google이 내 사이트의 권위도를 어떻게 평가하는지 확인할 수 있나요?'
+          pl: 'Czy mogę sprawdzić, jak Google ocenia autorytet mojej witryny?'
+          pt-br: 'Posso ver o que o Google pensa da autoridade do meu site?'
+          pt-pt: 'Posso ver o que a Google pensa da autoridade do meu site?'
         answer:
           en: Google does not publish an authority score (its public PageRank bar was retired in 2016). The closest thing is Google Search Console (search.google.com/search-console), which shows indexing status, queries that bring you traffic, and any manual actions — but no DA number.
           cn: Google 不公布权威度分数（公开的 PageRank 工具栏 2016 年就下线了）。最接近的是 Google Search Console（search.google.com/search-console），能看收录状态、带来流量的查询、人工操作——但不给 DA 数字。
+          de: 'Google veröffentlicht keinen Autoritätswert (die öffentliche PageRank-Anzeige wurde 2016 eingestellt). Am nächsten kommt die Google Search Console (search.google.com/search-console): Sie zeigt den Indexierungsstatus, die Suchanfragen, die dir Traffic bringen, und eventuelle manuelle Maßnahmen – aber keinen DA-Wert.'
+          es: 'Google no publica ninguna puntuación de autoridad (su barra pública de PageRank se retiró en 2016). Lo más parecido es Google Search Console (search.google.com/search-console), que muestra el estado de indexación, las consultas que te traen tráfico y las acciones manuales, pero no un número de DA.'
+          ja: 'Googleは権威性スコアを公開していません(公開されていたPageRankバーは2016年に廃止されました)。最も近いのはGoogle Search Console(search.google.com/search-console)で、インデックス登録の状況、トラフィックをもたらす検索クエリ、手動による対策を確認できますが、DAのような数値は表示されません。'
+          ko: 'Google은 권위도 점수를 공개하지 않습니다(공개 PageRank 막대는 2016년에 종료되었습니다). 가장 가까운 것은 Google Search Console(search.google.com/search-console)로, 색인 상태, 트래픽을 가져오는 검색어, 수동 조치를 확인할 수 있지만 DA 같은 수치는 제공하지 않습니다.'
+          pl: 'Google nie publikuje żadnego wskaźnika autorytetu (publiczny pasek PageRank wycofano w 2016 roku). Najbliższym odpowiednikiem jest Google Search Console (search.google.com/search-console), która pokazuje stan indeksowania, zapytania przynoszące ruch i ewentualne działania ręczne – ale nie podaje wartości DA.'
+          pt-br: 'O Google não divulga uma pontuação de autoridade (a barra pública de PageRank foi desativada em 2016). O mais próximo disso é o Google Search Console (search.google.com/search-console), que mostra o status de indexação, as consultas que trazem tráfego e eventuais ações manuais, mas não um número de DA.'
+          pt-pt: 'A Google não publica uma pontuação de autoridade (a barra pública de PageRank foi descontinuada em 2016). O que mais se aproxima é o Google Search Console (search.google.com/search-console), que mostra o estado da indexação, as pesquisas que lhe trazem tráfego e eventuais ações manuais, mas não um valor de DA.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -55,9 +118,23 @@ data:
         question:
           en: Why do DA and DR scores differ on the same site?
           cn: 为什么同一个站 DA 和 DR 分数不一样？
+          de: 'Warum unterscheiden sich DA und DR für dieselbe Website?'
+          es: '¿Por qué difieren las puntuaciones de DA y DR en el mismo sitio?'
+          ja: '同じサイトでもDAとDRのスコアが異なるのはなぜですか?'
+          ko: '같은 사이트인데 DA와 DR 점수가 다른 이유는 무엇인가요?'
+          pl: 'Dlaczego DA i DR różnią się dla tej samej witryny?'
+          pt-br: 'Por que as pontuações de DA e DR são diferentes no mesmo site?'
+          pt-pt: 'Porque é que as pontuações de DA e DR são diferentes no mesmo site?'
         answer:
           en: Different link graphs (Mozscape vs AhrefsBot) and different scoring formulas. DA blends several signals; DR is closer to a pure link-graph measurement. The two tools don't always see the same set of links.
           cn: 链接图不同（Mozscape vs AhrefsBot）、打分公式不同。DA 混合了多个信号；DR 更接近纯链接图测量。两个工具看到的链接集也不总一样。
+          de: 'Die beiden Tools nutzen unterschiedliche Linkgraphen (Mozscape vs. AhrefsBot) und unterschiedliche Bewertungsformeln. Der DA verbindet mehrere Signale; der DR kommt einer reinen Messung des Linkgraphen näher. Außerdem sehen beide Tools nicht immer dieselben Links.'
+          es: 'Usan grafos de enlaces distintos (Mozscape frente a AhrefsBot) y fórmulas de puntuación diferentes. El DA combina varias señales; el DR se acerca más a una medición pura del grafo de enlaces. Además, las dos herramientas no siempre ven el mismo conjunto de enlaces.'
+          ja: 'リンクグラフ(MozscapeとAhrefsBot)もスコアの計算式も異なるためです。DAは複数のシグナルを組み合わせた指標で、DRは純粋なリンクグラフの測定に近い指標です。また、2つのツールが検出するリンクの集合が常に同じとは限りません。'
+          ko: '링크 그래프(Mozscape와 AhrefsBot)와 점수 산정 공식이 서로 다르기 때문입니다. DA는 여러 신호를 혼합하고, DR은 순수한 링크 그래프 측정값에 더 가깝습니다. 또한 두 도구가 항상 같은 링크를 수집하는 것은 아닙니다.'
+          pl: 'Narzędzia korzystają z różnych grafów linków (Mozscape i AhrefsBot) oraz innych wzorów obliczeniowych. DA łączy kilka sygnałów, a DR jest bliższy czystemu pomiarowi grafu linków. Oba narzędzia nie zawsze widzą też ten sam zestaw linków.'
+          pt-br: 'Os grafos de links são diferentes (Mozscape versus AhrefsBot) e as fórmulas de pontuação também. O DA combina vários sinais; o DR fica mais próximo de uma medição pura do grafo de links. As duas ferramentas também nem sempre enxergam o mesmo conjunto de links.'
+          pt-pt: 'Os grafos de ligações são diferentes (Mozscape versus AhrefsBot) e as fórmulas de pontuação também. O DA combina vários sinais; o DR fica mais próximo de uma medição pura do grafo de ligações. Além disso, as duas ferramentas nem sempre veem o mesmo conjunto de ligações.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -65,14 +142,35 @@ data:
   - name:
       en: query
       cn: 查询
+      de: 'Abfrage'
+      es: 'Consulta'
+      ja: '確認方法'
+      ko: '조회'
+      pl: 'Sprawdzanie'
+      pt-br: 'Consulta'
+      pt-pt: 'Consulta'
     qa:
       - id: check-dr-no-login
         question:
           en: How do I check DR without logging in?
           cn: 不登录怎么查 DR？
+          de: 'Wie prüfe ich den DR, ohne mich einzuloggen?'
+          es: '¿Cómo compruebo el DR sin iniciar sesión?'
+          ja: 'ログインせずにDRを確認するにはどうすればよいですか?'
+          ko: '로그인하지 않고 DR을 확인하려면 어떻게 하나요?'
+          pl: 'Jak sprawdzić DR bez logowania?'
+          pt-br: 'Como verifico o DR sem fazer login?'
+          pt-pt: 'Como posso verificar o DR sem iniciar sessão?'
         answer:
           en: Use Ahrefs's Website Authority Checker at ahrefs.com/zh/website-authority-checker/. No account, no credit card — just a human verification ("I am not a robot"), paste a domain, hit enter. The /zh/ path gives the Chinese UI.
           cn: 用 Ahrefs 的网站权重检查器 ahrefs.com/zh/website-authority-checker/。无需账号、无需信用卡——只做人机验证（"我不是机器人"），贴入域名回车。/zh/ 路径给中文界面。
+          de: 'Nutze den Website Authority Checker von Ahrefs unter ahrefs.com/zh/website-authority-checker/. Kein Konto, keine Kreditkarte – nur eine Verifizierung als Mensch („Ich bin kein Roboter“), Domain einfügen und Enter drücken. Der Pfad /zh/ liefert die chinesische Oberfläche.'
+          es: 'Usa el Website Authority Checker de Ahrefs en ahrefs.com/zh/website-authority-checker/. Sin cuenta ni tarjeta de crédito: solo una verificación humana («No soy un robot»), pega un dominio y pulsa Enter. La ruta /zh/ muestra la interfaz en chino.'
+          ja: 'Ahrefsの「Website Authority Checker」(ahrefs.com/zh/website-authority-checker/)を使います。アカウントもクレジットカードも不要で、人間であることの確認(「私はロボットではありません」)を済ませ、ドメインを貼り付けてEnterを押すだけです。パスに /zh/ を含めると中国語のUIで表示されます。'
+          ko: 'Ahrefs의 Website Authority Checker(ahrefs.com/zh/website-authority-checker/)를 사용하세요. 계정이나 신용카드가 필요 없고, 사람 확인("로봇이 아닙니다")을 거친 뒤 도메인을 붙여넣고 Enter를 누르면 됩니다. /zh/ 경로를 쓰면 중국어 UI로 표시됩니다.'
+          pl: 'Skorzystaj z narzędzia Website Authority Checker od Ahrefs pod adresem ahrefs.com/zh/website-authority-checker/. Nie potrzeba konta ani karty kredytowej – wystarczy weryfikacja, że nie jesteś robotem, wklejenie domeny i naciśnięcie Enter. Ścieżka /zh/ otwiera interfejs w języku chińskim.'
+          pt-br: 'Use o Website Authority Checker da Ahrefs em ahrefs.com/zh/website-authority-checker/. Sem conta e sem cartão de crédito: basta fazer a verificação humana ("Não sou um robô"), colar um domínio e apertar Enter. O caminho /zh/ exibe a interface em chinês.'
+          pt-pt: 'Utilize o Website Authority Checker da Ahrefs em ahrefs.com/zh/website-authority-checker/. Sem conta e sem cartão de crédito: basta fazer a verificação humana («Não sou um robô»), colar um domínio e premir Enter. O caminho /zh/ apresenta a interface em chinês.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -82,9 +180,23 @@ data:
         question:
           en: How do I check DA — do I need to log in to Moz?
           cn: 查 DA 要登录 Moz 吗？
+          de: 'Wie prüfe ich den DA – muss ich mich bei Moz einloggen?'
+          es: '¿Cómo compruebo el DA? ¿Tengo que iniciar sesión en Moz?'
+          ja: 'DAはどう確認しますか?Mozにログインする必要はありますか?'
+          ko: 'DA는 어떻게 확인하나요? Moz에 로그인해야 하나요?'
+          pl: 'Jak sprawdzić DA – czy muszę się logować do Moz?'
+          pt-br: 'Como verifico o DA? Preciso fazer login no Moz?'
+          pt-pt: 'Como posso verificar o DA? Tenho de iniciar sessão na Moz?'
         answer:
           en: Yes — Moz's Domain Analysis (moz.com/domain-analysis) requires sign-in. Free Moz accounts get a limited number of lookups per month; paid Moz Pro accounts get unlimited lookups.
           cn: 是——Moz 的 Domain Analysis（moz.com/domain-analysis）要登录。免费 Moz 账号每月查询次数有限；付费 Moz Pro 账号不限次。
+          de: 'Ja – die Domain Analysis von Moz (moz.com/domain-analysis) erfordert eine Anmeldung. Kostenlose Moz-Konten haben pro Monat nur eine begrenzte Zahl an Abfragen; kostenpflichtige Moz-Pro-Konten dürfen unbegrenzt abfragen.'
+          es: 'Sí: Domain Analysis de Moz (moz.com/domain-analysis) requiere iniciar sesión. Las cuentas gratuitas de Moz tienen un número limitado de consultas al mes; las cuentas de pago de Moz Pro tienen consultas ilimitadas.'
+          ja: 'はい。MozのDomain Analysis(moz.com/domain-analysis)はサインインが必要です。無料のMozアカウントでは月あたりの検索回数に上限があり、有料のMoz Proアカウントでは無制限に検索できます。'
+          ko: '네. Moz의 Domain Analysis(moz.com/domain-analysis)는 로그인이 필요합니다. 무료 Moz 계정은 월별 조회 횟수가 제한되고, 유료 Moz Pro 계정은 무제한으로 조회할 수 있습니다.'
+          pl: 'Tak – narzędzie Domain Analysis firmy Moz (moz.com/domain-analysis) wymaga zalogowania. Darmowe konta Moz mają miesięczny limit zapytań, a płatne konta Moz Pro pozwalają na nieograniczoną liczbę sprawdzeń.'
+          pt-br: 'Sim: o Domain Analysis da Moz (moz.com/domain-analysis) exige login. Contas gratuitas da Moz têm um número limitado de consultas por mês; contas pagas do Moz Pro têm consultas ilimitadas.'
+          pt-pt: 'Sim: o Domain Analysis da Moz (moz.com/domain-analysis) exige início de sessão. As contas gratuitas da Moz têm um número limitado de consultas por mês; as contas pagas do Moz Pro têm consultas ilimitadas.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -93,9 +205,23 @@ data:
         question:
           en: Is Moz the same as Mozilla?
           cn: Moz 跟 Mozilla 是一回事吗？
+          de: 'Ist Moz dasselbe wie Mozilla?'
+          es: '¿Moz es lo mismo que Mozilla?'
+          ja: 'MozとMozillaは同じ会社ですか?'
+          ko: 'Moz와 Mozilla는 같은 회사인가요?'
+          pl: 'Czy Moz to to samo co Mozilla?'
+          pt-br: 'Moz é a mesma coisa que Mozilla?'
+          pt-pt: 'A Moz é o mesmo que a Mozilla?'
         answer:
           en: No — different companies. Mozilla makes Firefox. Moz (formerly SEOmoz) makes SEO tools including Domain Authority. The names look similar but the two are unrelated.
           cn: 不是——两家公司。Mozilla 做 Firefox。Moz（前身 SEOmoz）做 SEO 工具，包括 Domain Authority。名字像但没关系。
+          de: 'Nein – das sind verschiedene Unternehmen. Mozilla entwickelt Firefox. Moz (früher SEOmoz) stellt SEO-Tools her, darunter Domain Authority. Die Namen klingen ähnlich, aber die beiden haben nichts miteinander zu tun.'
+          es: 'No: son empresas distintas. Mozilla desarrolla Firefox. Moz (antes SEOmoz) crea herramientas SEO, entre ellas Domain Authority. Los nombres se parecen, pero no tienen ninguna relación.'
+          ja: 'いいえ、別の会社です。MozillaはFirefoxを開発しています。Moz(旧SEOmoz)はドメインオーソリティなどのSEOツールを提供しています。名前は似ていますが、両者に関係はありません。'
+          ko: '아니요. 서로 다른 회사입니다. Mozilla는 Firefox를 만들고, Moz(구 SEOmoz)는 Domain Authority를 비롯한 SEO 도구를 만듭니다. 이름은 비슷하지만 두 회사는 관련이 없습니다.'
+          pl: 'Nie – to dwie różne firmy. Mozilla tworzy przeglądarkę Firefox. Moz (dawniej SEOmoz) tworzy narzędzia SEO, w tym Domain Authority. Nazwy są podobne, ale firmy nie mają ze sobą nic wspólnego.'
+          pt-br: 'Não: são empresas diferentes. A Mozilla faz o Firefox. A Moz (antiga SEOmoz) faz ferramentas de SEO, incluindo o Domain Authority. Os nomes são parecidos, mas as duas não têm relação.'
+          pt-pt: 'Não: são empresas diferentes. A Mozilla desenvolve o Firefox. A Moz (antiga SEOmoz) desenvolve ferramentas de SEO, incluindo o Domain Authority. Os nomes são parecidos, mas as duas empresas não têm qualquer relação.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -104,9 +230,23 @@ data:
         question:
           en: Are there other third-party link authority metrics besides DA and DR?
           cn: 除了 DA 和 DR 还有别的第三方链接权重指标吗？
+          de: 'Gibt es neben DA und DR weitere Drittanbieter-Kennzahlen für Linkautorität?'
+          es: '¿Hay otras métricas de autoridad de enlaces de terceros además de DA y DR?'
+          ja: 'DAとDR以外にも、サードパーティのリンク権威性指標はありますか?'
+          ko: 'DA와 DR 외에 다른 서드파티 링크 권위도 지표가 있나요?'
+          pl: 'Czy poza DA i DR istnieją inne zewnętrzne metryki autorytetu linkowego?'
+          pt-br: 'Existem outras métricas de autoridade de links de terceiros além de DA e DR?'
+          pt-pt: 'Existem outras métricas de autoridade de ligações de terceiros além do DA e do DR?'
         answer:
           en: Yes — Semrush Authority Score (0–100, login required), Majestic Trust Flow and Citation Flow (each 0–100, partial free tier). Each uses its own crawler and scoring formula; same caveats as DA / DR.
           cn: 有——Semrush Authority Score（0–100，需登录）、Majestic Trust Flow 与 Citation Flow（各 0–100，部分免费）。各家用自己的爬虫和打分公式；同样的局限。
+          de: 'Ja – den Authority Score von Semrush (0–100, Login erforderlich) sowie Trust Flow und Citation Flow von Majestic (jeweils 0–100, teilweise kostenlos nutzbar). Jedes Tool verwendet einen eigenen Crawler und eine eigene Bewertungsformel; es gelten dieselben Einschränkungen wie bei DA und DR.'
+          es: 'Sí: el Authority Score de Semrush (0–100, requiere inicio de sesión) y el Trust Flow y Citation Flow de Majestic (cada uno de 0 a 100, con un nivel gratuito parcial). Cada una usa su propio rastreador y su propia fórmula de puntuación; valen las mismas salvedades que para DA y DR.'
+          ja: 'はい。SemrushのAuthority Score(0〜100、ログインが必要)や、MajesticのTrust FlowとCitation Flow(それぞれ0〜100、一部は無料枠あり)があります。いずれも独自のクローラーと計算式を使っており、DAやDRと同じ注意点が当てはまります。'
+          ko: '네. Semrush의 Authority Score(0~100, 로그인 필요)와 Majestic의 Trust Flow 및 Citation Flow(각각 0~100, 일부 무료 제공)가 있습니다. 각각 자체 크롤러와 점수 산정 공식을 사용하므로 DA/DR과 같은 유의점이 적용됩니다.'
+          pl: 'Tak – Authority Score z Semrush (0–100, wymaga logowania) oraz Trust Flow i Citation Flow z Majestic (każdy w skali 0–100, z częściowo darmowym dostępem). Każde narzędzie używa własnego robota indeksującego i własnego wzoru, więc obowiązują te same zastrzeżenia co w przypadku DA i DR.'
+          pt-br: 'Sim: o Authority Score da Semrush (0–100, exige login) e o Trust Flow e o Citation Flow da Majestic (cada um de 0 a 100, com plano gratuito parcial). Cada uma usa seu próprio rastreador e sua própria fórmula de pontuação; valem as mesmas ressalvas do DA e do DR.'
+          pt-pt: 'Sim: o Authority Score da Semrush (0–100, exige início de sessão) e o Trust Flow e o Citation Flow da Majestic (cada um de 0 a 100, com nível gratuito parcial). Cada uma utiliza o seu próprio rastreador e a sua própria fórmula de pontuação; aplicam-se as mesmas ressalvas do DA e do DR.'
         confidence: 8
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -114,14 +254,35 @@ data:
   - name:
       en: meaning
       cn: 含义
+      de: 'Bedeutung'
+      es: 'Significado'
+      ja: '意味'
+      ko: '의미'
+      pl: 'Znaczenie'
+      pt-br: 'Significado'
+      pt-pt: 'Significado'
     qa:
       - id: high-da-rank
         question:
           en: Does a high DA or DR mean I will rank well?
           cn: DA 或 DR 高就意味着排名好吗？
+          de: 'Bedeutet ein hoher DA oder DR, dass ich gut ranke?'
+          es: '¿Un DA o DR alto significa que posicionaré bien?'
+          ja: 'DAやDRが高ければ上位表示されますか?'
+          ko: 'DA나 DR이 높으면 순위가 높게 나오나요?'
+          pl: 'Czy wysoki DA lub DR oznacza, że będę wysoko w wynikach?'
+          pt-br: 'Um DA ou DR alto significa que vou ranquear bem?'
+          pt-pt: 'Um DA ou DR elevado significa que vou ficar bem posicionado?'
         answer:
           en: No. DA / DR are relative link-graph metrics, not direct ranking factors. A high DR is useful for screening backlink sellers and tracking trend, but doesn't directly translate to ranking on any specific query.
           cn: 不。DA / DR 是相对的链接图指标，不是直接的排名因子。高 DR 适合筛卖外链的人和跟踪趋势，但跟具体某个查询的排名不直接挂钩。
+          de: 'Nein. DA und DR sind relative Kennzahlen des Linkgraphen, keine direkten Rankingfaktoren. Ein hoher DR ist nützlich, um Backlink-Verkäufer vorab zu prüfen und Trends zu beobachten, lässt sich aber nicht direkt in ein Ranking für eine bestimmte Suchanfrage übersetzen.'
+          es: 'No. DA y DR son métricas relativas del grafo de enlaces, no factores de posicionamiento directos. Un DR alto sirve para filtrar a los vendedores de backlinks y seguir una tendencia, pero no se traduce directamente en posición para una consulta concreta.'
+          ja: 'いいえ。DAとDRはリンクグラフに基づく相対的な指標であり、直接的なランキング要因ではありません。DRが高いことは、被リンクの販売元を選別したり推移を追跡したりするのには役立ちますが、特定のクエリでの掲載順位に直結するわけではありません。'
+          ko: '아니요. DA와 DR은 링크 그래프 기반의 상대적인 지표일 뿐 직접적인 순위 요인이 아닙니다. DR이 높으면 백링크 판매처를 걸러내거나 추세를 추적하는 데는 유용하지만, 특정 검색어의 순위로 곧바로 이어지지는 않습니다.'
+          pl: 'Nie. DA i DR to względne metryki grafu linków, a nie bezpośrednie czynniki rankingowe. Wysoki DR przydaje się do wstępnej oceny sprzedawców linków i śledzenia trendów, ale nie przekłada się wprost na pozycję dla konkretnego zapytania.'
+          pt-br: 'Não. DA e DR são métricas relativas do grafo de links, não fatores de ranqueamento diretos. Um DR alto é útil para filtrar vendedores de backlinks e acompanhar tendências, mas não se traduz diretamente em posição para uma consulta específica.'
+          pt-pt: 'Não. O DA e o DR são métricas relativas do grafo de ligações, não fatores de classificação diretos. Um DR elevado é útil para filtrar vendedores de backlinks e acompanhar tendências, mas não se traduz diretamente na posição para uma pesquisa específica.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -130,9 +291,23 @@ data:
         question:
           en: Why does my DA or DR change without me doing anything?
           cn: 为什么我没改东西 DA / DR 也会变？
+          de: 'Warum ändert sich mein DA oder DR, obwohl ich nichts getan habe?'
+          es: '¿Por qué cambia mi DA o DR sin que yo haga nada?'
+          ja: '何もしていないのにDAやDRが変動するのはなぜですか?'
+          ko: '아무것도 하지 않았는데 DA나 DR이 변하는 이유는 무엇인가요?'
+          pl: 'Dlaczego mój DA lub DR się zmienia, choć nic nie robiłem?'
+          pt-br: 'Por que meu DA ou DR muda sem eu fazer nada?'
+          pt-pt: 'Porque é que o meu DA ou DR muda sem eu fazer nada?'
         answer:
           en: Moz and Ahrefs update their link indices on rolling schedules. Your score can shift ±2-5 points in a week without your site changing. Don't panic over small fluctuations.
           cn: Moz 和 Ahrefs 都在滚动更新自己的链接索引。你没改站，分数一周也可能波动 ±2-5 分。小波动不用慌。
+          de: 'Moz und Ahrefs aktualisieren ihre Link-Indizes fortlaufend nach eigenen Zeitplänen. Dein Wert kann sich innerhalb einer Woche um ±2–5 Punkte verschieben, ohne dass sich deine Website geändert hat. Kleine Schwankungen sind kein Grund zur Panik.'
+          es: 'Moz y Ahrefs actualizan sus índices de enlaces de forma continua, según calendarios propios. Tu puntuación puede variar ±2-5 puntos en una semana sin que tu sitio haya cambiado. No te alarmes por pequeñas fluctuaciones.'
+          ja: 'MozとAhrefsは、それぞれのスケジュールでリンクインデックスを順次更新しています。サイト自体に変更がなくても、1週間でスコアが±2〜5ポイント動くことがあります。小さな変動であれば心配する必要はありません。'
+          ko: 'Moz와 Ahrefs는 각자의 일정에 따라 링크 인덱스를 순차적으로 갱신합니다. 사이트에 아무 변화가 없어도 일주일 사이에 점수가 ±2~5점 움직일 수 있습니다. 작은 변동에는 너무 놀라지 마세요.'
+          pl: 'Moz i Ahrefs aktualizują swoje indeksy linków w sposób ciągły, według własnych harmonogramów. Twój wynik może zmienić się o ±2–5 punktów w ciągu tygodnia, mimo że witryna pozostała bez zmian. Nie panikuj z powodu drobnych wahań.'
+          pt-br: 'A Moz e a Ahrefs atualizam seus índices de links de forma contínua, em calendários próprios. Sua pontuação pode oscilar ±2-5 pontos em uma semana sem que seu site tenha mudado. Não entre em pânico com pequenas flutuações.'
+          pt-pt: 'A Moz e a Ahrefs atualizam os seus índices de ligações de forma contínua, segundo calendários próprios. A sua pontuação pode oscilar ±2-5 pontos numa semana sem que o seu site tenha mudado. Não entre em pânico com pequenas flutuações.'
         confidence: 8
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -141,9 +316,23 @@ data:
         question:
           en: Does nofollow affect DR?
           cn: nofollow 链接影响 DR 吗？
+          de: 'Beeinflusst nofollow den DR?'
+          es: '¿Afecta nofollow al DR?'
+          ja: 'nofollowはDRに影響しますか?'
+          ko: 'nofollow는 DR에 영향을 주나요?'
+          pl: 'Czy nofollow wpływa na DR?'
+          pt-br: 'O nofollow afeta o DR?'
+          pt-pt: 'O nofollow afeta o DR?'
         answer:
           en: No — DR ignores nofollow, ugc, and sponsored links entirely. A backlink profile that's mostly nofollow (e.g., forum profiles) will look weak in DR. DA gives nofollow links partial weight.
           cn: 不——DR 完全忽略 nofollow、ugc、sponsored 链接。一个几乎全是 nofollow 的链接档案（比如论坛 profile）DR 会很低；DA 给 nofollow 部分权重。
+          de: 'Nein – der DR ignoriert nofollow-, ugc- und sponsored-Links vollständig. Ein Backlink-Profil, das überwiegend aus nofollow-Links besteht (z. B. Forenprofile), wirkt im DR schwach. Der DA gewichtet nofollow-Links teilweise.'
+          es: 'No: el DR ignora por completo los enlaces nofollow, ugc y sponsored. Un perfil de backlinks formado sobre todo por enlaces nofollow (por ejemplo, perfiles de foros) se verá débil en DR. El DA da a los enlaces nofollow un peso parcial.'
+          ja: 'いいえ。DRはnofollow、ugc、sponsoredのリンクを完全に無視します。被リンクの大半がnofollow(フォーラムのプロフィールなど)というプロファイルは、DRでは弱く見えます。DAではnofollowリンクにも部分的な重みが付きます。'
+          ko: '아니요. DR은 nofollow, ugc, sponsored 링크를 완전히 무시합니다. 백링크 대부분이 nofollow인 프로필(예: 포럼 프로필)은 DR에서 약하게 보입니다. DA는 nofollow 링크에도 일부 가중치를 줍니다.'
+          pl: 'Nie – DR całkowicie pomija linki nofollow, ugc i sponsored. Profil linków składający się głównie z linków nofollow (np. profile na forach) będzie w DR wyglądał słabo. DA przypisuje linkom nofollow częściową wagę.'
+          pt-br: 'Não: o DR ignora completamente links nofollow, ugc e sponsored. Um perfil de backlinks formado principalmente por links nofollow (por exemplo, perfis em fóruns) parecerá fraco no DR. O DA dá aos links nofollow um peso parcial.'
+          pt-pt: 'Não: o DR ignora por completo as ligações nofollow, ugc e sponsored. Um perfil de backlinks formado sobretudo por ligações nofollow (por exemplo, perfis em fóruns) parecerá fraco no DR. O DA atribui às ligações nofollow um peso parcial.'
         confidence: 8
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -151,14 +340,35 @@ data:
   - name:
       en: scale
       cn: 刻度
+      de: 'Skala'
+      es: 'Escala'
+      ja: 'スケール'
+      ko: '척도'
+      pl: 'Skala'
+      pt-br: 'Escala'
+      pt-pt: 'Escala'
     qa:
       - id: logarithmic-scale
         question:
           en: What does "0–100 logarithmic scale" actually mean?
           cn: "\"0–100 对数刻度\"到底是什么意思？"
+          de: 'Was bedeutet „logarithmische Skala von 0–100“ eigentlich?'
+          es: '¿Qué significa realmente «escala logarítmica de 0 a 100»?'
+          ja: '「0〜100の対数スケール」とは実際にはどういう意味ですか?'
+          ko: '"0~100 로그 스케일"은 실제로 무슨 뜻인가요?'
+          pl: 'Co właściwie oznacza „skala logarytmiczna 0–100”?'
+          pt-br: 'O que significa realmente "escala logarítmica de 0 a 100"?'
+          pt-pt: 'O que significa realmente «escala logarítmica de 0 a 100»?'
         answer:
           en: Each step up is harder than the last. Going from DA 10 to DA 20 takes a few months; going from DA 70 to DA 80 takes much longer. Like the Richter earthquake scale, where each step is bigger than the one before.
           cn: 每往上一级都比上一级更难。从 DA 10 到 20 几个月能到；从 DA 70 到 80 要的时间长得多。像里氏地震震级一样，每一级都比上一级幅度更大。
+          de: 'Jede Stufe nach oben ist schwerer als die vorherige. Von DA 10 auf DA 20 kommst du in ein paar Monaten; von DA 70 auf DA 80 dauert es deutlich länger. Wie bei der Richterskala für Erdbeben, bei der jede Stufe größer ist als die davor.'
+          es: 'Cada escalón es más difícil que el anterior. Pasar de DA 10 a DA 20 lleva unos meses; pasar de DA 70 a DA 80 lleva mucho más. Es como la escala de Richter de los terremotos, donde cada paso es mayor que el anterior.'
+          ja: '段階が上がるごとに、次へ進むのが難しくなります。DA 10からDA 20までは数か月で到達できますが、DA 70からDA 80までははるかに長くかかります。各段階が前の段階より大きくなる、地震のマグニチュード(リヒタースケール)に似ています。'
+          ko: '한 단계 올라갈 때마다 이전 단계보다 더 어려워집니다. DA 10에서 20으로 올리는 데는 몇 달이면 되지만, DA 70에서 80으로 올리는 데는 훨씬 오래 걸립니다. 한 단계가 이전 단계보다 더 큰 지진의 리히터 규모와 비슷합니다.'
+          pl: 'Każdy kolejny stopień jest trudniejszy od poprzedniego. Przejście z DA 10 na DA 20 zajmuje kilka miesięcy, a z DA 70 na DA 80 – znacznie więcej. To podobnie jak w skali Richtera dla trzęsień ziemi, gdzie każdy krok jest większy od poprzedniego.'
+          pt-br: 'Cada degrau é mais difícil que o anterior. Ir de DA 10 para DA 20 leva alguns meses; ir de DA 70 para DA 80 leva muito mais tempo. É como a escala Richter dos terremotos, em que cada passo é maior que o anterior.'
+          pt-pt: 'Cada degrau é mais difícil do que o anterior. Passar de DA 10 para DA 20 demora alguns meses; passar de DA 70 para DA 80 demora muito mais. É como a escala de Richter dos sismos, em que cada passo é maior do que o anterior.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md
@@ -168,9 +378,23 @@ data:
         question:
           en: Does DA / DR score a subdomain, or the root domain?
           cn: DA / DR 打的是子域名还是根域名？
+          de: 'Bewertet DA / DR eine Subdomain oder die Root-Domain?'
+          es: '¿DA / DR puntúa un subdominio o el dominio raíz?'
+          ja: 'DA / DRの対象はサブドメインですか、それともルートドメインですか?'
+          ko: 'DA / DR은 서브도메인을 평가하나요, 루트 도메인을 평가하나요?'
+          pl: 'Czy DA / DR dotyczy subdomeny, czy domeny głównej?'
+          pt-br: 'O DA / DR pontua um subdomínio ou o domínio raiz?'
+          pt-pt: 'O DA / DR pontua um subdomínio ou o domínio de raiz?'
         answer:
           en: Root domain only. A strong blog on blog.example.com contributes to example.com's score, not its own.
           cn: 只打根域名。blog.example.com 上的强链接贡献给 example.com 的分数，不给 blog.example.com 自己。
+          de: 'Nur die Root-Domain. Ein starker Blog unter blog.example.com trägt zum Wert von example.com bei, nicht zu einem eigenen.'
+          es: 'Solo el dominio raíz. Un blog potente en blog.example.com contribuye a la puntuación de example.com, no a una propia.'
+          ja: 'ルートドメインのみが対象です。blog.example.com にある強力なブログは、独自のスコアではなく example.com のスコアに寄与します。'
+          ko: '루트 도메인만 평가합니다. blog.example.com에 있는 강력한 블로그는 자체 점수가 아니라 example.com의 점수에 기여합니다.'
+          pl: 'Tylko domeny głównej. Silny blog pod adresem blog.example.com zwiększa wynik domeny example.com, a nie własny.'
+          pt-br: 'Somente o domínio raiz. Um blog forte em blog.example.com contribui para a pontuação de example.com, não para uma pontuação própria.'
+          pt-pt: 'Apenas o domínio de raiz. Um blogue forte em blog.example.com contribui para a pontuação de example.com, não para uma pontuação própria.'
         confidence: 9
         reference:
           - docs/1-fundamentals/2-da/en.md

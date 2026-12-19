@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: yahoo-vs-bing
         question:
           en: Does Yahoo use Bing's search index?
           cn: Yahoo 用 Bing 的搜索索引吗？
+          de: 'Nutzt Yahoo den Suchindex von Bing?'
+          es: '¿Yahoo usa el índice de búsqueda de Bing?'
+          ja: 'YahooはBingの検索インデックスを使っていますか？'
+          ko: 'Yahoo는 Bing의 검색 색인을 사용하나요?'
+          pl: 'Czy Yahoo korzysta z indeksu wyszukiwania Bing?'
+          pt-br: 'O Yahoo usa o índice de busca do Bing?'
+          pt-pt: 'O Yahoo usa o índice de pesquisa do Bing?'
         answer:
           en: Yes — since 2009 (extended in 2015), Yahoo's web search has used Bing's index. Yahoo runs its own crawlers (Yahoo! Slurp) but the index is Bing's.
           cn: 是的 —— 自 2009 年起（2015 年延期），Yahoo 网页搜索用 Bing 的索引。Yahoo 跑自己的爬虫（Yahoo! Slurp）但索引是 Bing 的。
+          de: 'Ja – seit 2009 (2015 verlängert) nutzt die Yahoo-Websuche den Index von Bing. Yahoo betreibt eigene Crawler (Yahoo! Slurp), aber der Index stammt von Bing.'
+          es: 'Sí: desde 2009 (ampliado en 2015), la búsqueda web de Yahoo usa el índice de Bing. Yahoo tiene sus propios rastreadores (Yahoo! Slurp), pero el índice es el de Bing.'
+          ja: 'はい。2009年以降（2015年に延長）、YahooのWeb検索はBingのインデックスを利用しています。Yahooは独自のクローラー（Yahoo! Slurp）を運用していますが、インデックス自体はBingのものです。'
+          ko: '네. 2009년부터(2015년 연장) Yahoo 웹 검색은 Bing의 색인을 사용합니다. Yahoo는 자체 크롤러(Yahoo! Slurp)를 운영하지만 색인은 Bing의 것입니다.'
+          pl: 'Tak – od 2009 r. (przedłużone w 2015 r.) wyszukiwarka internetowa Yahoo korzysta z indeksu Bing. Yahoo ma własne crawlery (Yahoo! Slurp), ale indeks pochodzi z Binga.'
+          pt-br: 'Sim: desde 2009 (ampliado em 2015), a busca na web do Yahoo usa o índice do Bing. O Yahoo mantém seus próprios rastreadores (Yahoo! Slurp), mas o índice é o do Bing.'
+          pt-pt: 'Sim: desde 2009 (alargado em 2015), a pesquisa web do Yahoo usa o índice do Bing. O Yahoo tem os seus próprios rastreadores (Yahoo! Slurp), mas o índice é o do Bing.'
         confidence: 9
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How do I optimize for Yahoo?
           cn: 如何为 Yahoo 优化？
+          de: 'Wie optimiere ich für Yahoo?'
+          es: '¿Cómo optimizo para Yahoo?'
+          ja: 'Yahoo向けの最適化はどうすればよいですか？'
+          ko: 'Yahoo에 맞춰 최적화하려면 어떻게 해야 하나요?'
+          pl: 'Jak zoptymalizować stronę pod Yahoo?'
+          pt-br: 'Como otimizar para o Yahoo?'
+          pt-pt: 'Como otimizar para o Yahoo?'
         answer:
           en: "90% is Bing optimization (see bing-indexnow). The Yahoo-specific 10%: domain age, .com/.net TLDs, exact-match keywords in title/URL, and being cited in Yahoo News / Yahoo Finance."
           cn: 90% 是 Bing 优化（见 bing-indexnow）。Yahoo 专属 10%：域名年龄、.com/.net 顶级域名、标题/URL 精确匹配关键词、在 Yahoo News / Yahoo Finance 中被引用。
+          de: '90 % ist Bing-Optimierung (siehe bing-indexnow). Die Yahoo-spezifischen 10 %: Domainalter, .com-/.net-TLDs, exakt passende Keywords in Title/URL und Erwähnungen in Yahoo News / Yahoo Finance.'
+          es: 'El 90 % es optimización para Bing (consulta bing-indexnow). El 10 % específico de Yahoo: antigüedad del dominio, TLD .com/.net, palabras clave de concordancia exacta en el título/URL y ser citado en Yahoo News / Yahoo Finance.'
+          ja: '9割はBing向けの最適化です（bing-indexnowを参照）。Yahoo固有の1割は、ドメインの運用年数、.com/.netのTLD、タイトルやURLに含まれる完全一致のキーワード、Yahoo News / Yahoo Financeでの引用です。'
+          ko: '90%는 Bing 최적화입니다(bing-indexnow 참조). Yahoo 고유의 10%는 도메인 연령, .com/.net TLD, 제목/URL의 완전 일치 키워드, 그리고 Yahoo News / Yahoo Finance에서의 인용입니다.'
+          pl: '90% to optymalizacja pod Bing (zob. bing-indexnow). Specyficzne dla Yahoo 10%: wiek domeny, domeny .com/.net, dokładnie pasujące słowa kluczowe w tytule/URL oraz cytowanie w Yahoo News / Yahoo Finance.'
+          pt-br: '90% é otimização para o Bing (veja bing-indexnow). Os 10% específicos do Yahoo: idade do domínio, TLDs .com/.net, palavras-chave de correspondência exata no título/URL e ser citado no Yahoo News / Yahoo Finance.'
+          pt-pt: '90% é otimização para o Bing (consulte bing-indexnow). Os 10% específicos do Yahoo: idade do domínio, TLD .com/.net, palavras-chave de correspondência exata no título/URL e ser citado no Yahoo News / Yahoo Finance.'
         confidence: 8
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -32,9 +67,23 @@ data:
         question:
           en: How do I get my content featured in Yahoo News?
           cn: 如何让我的内容在 Yahoo News 上展示？
+          de: 'Wie bekomme ich meine Inhalte in Yahoo News?'
+          es: '¿Cómo consigo que mi contenido aparezca en Yahoo News?'
+          ja: 'コンテンツをYahoo Newsに掲載してもらうにはどうすればよいですか？'
+          ko: '콘텐츠를 Yahoo News에 노출하려면 어떻게 해야 하나요?'
+          pl: 'Jak sprawić, by moje treści pojawiły się w Yahoo News?'
+          pt-br: 'Como fazer meu conteúdo aparecer no Yahoo News?'
+          pt-pt: 'Como fazer com que o meu conteúdo apareça no Yahoo News?'
         answer:
           en: Submit via Yahoo News Publisher (partner.yahoo.com). Yahoo News prefers original sources, author bylines, timeliness, and brand authority over aggregators.
           cn: 通过 Yahoo News Publisher（partner.yahoo.com）提交。Yahoo News 偏好原创来源、作者署名、时效性与品牌权威，而非聚合。
+          de: 'Reiche über Yahoo News Publisher (partner.yahoo.com) ein. Yahoo News bevorzugt Originalquellen, Autorenzeilen, Aktualität und Markenautorität gegenüber Aggregatoren.'
+          es: 'Envíalo a través de Yahoo News Publisher (partner.yahoo.com). Yahoo News prefiere las fuentes originales, las firmas de autor, la actualidad y la autoridad de marca frente a los agregadores.'
+          ja: 'Yahoo News Publisher（partner.yahoo.com）から申請します。Yahoo Newsは、アグリゲーターよりも、オリジナルの情報源、著者のクレジット、速報性、ブランドの権威性を重視します。'
+          ko: 'Yahoo News Publisher(partner.yahoo.com)를 통해 제출하세요. Yahoo News는 애그리게이터보다 원본 출처, 작성자 표기, 시의성, 브랜드 권위를 선호합니다.'
+          pl: 'Zgłoś się przez Yahoo News Publisher (partner.yahoo.com). Yahoo News przedkłada nad agregatory oryginalne źródła, podpisy autorów, aktualność i autorytet marki.'
+          pt-br: 'Envie pelo Yahoo News Publisher (partner.yahoo.com). O Yahoo News prefere fontes originais, assinaturas de autor, atualidade e autoridade da marca em vez de agregadores.'
+          pt-pt: 'Submeta através do Yahoo News Publisher (partner.yahoo.com). O Yahoo News prefere fontes originais, assinaturas de autor, atualidade e autoridade da marca em vez de agregadores.'
         confidence: 8
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -42,14 +91,35 @@ data:
   - name:
       en: crawlers
       cn: 爬虫
+      de: 'Crawler'
+      es: 'Rastreadores'
+      ja: 'クローラー'
+      ko: '크롤러'
+      pl: 'Crawlery'
+      pt-br: 'Rastreadores'
+      pt-pt: 'Rastreadores'
     qa:
       - id: yahoo-slurp
         question:
           en: What is Yahoo! Slurp?
           cn: 什么是 Yahoo! Slurp？
+          de: 'Was ist Yahoo! Slurp?'
+          es: '¿Qué es Yahoo! Slurp?'
+          ja: 'Yahoo! Slurpとは何ですか？'
+          ko: 'Yahoo! Slurp이란 무엇인가요?'
+          pl: 'Czym jest Yahoo! Slurp?'
+          pt-br: 'O que é o Yahoo! Slurp?'
+          pt-pt: 'O que é o Yahoo! Slurp?'
         answer:
           en: "Yahoo's web crawler. Runs alongside Bingbot. User agent: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). Allow in robots.txt — don't block."
           cn: Yahoo 的网页爬虫。与 Bingbot 并行跑。用户代理：Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)。在 robots.txt 允许——不要屏蔽。
+          de: 'Der Web-Crawler von Yahoo. Läuft neben Bingbot. User-Agent: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). In der robots.txt erlauben – nicht blockieren.'
+          es: 'El rastreador web de Yahoo. Funciona junto con Bingbot. User agent: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). Permítelo en robots.txt; no lo bloquees.'
+          ja: 'Yahooのウェブクローラーで、Bingbotと並行して動作します。ユーザーエージェントは Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp) です。robots.txtで許可し、ブロックしないでください。'
+          ko: 'Yahoo의 웹 크롤러로, Bingbot과 함께 동작합니다. 사용자 에이전트: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). robots.txt에서 허용하고 차단하지 마세요.'
+          pl: 'Robot indeksujący (crawler) Yahoo, działający obok Bingbota. User agent: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). Zezwól na niego w robots.txt – nie blokuj go.'
+          pt-br: 'O rastreador web do Yahoo. Funciona junto com o Bingbot. User agent: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). Permita no robots.txt; não bloqueie.'
+          pt-pt: 'O rastreador web do Yahoo. Funciona em paralelo com o Bingbot. User agent: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp). Permita-o no robots.txt; não o bloqueie.'
         confidence: 9
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -58,9 +128,23 @@ data:
         question:
           en: Should I block Yahoo! Slurp?
           cn: 我应该屏蔽 Yahoo! Slurp 吗？
+          de: 'Sollte ich Yahoo! Slurp blockieren?'
+          es: '¿Debo bloquear Yahoo! Slurp?'
+          ja: 'Yahoo! Slurpはブロックすべきですか？'
+          ko: 'Yahoo! Slurp을 차단해야 하나요?'
+          pl: 'Czy powinienem blokować Yahoo! Slurp?'
+          pt-br: 'Devo bloquear o Yahoo! Slurp?'
+          pt-pt: 'Devo bloquear o Yahoo! Slurp?'
         answer:
           en: "No — Yahoo runs Yahoo! Slurp independently of Bingbot for some crawling. Blocking it can cause Yahoo to miss your pages. Add `User-agent: Yahoo! Slurp` / `Allow: /` to robots.txt."
           cn: "不 —— Yahoo 部分爬取独立于 Bingbot 跑 Yahoo! Slurp。屏蔽会让 Yahoo 漏掉你的页面。在 robots.txt 加 `User-agent: Yahoo! Slurp` / `Allow: /`。"
+          de: 'Nein – Yahoo betreibt Yahoo! Slurp für einen Teil des Crawlings unabhängig von Bingbot. Wird er blockiert, kann Yahoo deine Seiten übersehen. Füge `User-agent: Yahoo! Slurp` / `Allow: /` in die robots.txt ein.'
+          es: 'No: Yahoo ejecuta Yahoo! Slurp de forma independiente de Bingbot para parte del rastreo. Bloquearlo puede hacer que Yahoo no vea tus páginas. Añade `User-agent: Yahoo! Slurp` / `Allow: /` a robots.txt.'
+          ja: 'いいえ。Yahooは一部のクロールで、Bingbotとは別にYahoo! Slurpを動かしています。ブロックすると、Yahooにページが認識されなくなるおそれがあります。robots.txtに `User-agent: Yahoo! Slurp` / `Allow: /` を追加してください。'
+          ko: '아니요. Yahoo는 일부 크롤링에서 Bingbot과 별도로 Yahoo! Slurp을 운영합니다. 차단하면 Yahoo가 페이지를 놓칠 수 있습니다. robots.txt에 `User-agent: Yahoo! Slurp` / `Allow: /`를 추가하세요.'
+          pl: 'Nie – Yahoo część crawlowania wykonuje przez Yahoo! Slurp niezależnie od Bingbota. Zablokowanie go może sprawić, że Yahoo pominie Twoje strony. Dodaj do robots.txt `User-agent: Yahoo! Slurp` / `Allow: /`.'
+          pt-br: 'Não: o Yahoo executa o Yahoo! Slurp de forma independente do Bingbot para parte do rastreamento. Bloqueá-lo pode fazer o Yahoo deixar de ver suas páginas. Adicione `User-agent: Yahoo! Slurp` / `Allow: /` ao robots.txt.'
+          pt-pt: 'Não: o Yahoo executa o Yahoo! Slurp independentemente do Bingbot para parte do rastreio. Bloqueá-lo pode fazer com que o Yahoo não veja as suas páginas. Adicione `User-agent: Yahoo! Slurp` / `Allow: /` ao robots.txt.'
         confidence: 8
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -68,14 +152,35 @@ data:
   - name:
       en: products
       cn: 产品
+      de: 'Produkte'
+      es: 'Productos'
+      ja: 'プロダクト'
+      ko: '제품'
+      pl: 'Produkty'
+      pt-br: 'Produtos'
+      pt-pt: 'Produtos'
     qa:
       - id: yahoo-finance
         question:
           en: How does Yahoo Finance SEO work?
           cn: Yahoo Finance SEO 如何工作？
+          de: 'Wie funktioniert SEO für Yahoo Finance?'
+          es: '¿Cómo funciona el SEO de Yahoo Finance?'
+          ja: 'Yahoo FinanceのSEOはどのように機能しますか？'
+          ko: 'Yahoo Finance SEO는 어떻게 작동하나요?'
+          pl: 'Jak działa SEO w Yahoo Finance?'
+          pt-br: 'Como funciona o SEO do Yahoo Finance?'
+          pt-pt: 'Como funciona o SEO do Yahoo Finance?'
         answer:
           en: Yahoo Finance is a separate product with its own data + ranking. Coverage focuses on ticker symbols, original financial analysis, and press releases distributed via Yahoo Finance's approved PR channels.
           cn: Yahoo Finance 是有自己数据 + 排名的独立产品。覆盖聚焦股票代码、原创财务分析、通过 Yahoo Finance 批准 PR 渠道分发的新闻稿。
+          de: 'Yahoo Finance ist ein eigenständiges Produkt mit eigenen Daten und eigenem Ranking. Im Mittelpunkt stehen Tickersymbole, originäre Finanzanalysen und Pressemitteilungen, die über die zugelassenen PR-Kanäle von Yahoo Finance verbreitet werden.'
+          es: 'Yahoo Finance es un producto independiente con sus propios datos y su propio posicionamiento. La cobertura se centra en símbolos bursátiles (tickers), análisis financiero original y notas de prensa distribuidas a través de los canales de PR aprobados por Yahoo Finance.'
+          ja: 'Yahoo Financeは、独自のデータとランキングを持つ独立したプロダクトです。ティッカーシンボル、オリジナルの財務分析、そしてYahoo Financeが認めたPR配信チャネル経由のプレスリリースが中心に扱われます。'
+          ko: 'Yahoo Finance는 자체 데이터와 순위를 갖춘 별도의 제품입니다. 티커 심볼, 독자적인 금융 분석, 그리고 Yahoo Finance가 승인한 PR 채널을 통해 배포된 보도자료를 중심으로 다룹니다.'
+          pl: 'Yahoo Finance to osobny produkt z własnymi danymi i rankingiem. Pokrycie koncentruje się na symbolach giełdowych (tickerach), oryginalnych analizach finansowych i komunikatach prasowych dystrybuowanych zatwierdzonymi kanałami PR Yahoo Finance.'
+          pt-br: 'O Yahoo Finance é um produto separado, com dados e ranqueamento próprios. A cobertura se concentra em símbolos de ações (tickers), análises financeiras originais e comunicados de imprensa distribuídos pelos canais de PR aprovados do Yahoo Finance.'
+          pt-pt: 'O Yahoo Finance é um produto separado, com dados e classificação próprios. A cobertura centra-se em símbolos de ações (tickers), análises financeiras originais e comunicados de imprensa distribuídos pelos canais de RP aprovados do Yahoo Finance.'
         confidence: 8
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -84,9 +189,23 @@ data:
         question:
           en: Is Yahoo Answers still relevant for SEO?
           cn: Yahoo Answers 对 SEO 还有用吗？
+          de: 'Ist Yahoo Answers für SEO noch relevant?'
+          es: '¿Sigue siendo relevante Yahoo Answers para el SEO?'
+          ja: 'Yahoo Answersは今でもSEOに関係がありますか？'
+          ko: 'Yahoo Answers는 지금도 SEO에 의미가 있나요?'
+          pl: 'Czy Yahoo Answers nadal ma znaczenie dla SEO?'
+          pt-br: 'O Yahoo Answers ainda é relevante para SEO?'
+          pt-pt: 'O Yahoo Answers ainda é relevante para o SEO?'
         answer:
           en: Yahoo Answers shut down in 2021 (read-only archive preserved). URLs still rank for some legacy queries but the platform is no longer active.
           cn: Yahoo Answers 于 2021 年关闭（只读归档保留）。URL 仍为一些旧查询排名，但平台不再活跃。
+          de: 'Yahoo Answers wurde 2021 eingestellt (ein schreibgeschütztes Archiv bleibt erhalten). Die URLs ranken bei manchen älteren Suchanfragen noch, aber die Plattform ist nicht mehr aktiv.'
+          es: 'Yahoo Answers cerró en 2021 (se conserva un archivo de solo lectura). Las URL aún se posicionan para algunas consultas antiguas, pero la plataforma ya no está activa.'
+          ja: 'Yahoo Answersは2021年に終了しました（閲覧専用のアーカイブは残されています）。URLは一部の古い検索クエリでは今も上位に表示されますが、プラットフォーム自体はすでに稼働していません。'
+          ko: 'Yahoo Answers는 2021년에 종료되었습니다(읽기 전용 아카이브는 보존됨). URL은 일부 과거 검색어에서 여전히 노출되지만, 플랫폼 자체는 더 이상 운영되지 않습니다.'
+          pl: 'Yahoo Answers zakończyło działalność w 2021 r. (zachowano archiwum tylko do odczytu). Adresy URL nadal pojawiają się w wynikach dla niektórych starszych zapytań, ale platforma nie jest już aktywna.'
+          pt-br: 'O Yahoo Answers foi encerrado em 2021 (um arquivo somente leitura foi preservado). As URLs ainda aparecem para algumas consultas antigas, mas a plataforma não está mais ativa.'
+          pt-pt: 'O Yahoo Answers encerrou em 2021 (foi preservado um arquivo só de leitura). Os URLs ainda surgem em algumas pesquisas antigas, mas a plataforma já não está ativa.'
         confidence: 9
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -94,14 +213,35 @@ data:
   - name:
       en: tools
       cn: 工具
+      de: 'Tools'
+      es: 'Herramientas'
+      ja: 'ツール'
+      ko: '도구'
+      pl: 'Narzędzia'
+      pt-br: 'Ferramentas'
+      pt-pt: 'Ferramentas'
     qa:
       - id: yahoo-webmaster
         question:
           en: Is there a Yahoo Webmaster Tools?
           cn: 有 Yahoo Webmaster Tools 吗？
+          de: 'Gibt es Yahoo Webmaster Tools?'
+          es: '¿Existe Yahoo Webmaster Tools?'
+          ja: 'Yahoo Webmaster Toolsはありますか？'
+          ko: 'Yahoo Webmaster Tools가 있나요?'
+          pl: 'Czy istnieje Yahoo Webmaster Tools?'
+          pt-br: 'Existe o Yahoo Webmaster Tools?'
+          pt-pt: 'Existe o Yahoo Webmaster Tools?'
         answer:
           en: No — Yahoo Site Explorer shut down in 2011 when the Bing deal took effect. Use Bing Webmaster Tools for Yahoo web search (which is Bing).
           cn: 没有 —— Yahoo Site Explorer 于 2011 年随 Bing 协议停止运营。Yahoo 网页搜索（也就是 Bing）用 Bing Webmaster Tools。
+          de: 'Nein – Yahoo Site Explorer wurde 2011 eingestellt, als die Bing-Vereinbarung in Kraft trat. Nutze die Bing Webmaster Tools für die Yahoo-Websuche (die ja Bing ist).'
+          es: 'No: Yahoo Site Explorer cerró en 2011, cuando entró en vigor el acuerdo con Bing. Usa Bing Webmaster Tools para la búsqueda web de Yahoo (que es Bing).'
+          ja: 'いいえ。Yahoo Site Explorerは、Bingとの提携が発効した2011年に終了しました。YahooのWeb検索（実体はBing）には、Bing Webmaster Toolsを使います。'
+          ko: '아니요. Yahoo Site Explorer는 Bing과의 제휴가 발효된 2011년에 종료되었습니다. Yahoo 웹 검색(곧 Bing)에는 Bing Webmaster Tools를 사용하세요.'
+          pl: 'Nie – Yahoo Site Explorer został zamknięty w 2011 r., gdy weszła w życie umowa z Bingiem. W przypadku wyszukiwarki internetowej Yahoo (czyli Binga) używaj Bing Webmaster Tools.'
+          pt-br: 'Não: o Yahoo Site Explorer foi encerrado em 2011, quando o acordo com o Bing entrou em vigor. Use o Bing Webmaster Tools para a busca na web do Yahoo (que é o Bing).'
+          pt-pt: 'Não: o Yahoo Site Explorer foi encerrado em 2011, quando o acordo com o Bing entrou em vigor. Use o Bing Webmaster Tools para a pesquisa web do Yahoo (que é o Bing).'
         confidence: 9
         reference:
           - docs/2-global-engines/4-yahoo/en.md
@@ -110,9 +250,23 @@ data:
         question:
           en: Does IndexNow cover Yahoo?
           cn: IndexNow 覆盖 Yahoo 吗？
+          de: 'Deckt IndexNow auch Yahoo ab?'
+          es: '¿IndexNow cubre Yahoo?'
+          ja: 'IndexNowはYahooにも対応していますか？'
+          ko: 'IndexNow는 Yahoo도 포함하나요?'
+          pl: 'Czy IndexNow obejmuje Yahoo?'
+          pt-br: 'O IndexNow cobre o Yahoo?'
+          pt-pt: 'O IndexNow abrange o Yahoo?'
         answer:
           en: Yes — Yahoo web search runs on Bing's index. IndexNow submissions are picked up by Yahoo automatically. For Yahoo News / Finance, submit through Yahoo's own publisher surfaces.
           cn: 是的 —— Yahoo 网页搜索跑在 Bing 索引上。IndexNow 提交自动被 Yahoo 抓取。Yahoo News / Finance 通过 Yahoo 自有 Publisher 入口提交。
+          de: 'Ja – die Yahoo-Websuche läuft auf dem Index von Bing. IndexNow-Einreichungen übernimmt Yahoo automatisch. Für Yahoo News / Finance reichst du über die eigenen Publisher-Oberflächen von Yahoo ein.'
+          es: 'Sí: la búsqueda web de Yahoo funciona con el índice de Bing. Yahoo recoge automáticamente los envíos de IndexNow. Para Yahoo News / Finance, envía a través de las plataformas propias de Yahoo para editores.'
+          ja: 'はい。YahooのWeb検索はBingのインデックスで動いているため、IndexNowで送信した内容はYahooにも自動的に反映されます。Yahoo News / Financeには、Yahoo独自のパブリッシャー向け窓口から送信してください。'
+          ko: '네. Yahoo 웹 검색은 Bing의 색인으로 동작하므로, IndexNow로 제출한 내용은 Yahoo에서도 자동으로 반영됩니다. Yahoo News / Finance는 Yahoo의 자체 퍼블리셔 채널을 통해 제출하세요.'
+          pl: 'Tak – wyszukiwarka internetowa Yahoo działa na indeksie Bing. Zgłoszenia IndexNow są automatycznie przejmowane przez Yahoo. W przypadku Yahoo News / Finance zgłaszaj treści przez własne panele wydawców Yahoo.'
+          pt-br: 'Sim: a busca na web do Yahoo funciona com o índice do Bing. Os envios via IndexNow são captados automaticamente pelo Yahoo. Para o Yahoo News / Finance, envie pelas plataformas próprias do Yahoo para publishers.'
+          pt-pt: 'Sim: a pesquisa web do Yahoo funciona com o índice do Bing. As submissões via IndexNow são captadas automaticamente pelo Yahoo. Para o Yahoo News / Finance, submeta através das plataformas próprias do Yahoo para editores.'
         confidence: 8
         reference:
           - docs/2-global-engines/4-yahoo/en.md

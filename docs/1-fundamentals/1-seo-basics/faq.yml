@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: what-is-seo
         question:
           en: What is SEO?
           cn: 什么是 SEO？
+          de: 'Was ist SEO?'
+          es: '¿Qué es el SEO?'
+          ja: 'SEOとは何ですか？'
+          ko: 'SEO란 무엇인가요?'
+          pl: 'Czym jest SEO?'
+          pt-br: 'O que é SEO?'
+          pt-pt: 'O que é o SEO?'
         answer:
           en: "Search Engine Optimization — the practice of improving a page's visibility in organic (non-paid) search results. Three stages: crawl, index, rank."
           cn: 搜索引擎优化——提升页面在自然（非付费）搜索结果中可见度的实践。三个阶段：爬取、收录、排名。
+          de: 'Search Engine Optimization (Suchmaschinenoptimierung) – die Praxis, die Sichtbarkeit einer Seite in den organischen (nicht bezahlten) Suchergebnissen zu verbessern. Drei Phasen: Crawling, Indexierung, Ranking.'
+          es: 'Search Engine Optimization (optimización para motores de búsqueda): la práctica de mejorar la visibilidad de una página en los resultados de búsqueda orgánicos (no de pago). Tres etapas: rastreo, indexación y posicionamiento.'
+          ja: 'Search Engine Optimization（検索エンジン最適化）のことで、オーガニック（非広告）検索結果でのページの表示機会を高める取り組みです。クロール、インデックス登録、ランキングの3つの段階があります。'
+          ko: 'Search Engine Optimization(검색 엔진 최적화)의 약자로, 오가닉(비유료) 검색 결과에서 페이지의 노출을 높이는 작업입니다. 크롤링, 색인, 순위 결정의 세 단계로 이루어집니다.'
+          pl: 'Search Engine Optimization (optymalizacja pod kątem wyszukiwarek) – działania zwiększające widoczność strony w organicznych (niepłatnych) wynikach wyszukiwania. Trzy etapy: crawlowanie, indeksowanie i ranking.'
+          pt-br: 'Search Engine Optimization (otimização para mecanismos de busca): a prática de melhorar a visibilidade de uma página nos resultados de busca orgânicos (não pagos). Três etapas: rastreamento, indexação e ranqueamento.'
+          pt-pt: 'Search Engine Optimization (otimização para motores de pesquisa): a prática de melhorar a visibilidade de uma página nos resultados de pesquisa orgânicos (não pagos). Três fases: rastreio, indexação e classificação.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: What are the three stages of SEO?
           cn: SEO 的三个阶段是什么？
+          de: 'Was sind die drei Phasen der SEO?'
+          es: '¿Cuáles son las tres etapas del SEO?'
+          ja: 'SEOの3つの段階とは何ですか？'
+          ko: 'SEO의 세 단계는 무엇인가요?'
+          pl: 'Jakie są trzy etapy SEO?'
+          pt-br: 'Quais são as três etapas do SEO?'
+          pt-pt: 'Quais são as três fases do SEO?'
         answer:
           en: Crawl (search engine fetches the page), Index (page is processed and stored), Rank (query matches index; algorithm scores pages).
           cn: 爬取（搜索引擎抓取页面）、收录（页面被处理并存储）、排名（查询匹配索引；算法给页面打分）。
+          de: 'Crawling (die Suchmaschine ruft die Seite ab), Indexierung (die Seite wird verarbeitet und gespeichert), Ranking (eine Suchanfrage wird mit dem Index abgeglichen; der Algorithmus bewertet die Seiten).'
+          es: 'Rastreo (el motor de búsqueda obtiene la página), indexación (la página se procesa y se almacena) y posicionamiento (la consulta se compara con el índice y el algoritmo puntúa las páginas).'
+          ja: 'クロール（検索エンジンがページを取得する）、インデックス登録（ページを処理して保存する）、ランキング（検索クエリとインデックスを照合し、アルゴリズムがページを評価する）の3つです。'
+          ko: '크롤링(검색 엔진이 페이지를 가져옴), 색인(페이지를 처리해 저장함), 순위 결정(검색어를 색인과 대조하고 알고리즘이 페이지를 평가함)입니다.'
+          pl: 'Crawlowanie (wyszukiwarka pobiera stronę), indeksowanie (strona jest przetwarzana i zapisywana) oraz ranking (zapytanie jest dopasowywane do indeksu, a algorytm ocenia strony).'
+          pt-br: 'Rastreamento (o mecanismo de busca obtém a página), indexação (a página é processada e armazenada) e ranqueamento (a consulta é comparada ao índice e o algoritmo pontua as páginas).'
+          pt-pt: 'Rastreio (o motor de pesquisa obtém a página), indexação (a página é processada e armazenada) e classificação (a consulta é comparada com o índice e o algoritmo atribui uma pontuação às páginas).'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -32,9 +67,23 @@ data:
         question:
           en: How long does it take a small site to get indexed?
           cn: 小站需要多久被收录？
+          de: 'Wie lange dauert es, bis eine kleine Website indexiert ist?'
+          es: '¿Cuánto tarda en indexarse un sitio pequeño?'
+          ja: '小規模なサイトがインデックスされるまでどのくらいかかりますか？'
+          ko: '작은 사이트가 색인되기까지 얼마나 걸리나요?'
+          pl: 'Jak długo trwa zaindeksowanie małej strony?'
+          pt-br: 'Quanto tempo leva para um site pequeno ser indexado?'
+          pt-pt: 'Quanto tempo demora um site pequeno a ser indexado?'
         answer:
           en: "Google: 1-7 days. Bing: hours to days (faster). Baidu: 1-4 weeks (slowest). Faster if the page has internal + external links."
           cn: Google：1-7 天。Bing：小时到天（更快）。百度：1-4 周（最慢）。页面有内链 + 外链则更快。
+          de: 'Google: 1–7 Tage. Bing: Stunden bis Tage (schneller). Baidu: 1–4 Wochen (am langsamsten). Es geht schneller, wenn die Seite interne und externe Links hat.'
+          es: 'Google: de 1 a 7 días. Bing: de horas a días (más rápido). Baidu: de 1 a 4 semanas (el más lento). Es más rápido si la página tiene enlaces internos y externos.'
+          ja: 'Googleは1〜7日、Bingは数時間〜数日（より早い）、Baiduは1〜4週間（最も遅い）です。内部リンクと外部リンクがあるページほど早くなります。'
+          ko: 'Google은 1~7일, Bing은 몇 시간~며칠(더 빠름), Baidu는 1~4주(가장 느림)가 걸립니다. 내부 링크와 외부 링크가 있는 페이지는 더 빨라집니다.'
+          pl: 'Google: 1–7 dni. Bing: od kilku godzin do kilku dni (szybciej). Baidu: 1–4 tygodnie (najwolniej). Szybciej, jeśli strona ma linki wewnętrzne i zewnętrzne.'
+          pt-br: 'Google: 1 a 7 dias. Bing: de horas a dias (mais rápido). Baidu: 1 a 4 semanas (o mais lento). Fica mais rápido se a página tiver links internos e externos.'
+          pt-pt: 'Google: 1 a 7 dias. Bing: de horas a dias (mais rápido). Baidu: 1 a 4 semanas (o mais lento). É mais rápido se a página tiver ligações internas e externas.'
         confidence: 8
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -42,14 +91,35 @@ data:
   - name:
       en: indexing
       cn: 收录
+      de: 'Indexierung'
+      es: 'Indexación'
+      ja: 'インデックス登録'
+      ko: '색인'
+      pl: 'Indeksowanie'
+      pt-br: 'Indexação'
+      pt-pt: 'Indexação'
     qa:
       - id: how-to-submit-sitemap
         question:
           en: Where do I submit my sitemap?
           cn: 在哪里提交 sitemap？
+          de: 'Wo reiche ich meine Sitemap ein?'
+          es: '¿Dónde envío mi sitemap?'
+          ja: 'サイトマップはどこで送信しますか？'
+          ko: '사이트맵은 어디에 제출하나요?'
+          pl: 'Gdzie zgłosić mapę witryny?'
+          pt-br: 'Onde envio meu sitemap?'
+          pt-pt: 'Onde submeto o meu sitemap?'
         answer:
           en: Google Search Console, Bing Webmaster Tools, and Baidu Search Resource Platform all accept sitemaps. Use Search Console for Google, Webmaster Tools for Bing/Yahoo (since Yahoo uses Bing), and 搜索资源平台 for Baidu.
           cn: Google Search Console、Bing Webmaster Tools、百度搜索资源平台都接受 sitemap。Google 用 Search Console，Bing/Yahoo 用 Webmaster Tools（Yahoo 由 Bing 提供结果），百度用搜索资源平台。
+          de: 'Die Google Search Console, die Bing Webmaster Tools und die Baidu Search Resource Platform nehmen Sitemaps entgegen. Nutze die Search Console für Google, die Webmaster Tools für Bing/Yahoo (Yahoo verwendet den Bing-Index) und die Baidu Search Resource Platform für Baidu.'
+          es: 'Google Search Console, Bing Webmaster Tools y Baidu Search Resource Platform aceptan sitemaps. Usa Search Console para Google, Webmaster Tools para Bing/Yahoo (Yahoo usa Bing) y Baidu Search Resource Platform para Baidu.'
+          ja: 'サイトマップは、Google Search Console、Bing Webmaster Tools、Baidu Search Resource Platformのいずれでも送信できます。Googleにはサーチコンソール、Bing/Yahoo（YahooはBingを利用）にはWebmaster Tools、BaiduにはBaidu Search Resource Platformを使います。'
+          ko: '사이트맵은 Google Search Console, Bing Webmaster Tools, Baidu Search Resource Platform 모두에서 제출할 수 있습니다. Google은 Search Console, Bing/Yahoo(Yahoo는 Bing을 사용)는 Webmaster Tools, Baidu는 Baidu Search Resource Platform을 이용하세요.'
+          pl: 'Mapy witryny przyjmują Google Search Console, Bing Webmaster Tools i Baidu Search Resource Platform. Dla Google użyj Search Console, dla Bing/Yahoo (Yahoo korzysta z Binga) – Webmaster Tools, a dla Baidu – Baidu Search Resource Platform.'
+          pt-br: 'Google Search Console, Bing Webmaster Tools e Baidu Search Resource Platform aceitam sitemaps. Use o Search Console para o Google, o Webmaster Tools para o Bing/Yahoo (o Yahoo usa o Bing) e o Baidu Search Resource Platform para o Baidu.'
+          pt-pt: 'O Google Search Console, o Bing Webmaster Tools e o Baidu Search Resource Platform aceitam sitemaps. Use o Search Console para o Google, o Webmaster Tools para o Bing/Yahoo (o Yahoo usa o Bing) e o Baidu Search Resource Platform para o Baidu.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -58,9 +128,23 @@ data:
         question:
           en: How do I get indexed instantly?
           cn: 如何被即时收录？
+          de: 'Wie werde ich sofort indexiert?'
+          es: '¿Cómo consigo que me indexen al instante?'
+          ja: 'すぐにインデックスさせるにはどうすればよいですか？'
+          ko: '즉시 색인되게 하려면 어떻게 해야 하나요?'
+          pl: 'Jak zaindeksować stronę natychmiast?'
+          pt-br: 'Como ser indexado instantaneamente?'
+          pt-pt: 'Como ser indexado instantaneamente?'
         answer:
           en: Use the IndexNow protocol — submit URLs as soon as they're published. Supported by Bing, Yandex, Seznam, and partner engines. Google does not support IndexNow; for Google, submit the URL via Search Console's URL Inspection tool.
           cn: 用 IndexNow 协议——URL 发布即提交。支持 Bing、Yandex、Seznam 及合作引擎。Google 不支持 IndexNow；Google 通过 Search Console 的 URL 检查工具提交 URL。
+          de: 'Nutze das IndexNow-Protokoll und reiche URLs ein, sobald sie veröffentlicht sind. Es wird von Bing, Yandex, Seznam und Partner-Suchmaschinen unterstützt. Google unterstützt IndexNow nicht; für Google reichst du die URL über das URL-Prüftool der Search Console ein.'
+          es: 'Usa el protocolo IndexNow: envía las URL en cuanto se publiquen. Lo admiten Bing, Yandex, Seznam y motores asociados. Google no admite IndexNow; para Google, envía la URL con la herramienta de inspección de URL de Search Console.'
+          ja: 'IndexNowプロトコルを使い、公開と同時にURLを送信します。Bing、Yandex、Seznamおよび提携エンジンが対応しています。GoogleはIndexNowに対応していないため、GoogleにはSearch ConsoleのURL検査ツールからURLを送信してください。'
+          ko: 'IndexNow 프로토콜을 사용해 URL을 게시하는 즉시 제출하세요. Bing, Yandex, Seznam 및 제휴 검색 엔진이 지원합니다. Google은 IndexNow를 지원하지 않으므로, Google에는 Search Console의 URL 검사 도구로 URL을 제출하세요.'
+          pl: 'Użyj protokołu IndexNow – zgłaszaj adresy URL zaraz po publikacji. Obsługują go Bing, Yandex, Seznam i wyszukiwarki partnerskie. Google nie obsługuje IndexNow; w Google zgłoś adres URL za pomocą narzędzia do kontroli adresów URL w Search Console.'
+          pt-br: 'Use o protocolo IndexNow: envie as URLs assim que forem publicadas. Ele é compatível com Bing, Yandex, Seznam e mecanismos parceiros. O Google não oferece suporte ao IndexNow; para o Google, envie a URL pela ferramenta de inspeção de URL do Search Console.'
+          pt-pt: 'Use o protocolo IndexNow: submeta os URLs assim que forem publicados. É suportado pelo Bing, Yandex, Seznam e motores parceiros. O Google não suporta o IndexNow; para o Google, submeta o URL através da ferramenta de inspeção de URLs do Search Console.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -70,9 +154,23 @@ data:
         question:
           en: My new page isn't showing in Google. What do I do?
           cn: 我的新页面没出现在 Google 里。该怎么办？
+          de: 'Meine neue Seite erscheint nicht bei Google. Was tun?'
+          es: 'Mi página nueva no aparece en Google. ¿Qué hago?'
+          ja: '新しいページがGoogleに表示されません。どうすればよいですか？'
+          ko: '새 페이지가 Google에 나타나지 않습니다. 어떻게 해야 하나요?'
+          pl: 'Nowa strona nie wyświetla się w Google. Co robić?'
+          pt-br: 'Minha página nova não aparece no Google. O que fazer?'
+          pt-pt: 'A minha página nova não aparece no Google. O que fazer?'
         answer:
           en: "Check: (1) robots.txt doesn't block the page; (2) sitemap is submitted to Search Console; (3) page has at least one internal link; (4) site has HTTPS; (5) URL Inspection shows no errors. If all OK, wait 1-7 days."
           cn: 检查：（1）robots.txt 没屏蔽页面；（2）sitemap 已提交到 Search Console；（3）页面至少有 1 个内链；（4）站用 HTTPS；（5）URL 检查无错误。全 OK 就等 1-7 天。
+          de: 'Prüfe: (1) robots.txt blockiert die Seite nicht; (2) die Sitemap ist in der Search Console eingereicht; (3) die Seite hat mindestens einen internen Link; (4) die Website nutzt HTTPS; (5) die URL-Prüfung zeigt keine Fehler. Wenn alles passt, warte 1–7 Tage.'
+          es: 'Comprueba: (1) que robots.txt no bloquee la página; (2) que el sitemap esté enviado a Search Console; (3) que la página tenga al menos un enlace interno; (4) que el sitio use HTTPS; (5) que la inspección de URL no muestre errores. Si todo está bien, espera de 1 a 7 días.'
+          ja: '次を確認してください。(1) robots.txtでページがブロックされていないこと、(2) サイトマップがSearch Consoleに送信されていること、(3) ページに内部リンクが少なくとも1つあること、(4) サイトがHTTPSであること、(5) URL検査でエラーが出ていないこと。すべて問題なければ、1〜7日ほど待ちます。'
+          ko: '다음을 확인하세요. (1) robots.txt가 페이지를 차단하지 않는지, (2) 사이트맵이 Search Console에 제출되었는지, (3) 페이지에 내부 링크가 하나 이상 있는지, (4) 사이트가 HTTPS인지, (5) URL 검사에서 오류가 없는지. 모두 정상이라면 1~7일 기다리세요.'
+          pl: 'Sprawdź: (1) czy robots.txt nie blokuje strony; (2) czy mapa witryny jest zgłoszona w Search Console; (3) czy strona ma co najmniej jeden link wewnętrzny; (4) czy witryna działa po HTTPS; (5) czy kontrola adresu URL nie pokazuje błędów. Jeśli wszystko jest w porządku, poczekaj 1–7 dni.'
+          pt-br: 'Verifique: (1) se o robots.txt não bloqueia a página; (2) se o sitemap foi enviado ao Search Console; (3) se a página tem ao menos um link interno; (4) se o site usa HTTPS; (5) se a inspeção de URL não mostra erros. Se estiver tudo certo, espere de 1 a 7 dias.'
+          pt-pt: 'Verifique: (1) se o robots.txt não bloqueia a página; (2) se o sitemap foi submetido ao Search Console; (3) se a página tem pelo menos uma ligação interna; (4) se o site usa HTTPS; (5) se a inspeção de URLs não mostra erros. Se estiver tudo bem, aguarde 1 a 7 dias.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -80,14 +178,35 @@ data:
   - name:
       en: ranking
       cn: 排名
+      de: 'Ranking'
+      es: 'Posicionamiento'
+      ja: 'ランキング'
+      ko: '순위'
+      pl: 'Pozycjonowanie'
+      pt-br: 'Ranqueamento'
+      pt-pt: 'Classificação'
     qa:
       - id: most-important-factor
         question:
           en: "What's the #1 ranking factor?"
           cn: 排名第一的排名因素是什么？
+          de: 'Was ist der wichtigste Rankingfaktor?'
+          es: '¿Cuál es el factor de posicionamiento número 1?'
+          ja: '最も重要なランキング要因は何ですか？'
+          ko: '가장 중요한 순위 요인은 무엇인가요?'
+          pl: 'Jaki jest najważniejszy czynnik rankingowy?'
+          pt-br: 'Qual é o fator de ranqueamento número 1?'
+          pt-pt: 'Qual é o fator de classificação n.º 1?'
         answer:
           en: "There's no single #1. Top factors in 2026: content quality + E-E-A-T, backlinks, Core Web Vitals, search intent match, and brand authority."
           cn: "没有单一的 #1。2026 年的顶级因素：内容质量 + E-E-A-T、反向链接、Core Web Vitals、搜索意图匹配、品牌权威。"
+          de: 'Den einen wichtigsten Faktor gibt es nicht. Die wichtigsten Faktoren 2026: Inhaltsqualität + E-E-A-T, Backlinks, Core Web Vitals, Übereinstimmung mit der Suchintention und Markenautorität.'
+          es: 'No existe un único factor número 1. Los factores principales en 2026: calidad del contenido + E-E-A-T, backlinks, Core Web Vitals, ajuste a la intención de búsqueda y autoridad de marca.'
+          ja: '唯一絶対の要因はありません。2026年の主な要因は、コンテンツの品質とE-E-A-T、被リンク、Core Web Vitals、検索意図との一致、ブランドの権威性です。'
+          ko: '단 하나의 1순위 요인은 없습니다. 2026년의 주요 요인은 콘텐츠 품질과 E-E-A-T, 백링크, Core Web Vitals, 검색 의도와의 일치, 브랜드 권위입니다.'
+          pl: 'Nie ma jednego najważniejszego czynnika. Główne czynniki w 2026 r.: jakość treści + E-E-A-T, linki zwrotne, Core Web Vitals, dopasowanie do intencji wyszukiwania i autorytet marki.'
+          pt-br: 'Não existe um único fator número 1. Os principais fatores em 2026: qualidade do conteúdo + E-E-A-T, backlinks, Core Web Vitals, correspondência com a intenção de busca e autoridade da marca.'
+          pt-pt: 'Não existe um único fator n.º 1. Os principais fatores em 2026: qualidade do conteúdo + E-E-A-T, backlinks, Core Web Vitals, correspondência com a intenção de pesquisa e autoridade da marca.'
         confidence: 8
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -96,9 +215,23 @@ data:
         question:
           en: What is E-E-A-T?
           cn: 什么是 E-E-A-T？
+          de: 'Was ist E-E-A-T?'
+          es: '¿Qué es E-E-A-T?'
+          ja: 'E-E-A-Tとは何ですか？'
+          ko: 'E-E-A-T란 무엇인가요?'
+          pl: 'Czym jest E-E-A-T?'
+          pt-br: 'O que é E-E-A-T?'
+          pt-pt: 'O que é o E-E-A-T?'
         answer:
           en: Experience, Expertise, Authoritativeness, Trustworthiness. A framework Google uses to assess content quality, especially for YMYL (Your Money or Your Life) topics. Not a direct ranking factor but a quality lens.
           cn: 经验、专业性、权威性、可信度。Google 用于评估内容质量的框架，尤其针对 YMYL（Your Money or Your Life）话题。不是直接排名因素而是质量视角。
+          de: 'Experience, Expertise, Authoritativeness, Trustworthiness (Erfahrung, Fachwissen, Autorität, Vertrauenswürdigkeit). Ein Rahmenwerk, mit dem Google die Qualität von Inhalten beurteilt, besonders bei YMYL-Themen (Your Money or Your Life). Es ist kein direkter Rankingfaktor, sondern eine Qualitätsperspektive.'
+          es: 'Experience, Expertise, Authoritativeness, Trustworthiness (experiencia, pericia, autoridad y confiabilidad). Es un marco que Google usa para evaluar la calidad del contenido, sobre todo en temas YMYL (Your Money or Your Life). No es un factor de posicionamiento directo, sino una lente de calidad.'
+          ja: 'Experience（経験）、Expertise（専門性）、Authoritativeness（権威性）、Trustworthiness（信頼性）の頭文字です。Googleがコンテンツの品質を評価する際の枠組みで、特にYMYL（Your Money or Your Life）のトピックで重視されます。直接のランキング要因ではなく、品質を見る視点です。'
+          ko: 'Experience(경험), Expertise(전문성), Authoritativeness(권위성), Trustworthiness(신뢰성)의 약자입니다. Google이 콘텐츠 품질을 평가하는 틀로, 특히 YMYL(Your Money or Your Life) 주제에서 중요합니다. 직접적인 순위 요인은 아니며 품질을 바라보는 관점입니다.'
+          pl: 'Experience, Expertise, Authoritativeness, Trustworthiness (doświadczenie, ekspertyza, autorytatywność, wiarygodność). To ramy, według których Google ocenia jakość treści, zwłaszcza w tematach YMYL (Your Money or Your Life). Nie jest bezpośrednim czynnikiem rankingowym, lecz kryterium oceny jakości.'
+          pt-br: 'Experience, Expertise, Authoritativeness, Trustworthiness (experiência, especialização, autoridade e confiabilidade). É um framework que o Google usa para avaliar a qualidade do conteúdo, principalmente em temas YMYL (Your Money or Your Life). Não é um fator de ranqueamento direto, mas uma lente de qualidade.'
+          pt-pt: 'Experience, Expertise, Authoritativeness, Trustworthiness (experiência, especialização, autoridade e fiabilidade). É um quadro de referência que o Google usa para avaliar a qualidade do conteúdo, sobretudo em temas YMYL (Your Money or Your Life). Não é um fator de classificação direto, mas uma lente de qualidade.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -107,9 +240,23 @@ data:
         question:
           en: What are Core Web Vitals?
           cn: 什么是 Core Web Vitals？
+          de: 'Was sind die Core Web Vitals?'
+          es: '¿Qué son los Core Web Vitals?'
+          ja: 'Core Web Vitalsとは何ですか？'
+          ko: 'Core Web Vitals란 무엇인가요?'
+          pl: 'Czym są Core Web Vitals?'
+          pt-br: 'O que são os Core Web Vitals?'
+          pt-pt: 'O que são os Core Web Vitals?'
         answer:
           en: "Three user-experience metrics: LCP (Largest Contentful Paint, < 2.5s for Good), INP (Interaction to Next Paint, < 200ms), CLS (Cumulative Layout Shift, < 0.1). All three must be Good to compete."
           cn: 三个用户体验指标：LCP（最大内容绘制，"良好"< 2.5s）、INP（交互到下一次绘制，< 200ms）、CLS（累计布局偏移，< 0.1）。三个都"良好"才有竞争力。
+          de: 'Drei Metriken zur Nutzererfahrung: LCP (Largest Contentful Paint, < 2,5 s für „Gut“), INP (Interaction to Next Paint, < 200 ms), CLS (Cumulative Layout Shift, < 0,1). Alle drei müssen „Gut“ sein, um konkurrenzfähig zu bleiben.'
+          es: 'Tres métricas de experiencia de usuario: LCP (Largest Contentful Paint, < 2,5 s para ser «Bueno»), INP (Interaction to Next Paint, < 200 ms) y CLS (Cumulative Layout Shift, < 0,1). Las tres deben estar en «Bueno» para competir.'
+          ja: 'ユーザーエクスペリエンスに関する3つの指標です。LCP（Largest Contentful Paint、「良好」は2.5秒未満）、INP（Interaction to Next Paint、200ミリ秒未満）、CLS（Cumulative Layout Shift、0.1未満）。競争力を保つには、3つすべてが「良好」である必要があります。'
+          ko: '사용자 경험을 나타내는 세 가지 지표입니다. LCP(Largest Contentful Paint, ''양호''는 2.5초 미만), INP(Interaction to Next Paint, 200ms 미만), CLS(Cumulative Layout Shift, 0.1 미만). 경쟁력을 갖추려면 세 가지 모두 ''양호''여야 합니다.'
+          pl: 'Trzy wskaźniki doświadczenia użytkownika: LCP (Largest Contentful Paint, < 2,5 s dla oceny „Dobry”), INP (Interaction to Next Paint, < 200 ms) i CLS (Cumulative Layout Shift, < 0,1). Aby konkurować, wszystkie trzy muszą mieć ocenę „Dobry”.'
+          pt-br: 'Três métricas de experiência do usuário: LCP (Largest Contentful Paint, < 2,5 s para ser "Bom"), INP (Interaction to Next Paint, < 200 ms) e CLS (Cumulative Layout Shift, < 0,1). Os três precisam estar em "Bom" para competir.'
+          pt-pt: 'Três métricas de experiência do utilizador: LCP (Largest Contentful Paint, < 2,5 s para ser «Bom»), INP (Interaction to Next Paint, < 200 ms) e CLS (Cumulative Layout Shift, < 0,1). Os três têm de estar em «Bom» para competir.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -117,14 +264,35 @@ data:
   - name:
       en: mistakes
       cn: 错误
+      de: 'Häufige Fehler'
+      es: 'Errores comunes'
+      ja: 'よくある間違い'
+      ko: '흔한 실수'
+      pl: 'Typowe błędy'
+      pt-br: 'Erros comuns'
+      pt-pt: 'Erros comuns'
     qa:
       - id: js-only-rendering
         question:
           en: Why doesn't my JavaScript site get indexed?
           cn: 为什么我的 JS 站不被收录？
+          de: 'Warum wird meine JavaScript-Website nicht indexiert?'
+          es: '¿Por qué no se indexa mi sitio con JavaScript?'
+          ja: 'JavaScriptで作ったサイトがインデックスされないのはなぜですか？'
+          ko: 'JavaScript 사이트가 색인되지 않는 이유는 무엇인가요?'
+          pl: 'Dlaczego moja strona oparta na JavaScript nie jest indeksowana?'
+          pt-br: 'Por que meu site em JavaScript não é indexado?'
+          pt-pt: 'Porque é que o meu site em JavaScript não é indexado?'
         answer:
           en: Search engines can render JavaScript but prefer HTML. JS-only sites often show empty content to crawlers. Use server-side rendering (Next.js, Nuxt), pre-rendering, or static-site generation.
           cn: 搜索引擎能渲染 JS 但偏好 HTML。纯 JS 站对爬虫常显示空白。用服务端渲染（Next.js、Nuxt）、预渲染或静态站点生成。
+          de: 'Suchmaschinen können JavaScript rendern, bevorzugen aber HTML. Reine JS-Websites zeigen Crawlern oft leere Inhalte. Nutze Server-Side-Rendering (Next.js, Nuxt), Pre-Rendering oder Static-Site-Generierung.'
+          es: 'Los motores de búsqueda pueden renderizar JavaScript, pero prefieren HTML. Los sitios solo con JS suelen mostrar contenido vacío a los rastreadores. Usa renderizado en el servidor (Next.js, Nuxt), prerenderizado o generación de sitios estáticos.'
+          ja: '検索エンジンはJavaScriptをレンダリングできますが、HTMLのほうを好みます。JavaScriptだけで構成されたサイトは、クローラーには中身が空に見えることがよくあります。サーバーサイドレンダリング（Next.js、Nuxt）、プリレンダリング、静的サイト生成を使いましょう。'
+          ko: '검색 엔진은 JavaScript를 렌더링할 수 있지만 HTML을 더 선호합니다. JS만으로 구성된 사이트는 크롤러에게 빈 콘텐츠로 보이는 경우가 많습니다. 서버 사이드 렌더링(Next.js, Nuxt), 프리렌더링 또는 정적 사이트 생성을 사용하세요.'
+          pl: 'Wyszukiwarki potrafią renderować JavaScript, ale wolą HTML. Strony wyłącznie na JS często pokazują crawlerom pustą treść. Użyj renderowania po stronie serwera (Next.js, Nuxt), prerenderowania lub generowania statycznych stron.'
+          pt-br: 'Os mecanismos de busca conseguem renderizar JavaScript, mas preferem HTML. Sites feitos só com JS muitas vezes mostram conteúdo vazio aos rastreadores. Use renderização no servidor (Next.js, Nuxt), pré-renderização ou geração de sites estáticos.'
+          pt-pt: 'Os motores de pesquisa conseguem renderizar JavaScript, mas preferem HTML. Os sites feitos só com JS mostram muitas vezes conteúdo vazio aos rastreadores. Use renderização no servidor (Next.js, Nuxt), pré-renderização ou geração de sites estáticos.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md
@@ -133,9 +301,23 @@ data:
         question:
           en: Can I buy backlinks to rank faster?
           cn: 我能买反向链接来快速排名吗？
+          de: 'Kann ich Backlinks kaufen, um schneller zu ranken?'
+          es: '¿Puedo comprar backlinks para posicionarme más rápido?'
+          ja: '被リンクを購入すれば、早く上位表示できますか？'
+          ko: '백링크를 구매하면 더 빨리 순위를 올릴 수 있나요?'
+          pl: 'Czy mogę kupować linki zwrotne, żeby szybciej awansować w rankingu?'
+          pt-br: 'Posso comprar backlinks para ranquear mais rápido?'
+          pt-pt: 'Posso comprar backlinks para subir mais depressa na classificação?'
         answer:
           en: "Google's guidelines explicitly disallow paid links intended to manipulate rankings. Detected paid links can lead to manual actions and ranking penalties. Use organic link-building: directories, guest posts, original research."
           cn: Google 指南明确禁止意图操纵排名的付费链接。被检测到的付费链接可导致人工操作与排名惩罚。用自然链接建设：目录、客座文章、原创研究。
+          de: 'Die Richtlinien von Google verbieten ausdrücklich bezahlte Links, die Rankings manipulieren sollen. Entdeckte bezahlte Links können zu manuellen Maßnahmen und Ranking-Abstrafungen führen. Setze auf organischen Linkaufbau: Verzeichnisse, Gastbeiträge, eigene Recherchen.'
+          es: 'Las directrices de Google prohíben expresamente los enlaces de pago destinados a manipular el posicionamiento. Si se detectan, pueden acarrear acciones manuales y penalizaciones. Usa link building orgánico: directorios, artículos de invitado e investigación original.'
+          ja: 'Googleのガイドラインでは、ランキング操作を目的とした有料リンクは明確に禁止されています。検出された場合、手動による対策やランキングの低下につながることがあります。ディレクトリ、ゲスト投稿、独自調査など、自然なリンク獲得を行いましょう。'
+          ko: 'Google 가이드라인은 순위를 조작하려는 유료 링크를 명시적으로 금지합니다. 적발되면 수동 조치와 순위 하락 페널티를 받을 수 있습니다. 디렉터리, 게스트 포스트, 독자적인 조사 등 자연스러운 링크 빌딩을 활용하세요.'
+          pl: 'Wytyczne Google wyraźnie zabraniają płatnych linków mających manipulować rankingiem. Wykrycie takich linków może skutkować działaniami ręcznymi i obniżeniem pozycji. Stawiaj na organiczne budowanie linków: katalogi, wpisy gościnne, oryginalne badania.'
+          pt-br: 'As diretrizes do Google proíbem explicitamente links pagos que visam manipular o ranqueamento. Links pagos detectados podem levar a ações manuais e penalidades de ranqueamento. Use link building orgânico: diretórios, guest posts e pesquisas originais.'
+          pt-pt: 'As diretrizes do Google proíbem expressamente ligações pagas destinadas a manipular a classificação. As ligações pagas detetadas podem levar a ações manuais e penalizações. Use link building orgânico: diretórios, artigos de convidado e investigação original.'
         confidence: 9
         reference:
           - docs/1-fundamentals/1-seo-basics/en.md

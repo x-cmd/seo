@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: dach-market-share
         question:
           en: What is the search engine market share in Germany, France and the Netherlands?
           cn: 德国、法国、荷兰的搜索引擎份额是多少？
+          de: 'Wie hoch ist der Suchmaschinen-Marktanteil in Deutschland, Frankreich und den Niederlanden?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en Alemania, Francia y los Países Bajos?'
+          ja: 'ドイツ、フランス、オランダの検索エンジンの市場シェアはどのくらいですか?'
+          ko: '독일, 프랑스, 네덜란드의 검색 엔진 점유율은 어느 정도인가요?'
+          pl: 'Jaki udział w rynku mają wyszukiwarki w Niemczech, Francji i Holandii?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca na Alemanha, na França e nos Países Baixos?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa na Alemanha, em França e nos Países Baixos?'
         answer:
           en: |
             2025 full-year averages, all devices (StatCounter):
@@ -30,6 +44,13 @@ data:
 
             三地的第二名都是 Bing，不是本地引擎。桌面端 Bing 大得多——
             德国 15.8%。
+          de: "Durchschnitt des Gesamtjahres 2025, alle Geräte (StatCounter):\n\n- Deutschland: Google 86,6 %, Bing 6,4 %, Yahoo! 1,6 %, DuckDuckGo 1,5 %, Ecosia 1,1 %\n- Frankreich: Google 88,0 %, Bing 5,4 %, Ecosia 1,2 %, Qwant 0,9 %\n- Niederlande: Google 88,5 %, Bing 4,9 %\n\nDer Zweitplatzierte ist in allen drei Ländern Bing, keine lokale Suchmaschine. Auf dem Desktop ist Bing deutlich größer – in Deutschland 15,8 %."
+          es: "Promedios del año completo 2025, todos los dispositivos (StatCounter):\n\n- Alemania: Google 86,6 %, Bing 6,4 %, Yahoo! 1,6 %, DuckDuckGo 1,5 %, Ecosia 1,1 %\n- Francia: Google 88,0 %, Bing 5,4 %, Ecosia 1,2 %, Qwant 0,9 %\n- Países Bajos: Google 88,5 %, Bing 4,9 %\n\nEl segundo puesto en los tres países es para Bing, no para un buscador local. En escritorio Bing es mucho mayor: 15,8 % en Alemania."
+          ja: "2025年通年の平均、全デバイス(StatCounter):\n\n- ドイツ:Google 86.6%、Bing 6.4%、Yahoo! 1.6%、DuckDuckGo 1.5%、Ecosia 1.1%\n- フランス:Google 88.0%、Bing 5.4%、Ecosia 1.2%、Qwant 0.9%\n- オランダ:Google 88.5%、Bing 4.9%\n\n3か国とも2位はBingで、地元の検索エンジンではありません。デスクトップではBingのシェアがはるかに大きく、ドイツでは15.8%です。"
+          ko: "2025년 연간 평균, 모든 기기 기준(StatCounter):\n\n- 독일: Google 86.6%, Bing 6.4%, Yahoo! 1.6%, DuckDuckGo 1.5%, Ecosia 1.1%\n- 프랑스: Google 88.0%, Bing 5.4%, Ecosia 1.2%, Qwant 0.9%\n- 네덜란드: Google 88.5%, Bing 4.9%\n\n세 나라 모두 2위는 현지 검색 엔진이 아니라 Bing입니다. 데스크톱에서는 Bing의 비중이 훨씬 커서 독일에서는 15.8%입니다."
+          pl: "Średnie z całego 2025 roku, wszystkie urządzenia (StatCounter):\n\n- Niemcy: Google 86,6%, Bing 6,4%, Yahoo! 1,6%, DuckDuckGo 1,5%, Ecosia 1,1%\n- Francja: Google 88,0%, Bing 5,4%, Ecosia 1,2%, Qwant 0,9%\n- Holandia: Google 88,5%, Bing 4,9%\n\nWe wszystkich trzech krajach drugie miejsce zajmuje Bing, a nie lokalna wyszukiwarka. Na komputerach Bing jest znacznie większy – w Niemczech 15,8%."
+          pt-br: "Médias do ano completo de 2025, todos os dispositivos (StatCounter):\n\n- Alemanha: Google 86,6%, Bing 6,4%, Yahoo! 1,6%, DuckDuckGo 1,5%, Ecosia 1,1%\n- França: Google 88,0%, Bing 5,4%, Ecosia 1,2%, Qwant 0,9%\n- Países Baixos: Google 88,5%, Bing 4,9%\n\nO segundo colocado nos três países é o Bing, não um mecanismo de busca local. No desktop o Bing é muito maior: 15,8% na Alemanha."
+          pt-pt: "Médias do ano completo de 2025, todos os dispositivos (StatCounter):\n\n- Alemanha: Google 86,6 %, Bing 6,4 %, Yahoo! 1,6 %, DuckDuckGo 1,5 %, Ecosia 1,1 %\n- França: Google 88,0 %, Bing 5,4 %, Ecosia 1,2 %, Qwant 0,9 %\n- Países Baixos: Google 88,5 %, Bing 4,9 %\n\nO segundo lugar nos três países é do Bing, e não de um motor de pesquisa local. No computador o Bing é muito maior: 15,8 % na Alemanha."
         confidence: 9
         reference:
           - docs/4-regional-markets/8-western-europe/en.md
@@ -39,6 +60,13 @@ data:
         question:
           en: Do Ecosia, Startpage, Qwant and MetaGer need their own SEO work?
           cn: Ecosia、Startpage、Qwant、MetaGer 需要单独优化吗？
+          de: 'Brauchen Ecosia, Startpage, Qwant und MetaGer eigene SEO-Maßnahmen?'
+          es: '¿Ecosia, Startpage, Qwant y MetaGer necesitan un trabajo de SEO propio?'
+          ja: 'Ecosia、Startpage、Qwant、MetaGerには、それぞれ専用のSEO対策が必要ですか?'
+          ko: 'Ecosia, Startpage, Qwant, MetaGer에는 별도의 SEO 작업이 필요한가요?'
+          pl: 'Czy Ecosia, Startpage, Qwant i MetaGer wymagają osobnych działań SEO?'
+          pt-br: 'Ecosia, Startpage, Qwant e MetaGer precisam de um trabalho de SEO próprio?'
+          pt-pt: 'O Ecosia, o Startpage, o Qwant e o MetaGer precisam de trabalho de SEO próprio?'
         answer:
           en: |
             No. Ecosia runs on Bing's index and Startpage proxies
@@ -58,6 +86,13 @@ data:
 
             把它们当作这几个市场隐私舆情的信号，而不是优化目标。只有
             当法国流量是重点时才顺手提交 Qwant，成本只是一张表单。
+          de: "Nein. Ecosia läuft auf dem Index von Bing, und Startpage leitet Anfragen als Proxy an Google weiter – wenn Bing und Google deine Seiten haben, liefern diese Suchmaschinen sie bereits aus. Qwant betreibt einen eigenen Index und MetaGer ist eine Metasuchmaschine, aber beide liegen unter 1 %, sodass sich der Ertrag einer eigenen Strategie auf null rundet.\n\nBetrachte sie als Indikator für das Datenschutzbewusstsein in diesen Märkten, nicht als Optimierungsziele. Reiche deine Seite nur dann bei Qwant ein, wenn der Traffic aus Frankreich Priorität hat und der Aufwand ein einziges Formular ist."
+          es: "No. Ecosia funciona sobre el índice de Bing y Startpage hace de proxy del de Google: si Bing y Google tienen tus páginas, esos buscadores ya las sirven. Qwant mantiene su propio índice y MetaGer es un metabuscador, pero cada uno está por debajo del 1 %, así que el retorno de una estrategia dedicada se redondea a cero.\n\nTrátalos como un indicador de la sensibilidad hacia la privacidad en estos mercados, no como objetivos de optimización. Envía tu sitio a Qwant solo si el tráfico francés es una prioridad y el coste es un formulario."
+          ja: "いいえ。EcosiaはBingのインデックスで動作し、StartpageはGoogleのインデックスをプロキシ経由で利用しています。BingとGoogleにページが登録されていれば、これらの検索エンジンでもすでに表示されます。Qwantは独自のインデックスを持ち、MetaGerはメタ検索エンジンですが、どちらもシェアは1%未満で、専用の戦略を立てても得られる成果はほぼゼロです。\n\nこれらは最適化の対象ではなく、各市場におけるプライバシー意識の目安として捉えてください。Qwantへの登録は、フランスからのトラフィックが優先事項で、手間がフォーム1つで済む場合に限ります。"
+          ko: "아니요. Ecosia는 Bing의 색인을 기반으로 동작하고, Startpage는 Google의 색인을 프록시로 제공합니다. Bing과 Google에 페이지가 등록되어 있다면 이들 검색 엔진에서도 이미 노출됩니다. Qwant는 자체 색인을 운영하고 MetaGer는 메타 검색 엔진이지만, 둘 다 점유율이 1% 미만이라 전용 전략을 세워도 얻는 효과는 사실상 0에 가깝습니다.\n\n이들은 최적화 대상이 아니라 해당 시장의 프라이버시 인식을 보여주는 지표로 보세요. Qwant에는 프랑스 트래픽이 우선순위이고 비용이 양식 하나 작성하는 정도일 때만 제출하세요."
+          pl: "Nie. Ecosia działa na indeksie Bing, a Startpage przekazuje zapytania do Google jako proxy – jeśli Bing i Google mają Twoje strony, te wyszukiwarki już je wyświetlają. Qwant prowadzi własny indeks, a MetaGer jest metawyszukiwarką, ale każda z nich ma poniżej 1%, więc zwrot z dedykowanej strategii zaokrągla się do zera.\n\nTraktuj je jako wskaźnik nastrojów dotyczących prywatności na tych rynkach, a nie cele optymalizacji. Zgłoś witrynę do Qwant tylko wtedy, gdy ruch z Francji jest priorytetem, a koszt to jeden formularz."
+          pt-br: "Não. O Ecosia roda sobre o índice do Bing e o Startpage faz proxy do índice do Google: se o Bing e o Google têm suas páginas, esses mecanismos já as exibem. O Qwant mantém um índice próprio e o MetaGer é um metabuscador, mas cada um tem menos de 1%, então o retorno de uma estratégia dedicada arredonda para zero.\n\nTrate-os como um indicador da sensibilidade à privacidade nesses mercados, não como alvos de otimização. Envie seu site ao Qwant somente se o tráfego francês for prioridade e o custo for um formulário."
+          pt-pt: "Não. O Ecosia funciona sobre o índice do Bing e o Startpage faz proxy do índice da Google: se o Bing e a Google têm as suas páginas, esses motores já as apresentam. O Qwant mantém um índice próprio e o MetaGer é um metamotor de pesquisa, mas cada um tem menos de 1 %, pelo que o retorno de uma estratégia dedicada arredonda para zero.\n\nTrate-os como um indicador da sensibilidade à privacidade nestes mercados, não como alvos de otimização. Submeta o seu site ao Qwant apenas se o tráfego francês for prioridade e o custo for um formulário."
         confidence: 9
         reference:
           - docs/4-regional-markets/8-western-europe/en.md
@@ -67,6 +102,13 @@ data:
         question:
           en: Has Google's share in Germany really fallen to 60%?
           cn: Google 在德国的份额真的跌到 60% 了吗？
+          de: 'Ist Googles Anteil in Deutschland wirklich auf 60 % gefallen?'
+          es: '¿Realmente ha caído la cuota de Google en Alemania al 60 %?'
+          ja: 'ドイツでのGoogleのシェアは本当に60%まで下がったのですか?'
+          ko: '독일에서 Google의 점유율이 정말 60%까지 떨어졌나요?'
+          pl: 'Czy udział Google w Niemczech naprawdę spadł do 60%?'
+          pt-br: 'A participação do Google na Alemanha realmente caiu para 60%?'
+          pt-pt: 'A quota da Google na Alemanha desceu mesmo para 60 %?'
         answer:
           en: |
             Check the source and the device split before repeating that.
@@ -87,6 +129,13 @@ data:
             Windows 默认位最强的地方。准确的说法更窄：西欧桌面端的
             Bing 多年来在缓慢爬升——这是一个设备类别上的真实趋势，
             不是崩盘。
+          de: "Prüfe die Quelle und die Geräteaufteilung, bevor du das weiterverbreitest. In der Referral-Reihe für 2025 über alle Geräte lag Google Deutschland im Schnitt bei 86,6 %, auf dem Desktop bei rund 74,8 % und mobil bei rund 93,4 %.\n\nDie niedrigeren Zahlen, die kursieren, sind meist reine Desktop-Ausschnitte einzelner Monate, in denen Bings Windows-Standard am stärksten wirkt. Die korrekte Aussage ist enger gefasst: Bing auf dem Desktop im deutschsprachigen Europa legt seit Jahren stetig zu – ein echter Trend bei einer Geräteklasse, kein Einbruch."
+          es: "Comprueba la fuente y la división por dispositivo antes de repetirlo. En la serie de referencias de 2025 para todos los dispositivos, Google Alemania promedió un 86,6 %, con alrededor del 74,8 % en escritorio y del 93,4 % en móvil.\n\nLas cifras más bajas que circulan suelen ser recortes solo de escritorio de meses concretos, en los que el valor predeterminado de Windows favorece más a Bing. La afirmación correcta es más acotada: Bing en escritorio en la Europa germanohablante lleva años subiendo poco a poco; es una tendencia real en una sola clase de dispositivo, no un desplome."
+          ja: "広める前に、出典とデバイス別の内訳を確認してください。2025年の全デバイス対象の参照数の推移では、ドイツでのGoogleの平均は86.6%で、デスクトップは約74.8%、モバイルは約93.4%でした。\n\n出回っている低い数字の多くは、特定の月のデスクトップだけを切り出したもので、Windowsの既定設定によるBingの強みが最も出る条件です。正確に言うなら、もう少し範囲が狭くなります。ドイツ語圏ヨーロッパのデスクトップでBingが何年もかけてじわじわ伸びているという、1つのデバイス区分における実際の傾向であり、崩壊ではありません。"
+          ko: "다른 곳에 옮기기 전에 출처와 기기별 구분을 확인하세요. 2025년 전체 기기 기준 유입 통계에서 독일의 Google은 평균 86.6%였고, 데스크톱은 약 74.8%, 모바일은 약 93.4%였습니다.\n\n떠도는 낮은 수치는 대개 Windows 기본 설정으로 Bing이 가장 강한 특정 달의 데스크톱 데이터만 잘라낸 것입니다. 정확한 표현은 더 좁습니다. 독일어권 유럽의 데스크톱에서 Bing이 수년째 꾸준히 올라오고 있다는 것으로, 한 기기 유형에서의 실제 추세이지 붕괴가 아닙니다."
+          pl: "Zanim to powtórzysz, sprawdź źródło i podział na urządzenia. W serii przejść z 2025 roku dla wszystkich urządzeń Google w Niemczech miało średnio 86,6%, przy czym na komputerach około 74,8%, a na urządzeniach mobilnych około 93,4%.\n\nNiższe liczby, które krążą w obiegu, to zwykle wycinki dotyczące wyłącznie komputerów z wybranych miesięcy, kiedy domyślne ustawienia Windows najmocniej wspierają Bing. Dokładniejsze stwierdzenie jest węższe: udział Bing na komputerach w niemieckojęzycznej Europie od lat powoli rośnie – to realny trend w jednej klasie urządzeń, a nie załamanie."
+          pt-br: "Verifique a fonte e a divisão por dispositivo antes de repetir isso. Na série de referências de 2025 para todos os dispositivos, o Google Alemanha teve média de 86,6%, com cerca de 74,8% no desktop e cerca de 93,4% no celular.\n\nOs números mais baixos que circulam costumam ser recortes só de desktop de meses específicos, em que o padrão do Windows favorece mais o Bing. A afirmação correta é mais restrita: o Bing no desktop na Europa de língua alemã vem subindo aos poucos há anos; é uma tendência real em uma classe de dispositivo, não um colapso."
+          pt-pt: "Verifique a fonte e a divisão por dispositivo antes de repetir isso. Na série de referências de 2025 para todos os dispositivos, a Google Alemanha teve uma média de 86,6 %, com cerca de 74,8 % no computador e cerca de 93,4 % no telemóvel.\n\nOs valores mais baixos que circulam costumam ser recortes só de computador de meses específicos, em que a predefinição do Windows favorece mais o Bing. A afirmação correta é mais restrita: o Bing no computador na Europa de língua alemã tem vindo a subir gradualmente há anos; é uma tendência real numa classe de dispositivo, não um colapso."
         confidence: 8
         reference:
           - docs/4-regional-markets/8-western-europe/en.md
@@ -96,6 +145,13 @@ data:
         question:
           en: Why does my German B2B site see much more Bing traffic than 6%?
           cn: 为什么我的德国 B2B 站看到的 Bing 流量远超 6%？
+          de: 'Warum sieht meine deutsche B2B-Website viel mehr Bing-Traffic als 6 %?'
+          es: '¿Por qué mi sitio B2B alemán recibe mucho más tráfico de Bing que el 6 %?'
+          ja: 'ドイツ向けのB2Bサイトで、Bing経由のトラフィックが6%よりずっと多いのはなぜですか?'
+          ko: '독일 B2B 사이트에서 Bing 트래픽이 6%보다 훨씬 많은 이유는 무엇인가요?'
+          pl: 'Dlaczego moja niemiecka witryna B2B ma znacznie więcej ruchu z Bing niż 6%?'
+          pt-br: 'Por que meu site B2B alemão recebe muito mais tráfego do Bing do que 6%?'
+          pt-pt: 'Porque é que o meu site B2B alemão recebe muito mais tráfego do Bing do que 6 %?'
         answer:
           en: |
             Because Bing's share is concentrated on desktops — 15.8% in
@@ -115,6 +171,13 @@ data:
             受众在公司笔记本上工作的 B2B 站，看到的 Bing 份额会远超头条
             数字；消费类移动应用几乎看不到。让你自己的分析决定 Bing
             值得多少关注。
+          de: "Weil sich Bings Anteil auf den Desktop konzentriert – in Deutschland im Durchschnitt 2025 bei 15,8 %, im Verlauf von 2026 auf ~19,7 % ansteigend – und mobil unter 1 % liegt. Die Windows-/Edge-Voreinstellung erledigt die Arbeit, und Büros sind der Ort, an dem Windows-Laptops stehen.\n\nEine B2B-Website, deren Zielgruppe an Firmenlaptops arbeitet, kann einen Bing-Anteil sehen, der weit über der Schlagzeilenzahl liegt; eine mobile Consumer-App sieht fast keinen. Lass deine eigenen Analytics entscheiden, wie viel Bing-Aufmerksamkeit sich lohnt."
+          es: "Porque la cuota de Bing se concentra en escritorio (15,8 % en Alemania en el promedio de 2025, subiendo hacia ~19,7 % a lo largo de 2026) y es inferior al 1 % en móvil. El valor predeterminado de Windows/Edge hace el trabajo, y las oficinas son donde viven los portátiles con Windows.\n\nUn sitio B2B cuya audiencia trabaja en portátiles de empresa puede ver una porción de Bing muy por encima de la cifra general; una aplicación móvil de consumo casi no ve nada. Deja que tus propias analíticas decidan cuánta atención merece Bing."
+          ja: "Bingのシェアはデスクトップに集中しているためです。ドイツでは2025年の平均で15.8%、2026年にかけて約19.7%へ上昇しており、モバイルでは1%未満です。Windows/Edgeの既定設定が効いており、WindowsのノートPCがあるのはオフィスです。\n\nオーディエンスが会社支給のノートPCで仕事をしているB2Bサイトでは、公表されている全体の数字をはるかに上回るBingの比率になることがあります。一方、コンシューマー向けのモバイルアプリではほとんど見られません。Bingにどれだけ注力する価値があるかは、自社のアナリティクスで判断してください。"
+          ko: "Bing의 점유율이 데스크톱에 집중되어 있기 때문입니다. 독일에서는 2025년 평균 15.8%이고 2026년에 걸쳐 약 19.7%까지 오르고 있으며, 모바일에서는 1% 미만입니다. Windows/Edge 기본 설정이 큰 역할을 하는데, Windows 노트북은 주로 사무실에 있기 때문입니다.\n\n타깃이 회사 노트북으로 일하는 B2B 사이트는 대외적으로 알려진 수치보다 훨씬 높은 Bing 비중을 볼 수 있고, 소비자용 모바일 앱은 거의 보지 못합니다. Bing에 얼마나 공을 들일 가치가 있는지는 자사 애널리틱스로 판단하세요."
+          pl: "Ponieważ udział Bing koncentruje się na komputerach – w Niemczech to 15,8% w średniej za 2025 rok, rosnące w kierunku ~19,7% w trakcie 2026 roku – a na urządzeniach mobilnych wynosi poniżej 1%. Pracę wykonuje domyślna konfiguracja Windows/Edge, a laptopy z Windows znajdziesz głównie w biurach.\n\nWitryna B2B, której odbiorcy pracują na firmowych laptopach, może mieć udział Bing znacznie wyższy niż liczba z nagłówków; mobilna aplikacja konsumencka prawie go nie zobaczy. Pozwól, by Twoja własna analityka zdecydowała, ile uwagi warto poświęcić Bing."
+          pt-br: "Porque a participação do Bing se concentra no desktop (15,8% na Alemanha na média de 2025, subindo para ~19,7% ao longo de 2026) e fica abaixo de 1% no celular. O padrão do Windows/Edge faz o trabalho, e os escritórios são onde ficam os notebooks com Windows.\n\nUm site B2B cujo público trabalha em notebooks corporativos pode ver uma fatia do Bing muito acima do número geral; um aplicativo móvel de consumo quase não vê nada. Deixe suas próprias análises decidirem quanta atenção o Bing merece."
+          pt-pt: "Porque a quota do Bing se concentra no computador (15,8 % na Alemanha na média de 2025, a subir para ~19,7 % ao longo de 2026) e fica abaixo de 1 % no telemóvel. A predefinição do Windows/Edge faz o trabalho, e os escritórios são onde estão os portáteis com Windows.\n\nUm site B2B cujo público trabalha em portáteis da empresa pode ver uma fatia do Bing muito acima do valor geral; uma aplicação móvel de consumo quase não vê nada. Deixe as suas próprias análises decidirem quanta atenção o Bing merece."
         confidence: 9
         reference:
           - docs/4-regional-markets/8-western-europe/en.md

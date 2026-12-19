@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: sea-market-share
         question:
           en: What is the search engine market share in Indonesia, Thailand and the Philippines?
           cn: 印尼、泰国、菲律宾的搜索引擎份额是多少？
+          de: 'Wie groß sind die Marktanteile der Suchmaschinen in Indonesien, Thailand und auf den Philippinen?'
+          es: '¿Cuál es la cuota de mercado de los motores de búsqueda en Indonesia, Tailandia y Filipinas?'
+          ja: 'インドネシア、タイ、フィリピンの検索エンジンのシェアはどのくらいですか？'
+          ko: '인도네시아, 태국, 필리핀의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jaki jest udział wyszukiwarek w rynku w Indonezji, Tajlandii i na Filipinach?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca na Indonésia, Tailândia e Filipinas?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa na Indonésia, Tailândia e Filipinas?'
         answer:
           en: |
             2025 full-year averages, all devices (StatCounter):
@@ -29,6 +43,13 @@ data:
 
             三地都没有本地引擎——本地区的例外是越南的 Cốc Cốc。
             Yahoo! 在印尼和菲律宾的 2%–3% 是它在全世界最后的据点。
+          de: "Jahresdurchschnitte 2025, alle Geräte (StatCounter):\n\n- Indonesien: Google 93,0 %, Bing 2,5 %, Yahoo! 2,1 %\n- Thailand: Google 97,8 %, Bing 1,4 %\n- Philippinen: Google 90,9 %, Bing 5,7 %, Yahoo! 2,9 %\n\nIn keinem der drei Länder gibt es eine lokale Suchmaschine – die regionale Ausnahme ist Vietnams Cốc Cốc. Die 2–3 % von Yahoo! in Indonesien und auf den Philippinen sind seine letzten echten Hochburgen weltweit."
+          es: "Promedios de todo 2025, todos los dispositivos (StatCounter):\n\n- Indonesia: Google 93,0 %, Bing 2,5 %, Yahoo! 2,1 %\n- Tailandia: Google 97,8 %, Bing 1,4 %\n- Filipinas: Google 90,9 %, Bing 5,7 %, Yahoo! 2,9 %\n\nNo hay un motor local en ninguno de los tres; la excepción regional es Cốc Cốc, de Vietnam. El 2–3 % de Yahoo! en Indonesia y Filipinas son sus últimos bastiones reales en cualquier lugar."
+          ja: "2025年通年の平均値（全デバイス、StatCounter）は次のとおりです。\n\n- インドネシア：Google 93.0%、Bing 2.5%、Yahoo! 2.1%\n- タイ：Google 97.8%、Bing 1.4%\n- フィリピン：Google 90.9%、Bing 5.7%、Yahoo! 2.9%\n\n3か国とも地場の検索エンジンはなく、この地域の例外はベトナムのCốc Cốcです。インドネシアとフィリピンでのYahoo!の2〜3%は、世界でも最後の本当の牙城です。"
+          ko: "2025년 연평균(전 기기, StatCounter)은 다음과 같습니다.\n\n- 인도네시아: Google 93.0%, Bing 2.5%, Yahoo! 2.1%\n- 태국: Google 97.8%, Bing 1.4%\n- 필리핀: Google 90.9%, Bing 5.7%, Yahoo! 2.9%\n\n세 나라 모두 자국 검색 엔진이 없으며, 이 지역의 예외는 베트남의 Cốc Cốc입니다. 인도네시아와 필리핀에서 Yahoo!의 2~3%는 전 세계에서 남은 마지막 실질적인 거점입니다."
+          pl: "Średnie roczne za 2025 r., wszystkie urządzenia (StatCounter):\n\n- Indonezja: Google 93,0%, Bing 2,5%, Yahoo! 2,1%\n- Tajlandia: Google 97,8%, Bing 1,4%\n- Filipiny: Google 90,9%, Bing 5,7%, Yahoo! 2,9%\n\nW żadnym z tych trzech krajów nie ma lokalnej wyszukiwarki – regionalnym wyjątkiem jest wietnamski Cốc Cốc. 2–3% Yahoo! w Indonezji i na Filipinach to jego ostatnie realne bastiony na świecie."
+          pt-br: "Médias anuais de 2025, todos os dispositivos (StatCounter):\n\n- Indonésia: Google 93,0%, Bing 2,5%, Yahoo! 2,1%\n- Tailândia: Google 97,8%, Bing 1,4%\n- Filipinas: Google 90,9%, Bing 5,7%, Yahoo! 2,9%\n\nNão há um mecanismo local em nenhum dos três; a exceção regional é o Cốc Cốc, do Vietnã. Os 2–3% do Yahoo! na Indonésia e nas Filipinas são seus últimos redutos reais em qualquer lugar."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos (StatCounter):\n\n- Indonésia: Google 93,0%, Bing 2,5%, Yahoo! 2,1%\n- Tailândia: Google 97,8%, Bing 1,4%\n- Filipinas: Google 90,9%, Bing 5,7%, Yahoo! 2,9%\n\nNão há um motor local em nenhum dos três; a exceção regional é o Cốc Cốc, do Vietname. Os 2–3% do Yahoo! na Indonésia e nas Filipinas são os seus últimos redutos reais em qualquer parte do mundo."
         confidence: 9
         reference:
           - docs/4-regional-markets/6-southeast-asia/en.md
@@ -38,6 +59,13 @@ data:
         question:
           en: Why is Google's share so high in Southeast Asia?
           cn: 为什么 Google 在东南亚份额这么高？
+          de: 'Warum ist Googles Anteil in Südostasien so hoch?'
+          es: '¿Por qué es tan alta la cuota de Google en el Sudeste Asiático?'
+          ja: '東南アジアでGoogleのシェアがこれほど高いのはなぜですか？'
+          ko: '동남아시아에서 Google의 점유율이 이렇게 높은 이유는 무엇인가요?'
+          pl: 'Dlaczego udział Google w Azji Południowo-Wschodniej jest tak wysoki?'
+          pt-br: 'Por que a participação do Google é tão alta no Sudeste Asiático?'
+          pt-pt: 'Porque é que a quota da Google é tão elevada no Sudeste Asiático?'
         answer:
           en: |
             Android defaults. These are overwhelmingly Android markets —
@@ -59,6 +87,13 @@ data:
             因此 Google 的地位与其说是选择，不如说是设置——正是这个
             事实改变了日本的政策辩论。如果默认设置哪天像日本智能
             手机法那样被挑战，地板就会动。
+          de: "Wegen der Android-Standardeinstellungen. Das sind überwiegend Android-Märkte – das iPhone ist ein Minderheitsgerät –, und die Android-Suchleiste sowie Chrome verwenden standardmäßig die Google-Suche. Wenn das erste Internetgerät fast eines ganzen Landes ein Android-Smartphone ist, erbt die Standardsuche das ganze Land.\n\nGoogles Position ist daher eher eine Voreinstellung als eine Entscheidung – dieselbe Tatsache, die die politische Debatte in Japan verändert hat. Wenn Standardeinstellungen jemals so angefochten werden wie jetzt durch Japans Smartphone-Gesetz, verschiebt sich der Boden."
+          es: "Por los valores predeterminados de Android. Son mercados abrumadoramente Android (el iPhone es un dispositivo minoritario), y Google Search es lo que usan por defecto la barra de búsqueda de Android y Chrome. Cuando el primer dispositivo con acceso a internet de casi todo un país es un teléfono Android, la búsqueda predeterminada hereda el país.\n\nPor tanto, la posición de Google es más un ajuste que una elección, el mismo hecho que cambió el debate político en Japón. Si algún día se disputan los valores predeterminados como ahora los disputa la ley japonesa de smartphones, el suelo se mueve."
+          ja: "Androidのデフォルト設定が理由です。これらの市場は圧倒的にAndroid中心で（iPhoneは少数派）、Androidの検索バーとChromeの既定の検索はGoogle検索です。ある国のほぼ全員にとって最初のインターネット端末がAndroidスマートフォンなら、デフォルトの検索がその国のシェアをそのまま引き継ぎます。\n\nつまり、Googleの地位は選択というより設定の結果です。これは、日本で政策論争を動かしたのと同じ事実です。日本のスマホ法が今そうしているように、デフォルトが争われる日が来れば、Googleの足元は動きます。"
+          ko: "Android 기본값 때문입니다. 이 지역은 압도적으로 Android 시장이고(iPhone은 소수 기기), Android 검색창과 Chrome의 기본 검색은 Google 검색입니다. 한 나라 거의 전체의 첫 인터넷 기기가 Android 폰이라면, 기본 검색이 그 나라를 그대로 물려받습니다.\n\n따라서 Google의 위치는 선택이라기보다 설정의 결과이며, 이는 일본에서 정책 논쟁을 바꾼 것과 같은 사실입니다. 일본의 스마트폰 법이 지금 하고 있는 것처럼 기본값이 도전받게 된다면, 그 바닥이 움직입니다."
+          pl: "Przez ustawienia domyślne Androida. To rynki w przytłaczającej większości z Androidem – iPhone jest urządzeniem mniejszościowym – a pasek wyszukiwania Androida i Chrome domyślnie używają wyszukiwarki Google. Gdy pierwszym urządzeniem z internetem w niemal całym kraju jest telefon z Androidem, domyślna wyszukiwarka dziedziczy cały kraj.\n\nPozycja Google jest więc bardziej ustawieniem niż wyborem – to ten sam fakt, który zmienił debatę polityczną w Japonii. Jeśli ustawienia domyślne zostaną kiedyś podważone tak, jak robi to teraz japońska ustawa o smartfonach, podłoże się przesunie."
+          pt-br: "Pelos padrões do Android. São mercados esmagadoramente Android (o iPhone é um dispositivo minoritário), e o Google Search é o padrão da barra de busca do Android e do Chrome. Quando o primeiro dispositivo de internet de quase um país inteiro é um celular Android, a busca padrão herda o país.\n\nA posição do Google é, portanto, mais uma configuração do que uma escolha, o mesmo fato que mudou o debate de políticas no Japão. Se os padrões forem um dia contestados como a lei japonesa de smartphones os contesta agora, o chão se move."
+          pt-pt: "Pelas predefinições do Android. São mercados esmagadoramente Android (o iPhone é um dispositivo minoritário), e a Pesquisa Google é a predefinição da barra de pesquisa do Android e do Chrome. Quando o primeiro dispositivo com internet de quase um país inteiro é um telemóvel Android, a pesquisa predefinida herda o país.\n\nA posição da Google é, portanto, mais uma configuração do que uma escolha, o mesmo facto que mudou o debate político no Japão. Se as predefinições forem um dia contestadas como a lei japonesa dos smartphones as contesta agora, o chão move-se."
         confidence: 9
         reference:
           - docs/4-regional-markets/6-southeast-asia/en.md
@@ -68,6 +103,13 @@ data:
         question:
           en: Does in-app search (TikTok, Shopee) matter in Southeast Asia?
           cn: 在东南亚，应用内搜索（TikTok、Shopee）重要吗？
+          de: 'Spielt In-App-Suche (TikTok, Shopee) in Südostasien eine Rolle?'
+          es: '¿Importa la búsqueda dentro de las apps (TikTok, Shopee) en el Sudeste Asiático?'
+          ja: '東南アジアでは、アプリ内検索（TikTok、Shopee）も重要ですか？'
+          ko: '동남아시아에서 인앱 검색(TikTok, Shopee)도 중요한가요?'
+          pl: 'Czy wyszukiwanie w aplikacjach (TikTok, Shopee) ma znaczenie w Azji Południowo-Wschodniej?'
+          pt-br: 'A busca dentro de apps (TikTok, Shopee) importa no Sudeste Asiático?'
+          pt-pt: 'A pesquisa dentro das aplicações (TikTok, Shopee) é importante no Sudeste Asiático?'
         answer:
           en: |
             Yes — a growing share of search behavior never touches a
@@ -90,6 +132,13 @@ data:
             对电商生意，这个地区的市场内 SEO 往往产出高于网页 SEO；对
             适合视频展示的产品，TikTok 搜索是真实渠道。要自觉地决定那
             部分流量是不是你该赢的。
+          de: "Ja – ein wachsender Teil des Suchverhaltens berührt nie eine Suchmaschine. In der TikTok-Suchleiste starten jüngere Nutzer Anfragen zu Essen, Reisen, Produkten und Anleitungen. Shopee, Lazada und Tokopedia nehmen Produktanfragen mit Kaufabsicht auf, mit eigenen Rankingfaktoren (Verkaufsgeschwindigkeit, Bewertungen, Vollständigkeit des Eintrags, bezahlte Platzierung).\n\nFür ein E-Commerce-Geschäft liefert Marktplatz-SEO in dieser Region oft mehr als Web-SEO; für ein visuelles Produkt ist die TikTok-Suche ein echter Kanal. Entscheide bewusst, ob dieser Traffic für dich zu gewinnen ist."
+          es: "Sí: una parte creciente del comportamiento de búsqueda nunca llega a un motor de búsqueda. La barra de búsqueda de TikTok es donde los usuarios más jóvenes inician consultas sobre comida, viajes, productos y tutoriales. Shopee, Lazada y Tokopedia absorben las consultas de producto con intención de compra, con sus propios factores de posicionamiento (velocidad de ventas, reseñas, ficha completa, ubicación patrocinada).\n\nPara un negocio de comercio electrónico, el SEO de marketplaces suele rendir más que el SEO web en esta región; para un producto visual, la búsqueda de TikTok es un canal real. Decide con criterio si ese tráfico es tuyo para ganarlo."
+          ja: "はい。検索行動のうち、検索エンジンをまったく通らない割合が増えています。若いユーザーは、食べ物、旅行、商品、ハウツーの検索をTikTokの検索バーから始めます。Shopee、Lazada、Tokopediaは購買意欲の高い商品クエリを吸収しており、独自のランキング要因（販売速度、レビュー、掲載情報の充実度、広告枠）があります。\n\nEC事業では、この地域ではウェブのSEOよりもマーケットプレイスのSEOのほうが成果が出ることがよくあります。ビジュアルで訴求できる商品なら、TikTok検索も現実的なチャネルです。そのトラフィックを獲得するかどうかは、意識的に判断してください。"
+          ko: "네. 검색 행동 중 검색 엔진을 전혀 거치지 않는 비중이 커지고 있습니다. 젊은 사용자는 음식, 여행, 제품, 방법 검색을 TikTok 검색창에서 시작합니다. Shopee, Lazada, Tokopedia는 구매 의도가 있는 제품 검색을 흡수하며, 판매 속도, 리뷰, 상품 정보 충실도, 광고 노출 위치 같은 자체 순위 요인이 있습니다.\n\n전자상거래 사업이라면 이 지역에서는 마켓플레이스 SEO가 웹 SEO보다 성과가 나는 경우가 많고, 시각적인 제품이라면 TikTok 검색도 실제 채널입니다. 그 트래픽을 확보할지는 의식적으로 결정하세요."
+          pl: "Tak – rosnąca część zachowań wyszukiwawczych w ogóle nie dotyka wyszukiwarki. Pasek wyszukiwania TikToka to miejsce, w którym młodsi użytkownicy zaczynają zapytania o jedzenie, podróże, produkty i poradniki. Shopee, Lazada i Tokopedia przejmują zapytania o produkty z intencją zakupu, z własnymi czynnikami rankingowymi (tempo sprzedaży, opinie, kompletność oferty, miejsca sponsorowane).\n\nW e-commerce SEO na marketplace'ach często daje w tym regionie więcej niż SEO w sieci; dla produktu wizualnego wyszukiwanie w TikToku to realny kanał. Zdecyduj świadomie, czy ten ruch jest dla Ciebie do zdobycia."
+          pt-br: "Sim: uma parcela crescente do comportamento de busca nunca passa por um mecanismo de busca. A barra de busca do TikTok é onde os usuários mais jovens começam consultas sobre comida, viagens, produtos e tutoriais. Shopee, Lazada e Tokopedia absorvem consultas de produto com intenção de compra, com seus próprios fatores de ranqueamento (velocidade de vendas, avaliações, completude do anúncio, posicionamento patrocinado).\n\nPara um negócio de e-commerce, o SEO de marketplace costuma render mais que o SEO web nesta região; para um produto visual, a busca do TikTok é um canal real. Decida de forma deliberada se esse tráfego é seu para ganhar."
+          pt-pt: "Sim: uma parte crescente do comportamento de pesquisa nunca passa por um motor de pesquisa. A barra de pesquisa do TikTok é onde os utilizadores mais jovens iniciam pesquisas sobre comida, viagens, produtos e tutoriais. A Shopee, a Lazada e a Tokopedia absorvem pesquisas de produtos com intenção de compra, com os seus próprios fatores de classificação (velocidade de vendas, avaliações, completude do anúncio, posicionamento patrocinado).\n\nPara um negócio de comércio eletrónico, o SEO de marketplaces rende muitas vezes mais do que o SEO web nesta região; para um produto visual, a pesquisa do TikTok é um canal real. Decida deliberadamente se esse tráfego é seu para ganhar."
         confidence: 8
         reference:
           - docs/4-regional-markets/6-southeast-asia/en.md
@@ -99,6 +148,13 @@ data:
         question:
           en: Is Thai keyword research different?
           cn: 泰语关键词研究有什么不同？
+          de: 'Unterscheidet sich die Keyword-Recherche auf Thai?'
+          es: '¿Es distinta la investigación de palabras clave en tailandés?'
+          ja: 'タイ語のキーワードリサーチは違いますか？'
+          ko: '태국어 키워드 조사는 다른가요?'
+          pl: 'Czy badanie słów kluczowych po tajsku wygląda inaczej?'
+          pt-br: 'A pesquisa de palavras-chave em tailandês é diferente?'
+          pt-pt: 'A pesquisa de palavras-chave em tailandês é diferente?'
         answer:
           en: |
             Yes, in one specific way: written Thai has no spaces between
@@ -112,6 +168,13 @@ data:
             工具内建的切词假设不能直接搬。标题、栏目标题和页面结构承担
             了更多匹配工作，关键词切分要和泰语母语者核对，不要盲信工具
             输出。
+          de: 'Ja, und zwar in einem bestimmten Punkt: Geschriebenes Thai hat keine Leerzeichen zwischen den Wörtern, daher lassen sich die in den meisten Keyword-Tools eingebauten Annahmen zur Tokenisierung nicht direkt übertragen. Überschriften, Titel und die Struktur auf der Seite übernehmen mehr von der Abgleich-Arbeit, und du solltest die Keyword-Segmentierung mit einer thailändischen Muttersprachlerin oder einem Muttersprachler prüfen, statt der Tool-Ausgabe blind zu vertrauen.'
+          es: 'Sí, en un aspecto concreto: el tailandés escrito no tiene espacios entre las palabras, así que los supuestos de tokenización incorporados en la mayoría de las herramientas de palabras clave no se trasladan directamente. Los encabezados, los títulos y la estructura de la página asumen más trabajo de coincidencia, y conviene validar la segmentación de palabras clave con un hablante de tailandés en lugar de fiarse a ciegas de lo que muestre la herramienta.'
+          ja: 'はい。ある一点で違います。タイ語は単語の間にスペースを入れずに書くため、多くのキーワードツールに組み込まれたトークン化の前提がそのままでは通用しません。見出し、タイトル、ページ内の構造がマッチングの役割をより多く担うので、ツールの出力を鵜呑みにせず、タイ語話者にキーワードの区切りを確認してもらってください。'
+          ko: '네, 한 가지 점에서 다릅니다. 태국어 문장은 단어 사이에 띄어쓰기가 없어서, 대부분의 키워드 도구에 내장된 토큰화 가정이 그대로 적용되지 않습니다. 제목, 타이틀, 페이지 내 구조가 매칭 역할을 더 많이 맡게 되므로, 도구 출력을 맹신하지 말고 태국어 화자와 함께 키워드 분절을 검증하세요.'
+          pl: 'Tak, pod jednym konkretnym względem: pisany język tajski nie ma spacji między wyrazami, więc założenia dotyczące tokenizacji wbudowane w większość narzędzi do słów kluczowych nie przenoszą się wprost. Nagłówki, tytuły i struktura na stronie przejmują więcej pracy związanej z dopasowaniem, a segmentację słów kluczowych warto zweryfikować z osobą mówiącą po tajsku, zamiast ślepo ufać wynikom narzędzia.'
+          pt-br: 'Sim, em um ponto específico: o tailandês escrito não tem espaços entre as palavras, então as premissas de tokenização embutidas na maioria das ferramentas de palavras-chave não se aplicam diretamente. Títulos, cabeçalhos e a estrutura da página assumem mais o trabalho de correspondência, e você deve validar a segmentação das palavras-chave com um falante de tailandês em vez de confiar cegamente na saída da ferramenta.'
+          pt-pt: 'Sim, num ponto específico: o tailandês escrito não tem espaços entre as palavras, pelo que os pressupostos de tokenização incorporados na maioria das ferramentas de palavras-chave não se aplicam diretamente. Os títulos, os cabeçalhos e a estrutura da página assumem mais o trabalho de correspondência, e deve validar a segmentação das palavras-chave com um falante de tailandês em vez de confiar cegamente no resultado da ferramenta.'
         confidence: 8
         reference:
           - docs/4-regional-markets/6-southeast-asia/en.md

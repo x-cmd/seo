@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: india-market-share
         question:
           en: What is India's search engine market share?
           cn: 印度搜索引擎的市场份额是多少？
+          de: 'Wie hoch sind die Marktanteile der Suchmaschinen in Indien?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en la India?'
+          ja: 'インドの検索エンジン市場のシェアはどうなっていますか？'
+          ko: '인도의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jakie są udziały wyszukiwarek w rynku w Indiach?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca na Índia?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa na Índia?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Google
@@ -26,6 +40,13 @@ data:
             印度是同等体量里最纯粹的 Google 市场——没有本土霸主，也没有
             有意义的第二引擎。它的本土互联网赢家（Flipkart、Zomato、
             Paytm）是以应用和门户赢的，不是以搜索引擎。
+          de: "Jahresdurchschnitt 2025, alle Geräte, laut StatCounter: Google 97,3 %, Bing 1,3 %, DuckDuckGo 0,7 %, Yahoo! 0,5 %. Nichts anderes liegt über 1 %.\n\nIndien ist der reinste Google-Markt seiner Größe – ohne lokalen Platzhirsch und ohne nennenswerte zweite Suchmaschine. Die erfolgreichen einheimischen Internetfirmen (Flipkart, Zomato, Paytm) haben sich als Apps und Portale durchgesetzt, nicht als Suchmaschinen."
+          es: "Promedios de todo 2025, en todos los dispositivos, según StatCounter: Google 97,3 %, Bing 1,3 %, DuckDuckGo 0,7 %, Yahoo! 0,5 %. Ningún otro supera el 1 %.\n\nLa India es el mercado más puramente Google de su tamaño: no hay un campeón local ni un segundo buscador relevante. Sus grandes éxitos de internet nacionales (Flipkart, Zomato, Paytm) triunfaron como apps y portales, no como buscadores."
+          ja: "StatCounter による2025年通年・全デバイスの平均は、Google 97.3%、Bing 1.3%、DuckDuckGo 0.7%、Yahoo! 0.5%で、それ以外に1%を超えるものはありません。\n\nインドは、この規模の市場としては最も純粋な Google 市場です。国産の有力な検索エンジンも、意味のある2番手のエンジンもありません。国内発のインターネット企業の成功例（Flipkart、Zomato、Paytm）は、検索エンジンではなく、アプリやポータルとして成功したものです。"
+          ko: "StatCounter의 2025년 연간 평균(전체 기기 기준)은 Google 97.3%, Bing 1.3%, DuckDuckGo 0.7%, Yahoo! 0.5%이며, 그 외에는 1%를 넘는 곳이 없습니다.\n\n인도는 이 규모의 시장 가운데 가장 순수한 Google 시장입니다. 자국 대표 검색 엔진도, 의미 있는 2위 엔진도 없습니다. 인도 토종 인터넷 성공 기업(Flipkart, Zomato, Paytm)은 검색 엔진이 아니라 앱과 포털로 성공했습니다."
+          pl: "Średnie roczne za 2025 rok, wszystkie urządzenia, według StatCounter: Google 97,3%, Bing 1,3%, DuckDuckGo 0,7%, Yahoo! 0,5%. Nic innego nie przekracza 1%.\n\nIndie to najczystszy rynek Google spośród rynków tej wielkości – bez lokalnego championa i bez znaczącej drugiej wyszukiwarki. Krajowi zwycięzcy internetu (Flipkart, Zomato, Paytm) odnieśli sukces jako aplikacje i portale, a nie jako wyszukiwarki."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 97,3%, Bing 1,3%, DuckDuckGo 0,7%, Yahoo! 0,5%. Nenhum outro passa de 1%.\n\nA Índia é o mercado mais puramente Google entre os de seu tamanho: não há campeão local nem um segundo mecanismo relevante. Os vencedores nacionais da internet (Flipkart, Zomato, Paytm) venceram como apps e portais, não como mecanismos de busca."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 97,3 %, Bing 1,3 %, DuckDuckGo 0,7 %, Yahoo! 0,5 %. Nenhum outro ultrapassa 1 %.\n\nA Índia é o mercado mais puramente Google entre os do seu tamanho: não há campeão local nem um segundo motor relevante. Os vencedores nacionais da internet (Flipkart, Zomato, Paytm) venceram como aplicações e portais, não como motores de pesquisa."
         confidence: 9
         reference:
           - docs/4-regional-markets/10-india/en.md
@@ -35,6 +56,13 @@ data:
         question:
           en: Which languages should an Indian site target?
           cn: 面向印度的站该做哪些语言？
+          de: 'Auf welche Sprachen sollte eine indische Website abzielen?'
+          es: '¿A qué idiomas debería dirigirse un sitio en la India?'
+          ja: 'インド向けのサイトは、どの言語を対象にすべきですか？'
+          ko: '인도 사이트는 어떤 언어를 대상으로 해야 하나요?'
+          pl: 'Na jakie języki powinna celować witryna w Indiach?'
+          pt-br: 'Quais idiomas um site indiano deve atender?'
+          pt-pt: 'Que idiomas deve um sítio indiano abranger?'
         answer:
           en: |
             Decide explicitly, then use hreflang between versions. Three
@@ -57,6 +85,13 @@ data:
             不要机翻——印度诸语言的用户看得出来，Google 的页面质量评估
             也看得出来。对转写查询（matlab 与 मतलब 同义），在自然可读的
             前提下让标题带上常见的拉丁拼法。
+          de: "Entscheide dich bewusst und nutze dann hreflang zwischen den Versionen. Es gibt drei Gruppen: Englisch (städtisch, beruflich, technisch, Handel), Hindi (das größte und am schnellsten wachsende Segment – Video, Nachrichten, Behördendienste, lokaler Handel) und Regionalsprachen (Bengali, Telugu, Marathi, Tamil und weitere, jeweils mit zig Millionen Sprechern).\n\nÜbersetze nicht maschinell – Nutzer indischer Sprachen merken es, und die Seitenqualitätsbewertung von Google ebenfalls. Für transliterierte Suchanfragen (matlab ebenso wie मतलब) nimm gängige Schreibweisen in lateinischer Schrift in die Titel auf, wo es natürlich klingt."
+          es: "Decídelo de forma explícita y luego usa hreflang entre las versiones. Hay tres grupos: inglés (urbano, profesional, técnico, comercio), hindi (el segmento más grande y de más rápido crecimiento: vídeo, noticias, servicios públicos, comercio local) e idiomas regionales (bengalí, telugu, maratí, tamil y más, cada uno con decenas de millones de hablantes).\n\nNo uses traducción automática: los usuarios de lenguas índicas lo notan, y la evaluación de calidad de página de Google también. Para las consultas transliteradas (matlab además de मतलब), incluye en los títulos las grafías habituales en alfabeto latino cuando suene natural."
+          ja: "明確に方針を決めたうえで、各バージョン間に hreflang を設定します。対象は大きく3つに分けられます。英語（都市部、ビジネス、技術、コマース）、ヒンディー語（最大かつ最も成長の速い層で、動画、ニュース、行政サービス、地域のコマース）、地域言語（ベンガル語、テルグ語、マラーティー語、タミル語など。それぞれ数千万人の話者がいます）です。\n\n機械翻訳は使わないでください。インドの言語のユーザーはすぐに気づきますし、Google のページ品質評価にも影響します。ローマ字で書かれた検索（matlab と मतलब の両方など）に対応するため、自然に読める範囲で、一般的なローマ字表記をタイトルに含めましょう。"
+          ko: "어떤 언어를 쓸지 먼저 명확히 정한 다음, 언어 버전 간에 hreflang을 설정하세요. 대상은 크게 세 가지입니다. 영어(도시, 전문직, 기술, 커머스), 힌디어(가장 크고 가장 빠르게 성장하는 층으로 동영상, 뉴스, 행정 서비스, 지역 커머스), 지역 언어(벵골어, 텔루구어, 마라티어, 타밀어 등, 각각 수천만 명이 사용)입니다.\n\n기계 번역은 쓰지 마세요. 인도 언어 사용자는 바로 알아차리고, Google의 페이지 품질 평가도 마찬가지입니다. 음역된 검색어(matlab과 मतलब 모두)에 대응하려면 자연스러운 범위에서 흔히 쓰는 로마자 표기를 제목에 넣으세요."
+          pl: "Zdecyduj o tym świadomie, a potem użyj hreflang między wersjami. Są trzy grupy: angielski (miasta, zawody, technika, handel), hindi (największy i najszybciej rosnący segment – wideo, wiadomości, usługi publiczne, lokalny handel) oraz języki regionalne (bengalski, telugu, marathi, tamilski i inne, każdy z dziesiątkami milionów użytkowników).\n\nNie używaj tłumaczenia maszynowego – użytkownicy języków indyjskich to zauważają, podobnie jak ocena jakości stron w Google. Dla zapytań w transliteracji (matlab oraz मतलब) umieszczaj w tytułach popularne zapisy w alfabecie łacińskim, o ile brzmi to naturalnie."
+          pt-br: "Decida de forma explícita e depois use hreflang entre as versões. Há três grupos: inglês (urbano, profissional, técnico, comércio), hindi (o segmento maior e de crescimento mais rápido: vídeo, notícias, serviços públicos, comércio local) e idiomas regionais (bengali, telugu, marata, tâmil e outros, cada um com dezenas de milhões de falantes).\n\nNão use tradução automática: usuários de idiomas indianos percebem, e a avaliação de qualidade de página do Google também. Para consultas transliteradas (matlab além de मतलब), inclua nos títulos as grafias comuns em alfabeto latino quando soar natural."
+          pt-pt: "Decida de forma explícita e depois utilize hreflang entre as versões. Há três grupos: inglês (urbano, profissional, técnico, comércio), hindi (o segmento maior e de crescimento mais rápido: vídeo, notícias, serviços públicos, comércio local) e línguas regionais (bengali, telugu, marata, tâmil e outras, cada uma com dezenas de milhões de falantes).\n\nNão utilize tradução automática: os utilizadores de línguas indianas notam, e a avaliação de qualidade de página da Google também. Para consultas transliteradas (matlab além de मतलब), inclua nos títulos as grafias comuns em alfabeto latino quando soar natural."
         confidence: 9
         reference:
           - docs/4-regional-markets/10-india/en.md
@@ -66,6 +101,13 @@ data:
         question:
           en: What performance bar matters in India?
           cn: 在印度，性能达标线是什么？
+          de: 'Welche Leistungsanforderung zählt in Indien?'
+          es: '¿Qué nivel de rendimiento importa en la India?'
+          ja: 'インドでは、どの程度のパフォーマンスが求められますか？'
+          ko: '인도에서는 어느 정도의 성능이 중요한가요?'
+          pl: 'Jaki poziom wydajności ma znaczenie w Indiach?'
+          pt-br: 'Qual é o nível de desempenho que importa na Índia?'
+          pt-pt: 'Que nível de desempenho importa na Índia?'
         answer:
           en: |
             A low-end Android phone on a slow connection, not a fast phone
@@ -85,6 +127,13 @@ data:
             在那样的硬件上测 Core Web Vitals。AMP 不再是答案——Google
             收回了它的大部分搜索优待——但它强制的那套纪律，小而快的页面，
             完全正确。
+          de: "Ein einfaches Android-Smartphone mit langsamer Verbindung, nicht ein schnelles Handy im WLAN. Für einen großen Teil der indischen Nutzer ist das Smartphone das einzige Gerät, mitunter mit einem knappen Datenvolumen. Jedes Megabyte kostet einen Teil der Zielgruppe.\n\nTeste die Core Web Vitals auf dieser Hardware. AMP ist nicht mehr die Antwort – Google hat die meisten seiner Suchvorteile abgeschafft –, aber die Disziplin, die es erzwungen hat, nämlich kleine, schnelle Seiten, ist genau richtig."
+          es: "Un teléfono Android de gama baja con una conexión lenta, no un teléfono rápido con wifi. Para buena parte de los usuarios indios el móvil es el único dispositivo, a veces con un plan de datos modesto. Cada megabyte cuesta una parte de la audiencia.\n\nPrueba las Core Web Vitals en ese hardware. AMP ya no es la respuesta (Google retiró la mayoría de sus ventajas en la búsqueda), pero la disciplina que imponía, páginas pequeñas y rápidas, sigue siendo exactamente la correcta."
+          ja: "Wi-Fi 環境のハイエンド端末ではなく、低速な回線につながれた低価格の Android スマートフォンです。インドのユーザーの多くにとって、スマートフォンは唯一のデバイスであり、データ通信量にも限りがある場合があります。1MB 増えるごとに、その分だけ読者を失います。\n\nCore Web Vitals は、そうしたハードウェアで検証してください。AMP はもう答えではありません（Google は検索での優遇措置のほとんどを廃止しました）が、AMP が求めていた「小さく速いページ」という規律は、今でもまさに正しいものです。"
+          ko: "Wi-Fi에 연결된 빠른 휴대폰이 아니라, 느린 회선에 연결된 저사양 Android 휴대폰입니다. 인도 사용자 상당수에게 휴대폰은 유일한 기기이고, 데이터 요금제도 넉넉하지 않은 경우가 있습니다. 메가바이트가 늘어날 때마다 그만큼의 독자를 잃습니다.\n\nCore Web Vitals는 그런 기기에서 테스트하세요. AMP는 더 이상 답이 아니지만(Google이 검색에서의 이점 대부분을 없앴습니다), AMP가 강제하던 원칙, 즉 작고 빠른 페이지는 지금도 정확히 옳습니다."
+          pl: "Tani telefon z Androidem na wolnym łączu, a nie szybki telefon na Wi-Fi. Dla dużej części użytkowników w Indiach telefon jest jedynym urządzeniem, czasem z niewielkim pakietem danych. Każdy megabajt kosztuje część odbiorców.\n\nTestuj Core Web Vitals na takim sprzęcie. AMP nie jest już odpowiedzią – Google zlikwidował większość jego korzyści w wyszukiwaniu – ale dyscyplina, którą wymuszał, czyli małe i szybkie strony, jest dokładnie właściwa."
+          pt-br: "Um celular Android básico em uma conexão lenta, não um celular rápido no wifi. Para grande parte dos usuários indianos o celular é o único dispositivo, às vezes com um plano de dados modesto. Cada megabyte custa uma parte do público.\n\nTeste as Core Web Vitals nesse hardware. O AMP não é mais a resposta (o Google aposentou a maioria de suas vantagens na busca), mas a disciplina que ele impunha, páginas pequenas e rápidas, continua sendo exatamente a certa."
+          pt-pt: "Um telemóvel Android básico numa ligação lenta, não um telemóvel rápido em wifi. Para grande parte dos utilizadores indianos o telemóvel é o único dispositivo, por vezes com um plano de dados modesto. Cada megabyte custa uma parte do público.\n\nTeste as Core Web Vitals nesse hardware. O AMP já não é a resposta (a Google retirou a maioria das suas vantagens na pesquisa), mas a disciplina que impunha, páginas pequenas e rápidas, continua a ser exatamente a certa."
         confidence: 9
         reference:
           - docs/4-regional-markets/10-india/en.md
@@ -94,6 +143,13 @@ data:
         question:
           en: How are AI assistants changing Indian search?
           cn: AI 助手正在怎样改变印度搜索？
+          de: 'Wie verändern KI-Assistenten die Suche in Indien?'
+          es: '¿Cómo están cambiando los asistentes de IA la búsqueda en la India?'
+          ja: 'AI アシスタントはインドの検索をどう変えていますか？'
+          ko: 'AI 어시스턴트는 인도의 검색을 어떻게 바꾸고 있나요?'
+          pl: 'Jak asystenci AI zmieniają wyszukiwanie w Indiach?'
+          pt-br: 'Como os assistentes de IA estão mudando a busca na Índia?'
+          pt-pt: 'Como é que os assistentes de IA estão a mudar a pesquisa na Índia?'
         answer:
           en: |
             Not by taking share from Google — by taking queries from
@@ -115,6 +171,13 @@ data:
             对优化者：第零位的版面在变多；成为 AI 答案里被引用的那个来源，
             价值高于位置二的蓝链；在页面开头就给出问句式答案的内容，
             同时赢得语音层和 AI 层。
+          de: "Nicht, indem sie Google Marktanteile abnehmen, sondern indem sie der Suche selbst Anfragen wegnehmen. AI Overviews werden in Indien auf Englisch und Hindi ausgerollt; Indien gehört durchgehend zu den größten Märkten von ChatGPT; und sprachbasierte Assistenten in den Landessprachen erreichen Nutzer, für die das Tippen die Hürde war.\n\nFür Optimierer heißt das: Die Position-null-Flächen vervielfachen sich, als zitierte Quelle in einer KI-Antwort aufzutauchen ist mehr wert als ein blauer Link auf Platz zwei, und als Frage formulierte Antworten am Seitenanfang gewinnen sowohl die Sprachebene als auch die KI-Ebene."
+          es: "No quitándole cuota a Google, sino quitándole consultas a la búsqueda misma. Las AI Overviews se están desplegando en la India en inglés y hindi; la India es de forma constante uno de los mayores mercados de ChatGPT; y los asistentes de voz en lenguas vernáculas llegan a usuarios para quienes escribir era la barrera.\n\nPara quien optimiza: las superficies de posición cero se multiplican, ser la fuente citada en una respuesta de IA vale más que un enlace azul en la segunda posición, y las respuestas con forma de pregunta al comienzo de la página ganan tanto en la capa de voz como en la de IA."
+          ja: "Google のシェアを奪うのではなく、検索そのものからクエリを奪う形で変えています。AI Overviews はインドで英語とヒンディー語に展開されており、インドは常に ChatGPT の最大級の市場の一つです。また、現地語の音声中心のアシスタントが、文字入力が壁になっていたユーザーに届いています。\n\nSEO 担当者にとっては、ポジションゼロの表示面が増え続けること、AI の回答で引用元になるほうが2位の青いリンクより価値が高いこと、そしてページ冒頭に質問形式の回答を置くと音声レイヤーと AI レイヤーの両方で有利になることを意味します。"
+          ko: "Google의 점유율을 빼앗는 방식이 아니라, 검색 자체에서 쿼리를 가져가는 방식입니다. 인도에서는 AI Overviews가 영어와 힌디어로 확대되고 있고, 인도는 줄곧 ChatGPT의 가장 큰 시장 중 하나이며, 현지어 음성 중심 어시스턴트는 타이핑이 장벽이던 사용자에게 다가가고 있습니다.\n\n최적화 담당자에게는 포지션 제로 노출 영역이 늘어나고, AI 답변에서 인용되는 출처가 2위 파란 링크보다 가치가 크며, 페이지 도입부에 질문 형태의 답변을 두면 음성 레이어와 AI 레이어 모두에서 유리하다는 뜻입니다."
+          pl: "Nie przez odbieranie udziału Google, lecz przez odbieranie zapytań samemu wyszukiwaniu. AI Overviews są wdrażane w Indiach po angielsku i hindi; Indie to konsekwentnie jeden z największych rynków ChatGPT; a asystenci głosowi w językach lokalnych docierają do użytkowników, dla których barierą było pisanie.\n\nDla optymalizatora oznacza to: powierzchni pozycji zerowej przybywa, bycie cytowanym źródłem w odpowiedzi AI jest warte więcej niż niebieski link na drugim miejscu, a odpowiedzi w formie pytań na początku strony wygrywają zarówno w warstwie głosowej, jak i w warstwie AI."
+          pt-br: "Não tirando participação do Google, mas tirando consultas da própria busca. Os AI Overviews estão sendo lançados na Índia em inglês e hindi; a Índia é consistentemente um dos maiores mercados do ChatGPT; e assistentes por voz em idiomas locais alcançam usuários para quem digitar era a barreira.\n\nPara quem otimiza: as superfícies de posição zero se multiplicam, ser a fonte citada em uma resposta de IA vale mais do que um link azul na segunda posição, e respostas em formato de pergunta no início da página ganham tanto na camada de voz quanto na de IA."
+          pt-pt: "Não ao tirar quota à Google, mas ao tirar consultas à própria pesquisa. Os AI Overviews estão a ser lançados na Índia em inglês e hindi; a Índia é consistentemente um dos maiores mercados do ChatGPT; e os assistentes por voz em línguas locais chegam a utilizadores para quem escrever era a barreira.\n\nPara quem otimiza: as superfícies de posição zero multiplicam-se, ser a fonte citada numa resposta de IA vale mais do que uma ligação azul na segunda posição, e as respostas em formato de pergunta no início da página ganham tanto na camada de voz como na de IA."
         confidence: 8
         reference:
           - docs/4-regional-markets/10-india/en.md

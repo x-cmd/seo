@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: what-is-yandex
         question:
           en: What is Yandex?
           cn: 什么是 Yandex？
+          de: 'Was ist Yandex?'
+          es: '¿Qué es Yandex?'
+          ja: 'Yandexとは何ですか?'
+          ko: 'Yandex란 무엇인가요?'
+          pl: 'Czym jest Yandex?'
+          pt-br: 'O que é o Yandex?'
+          pt-pt: 'O que é o Yandex?'
         answer:
           en: The dominant Russian-language search engine (~60% Russian share in 2026). Operates Yandex.Search, Yandex.Webmaster, Yandex.Metrica, Yandex.Direct, YandexGPT.
           cn: 俄语搜索市场龙头（俄语搜索市占约 60%）。运营 Yandex.Search、Yandex.Webmaster、Yandex.Metrica、Yandex.Direct、YandexGPT。
+          de: 'Die dominierende russischsprachige Suchmaschine (2026 rund 60 % Marktanteil in Russland). Yandex betreibt Yandex.Search, Yandex.Webmaster, Yandex.Metrica, Yandex.Direct und YandexGPT.'
+          es: 'El buscador dominante en ruso (alrededor del 60 % de cuota en Rusia en 2026). Opera Yandex.Search, Yandex.Webmaster, Yandex.Metrica, Yandex.Direct y YandexGPT.'
+          ja: 'ロシア語圏で圧倒的なシェアを持つ検索エンジンです(2026年のロシア国内シェアは約60%)。Yandex.Search、Yandex.Webmaster、Yandex.Metrica、Yandex.Direct、YandexGPTを提供しています。'
+          ko: '러시아어권에서 압도적인 검색 엔진입니다(2026년 러시아 점유율 약 60%). Yandex.Search, Yandex.Webmaster, Yandex.Metrica, Yandex.Direct, YandexGPT를 운영합니다.'
+          pl: 'Dominująca rosyjskojęzyczna wyszukiwarka (ok. 60% udziału w rynku rosyjskim w 2026 roku). Prowadzi Yandex.Search, Yandex.Webmaster, Yandex.Metrica, Yandex.Direct i YandexGPT.'
+          pt-br: 'O mecanismo de busca dominante em língua russa (cerca de 60% de participação na Rússia em 2026). Opera o Yandex.Search, o Yandex.Webmaster, o Yandex.Metrica, o Yandex.Direct e o YandexGPT.'
+          pt-pt: 'O motor de pesquisa dominante em língua russa (cerca de 60 % de quota na Rússia em 2026). Gere o Yandex.Search, o Yandex.Webmaster, o Yandex.Metrica, o Yandex.Direct e o YandexGPT.'
         confidence: 9
         reference:
           - docs/2-global-engines/5-yandex/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How do I optimize for Yandex?
           cn: 如何为 Yandex 优化？
+          de: 'Wie optimiere ich für Yandex?'
+          es: '¿Cómo optimizo para Yandex?'
+          ja: 'Yandex向けに最適化するにはどうすればよいですか?'
+          ko: 'Yandex에 맞춰 최적화하려면 어떻게 하나요?'
+          pl: 'Jak zoptymalizować stronę pod Yandex?'
+          pt-br: 'Como otimizo para o Yandex?'
+          pt-pt: 'Como posso otimizar para o Yandex?'
         answer:
           en: Russian-language content for Russian audiences; verify site in Yandex.Webmaster and submit sitemap; install Yandex.Metrica on every page; build .ru / .рф backlinks; allow YandexBot in robots.txt.
           cn: 为俄语受众提供俄语内容；在 Yandex.Webmaster 验证站点并提交 sitemap；所有页面安装 Yandex.Metrica；积累 .ru / .рф 反向链接；在 robots.txt 允许 YandexBot。
+          de: 'Russischsprachige Inhalte für ein russischsprachiges Publikum; die Website in Yandex.Webmaster verifizieren und eine Sitemap einreichen; Yandex.Metrica auf jeder Seite einbinden; Backlinks von .ru- und .рф-Domains aufbauen; YandexBot in der robots.txt zulassen.'
+          es: 'Contenido en ruso para audiencia rusa; verifica el sitio en Yandex.Webmaster y envía el sitemap; instala Yandex.Metrica en todas las páginas; consigue backlinks de dominios .ru / .рф; permite YandexBot en robots.txt.'
+          ja: 'ロシア語圏のユーザー向けにロシア語でコンテンツを作成します。Yandex.Webmasterでサイトの所有権を確認してサイトマップを送信し、すべてのページにYandex.Metricaを設置し、.ru / .рф ドメインからの被リンクを獲得し、robots.txtでYandexBotを許可します。'
+          ko: '러시아어 이용자를 위해 러시아어로 콘텐츠를 작성하고, Yandex.Webmaster에서 사이트를 인증한 뒤 사이트맵을 제출하세요. 모든 페이지에 Yandex.Metrica를 설치하고, .ru / .рф 도메인의 백링크를 확보하며, robots.txt에서 YandexBot을 허용해야 합니다.'
+          pl: 'Treści w języku rosyjskim dla rosyjskojęzycznych odbiorców; weryfikacja witryny w Yandex.Webmaster i zgłoszenie mapy witryny; instalacja Yandex.Metrica na każdej podstronie; budowanie linków zwrotnych z domen .ru / .рф; zezwolenie dla YandexBot w pliku robots.txt.'
+          pt-br: 'Conteúdo em russo para o público russo; verifique o site no Yandex.Webmaster e envie o sitemap; instale o Yandex.Metrica em todas as páginas; construa backlinks de domínios .ru / .рф; permita o YandexBot no robots.txt.'
+          pt-pt: 'Conteúdo em russo para o público russo; verifique o site no Yandex.Webmaster e submeta o sitemap; instale o Yandex.Metrica em todas as páginas; construa backlinks de domínios .ru / .рф; permita o YandexBot no robots.txt.'
         confidence: 8
         reference:
           - docs/2-global-engines/5-yandex/en.md
@@ -31,14 +66,35 @@ data:
   - name:
       en: tools
       cn: 工具
+      de: 'Tools'
+      es: 'Herramientas'
+      ja: 'ツール'
+      ko: '도구'
+      pl: 'Narzędzia'
+      pt-br: 'Ferramentas'
+      pt-pt: 'Ferramentas'
     qa:
       - id: yandex-webmaster
         question:
           en: What is Yandex.Webmaster?
           cn: 什么是 Yandex.Webmaster？
+          de: 'Was ist Yandex.Webmaster?'
+          es: '¿Qué es Yandex.Webmaster?'
+          ja: 'Yandex.Webmasterとは何ですか?'
+          ko: 'Yandex.Webmaster란 무엇인가요?'
+          pl: 'Czym jest Yandex.Webmaster?'
+          pt-br: 'O que é o Yandex.Webmaster?'
+          pt-pt: 'O que é o Yandex.Webmaster?'
         answer:
           en: Yandex's free webmaster tool at webmaster.yandex.com — verify site ownership, submit sitemaps, monitor indexing, check mobile-friendliness, inspect crawl issues.
           cn: Yandex 的免费站长工具——验证站点所有权、提交 sitemap、监控收录、检查移动友好性、查看抓取问题。
+          de: 'Das kostenlose Webmaster-Tool von Yandex unter webmaster.yandex.com – damit verifizierst du die Inhaberschaft der Website, reichst Sitemaps ein, überwachst die Indexierung, prüfst die Mobilfreundlichkeit und untersuchst Crawling-Probleme.'
+          es: 'La herramienta gratuita para webmasters de Yandex en webmaster.yandex.com: permite verificar la propiedad del sitio, enviar sitemaps, supervisar la indexación, comprobar la compatibilidad con móviles e inspeccionar problemas de rastreo.'
+          ja: 'webmaster.yandex.com で提供されている、Yandexの無料のウェブマスター向けツールです。サイトの所有権の確認、サイトマップの送信、インデックス登録状況の監視、モバイルフレンドリーの確認、クロールの問題の調査ができます。'
+          ko: 'webmaster.yandex.com에서 제공하는 Yandex의 무료 웹마스터 도구입니다. 사이트 소유권 인증, 사이트맵 제출, 색인 모니터링, 모바일 친화성 확인, 크롤링 문제 점검을 할 수 있습니다.'
+          pl: 'Bezpłatne narzędzie Yandex dla webmasterów, dostępne pod adresem webmaster.yandex.com – pozwala zweryfikować własność witryny, zgłaszać mapy witryny, monitorować indeksowanie, sprawdzać dostosowanie do urządzeń mobilnych i analizować problemy z crawlowaniem.'
+          pt-br: 'A ferramenta gratuita do Yandex para webmasters em webmaster.yandex.com: permite verificar a propriedade do site, enviar sitemaps, monitorar a indexação, checar a compatibilidade com dispositivos móveis e inspecionar problemas de rastreamento.'
+          pt-pt: 'A ferramenta gratuita do Yandex para webmasters em webmaster.yandex.com: permite verificar a propriedade do site, submeter sitemaps, monitorizar a indexação, verificar a compatibilidade com dispositivos móveis e inspecionar problemas de rastreio.'
         confidence: 9
         reference:
           - docs/2-global-engines/5-yandex/en.md
@@ -47,9 +103,23 @@ data:
         question:
           en: What is Yandex.Metrica and why does it matter for SEO?
           cn: 什么是 Yandex.Metrica？为什么它对 SEO 重要？
+          de: 'Was ist Yandex.Metrica und warum ist sie für SEO wichtig?'
+          es: '¿Qué es Yandex.Metrica y por qué importa para el SEO?'
+          ja: 'Yandex.Metricaとは何ですか?SEOにとってなぜ重要ですか?'
+          ko: 'Yandex.Metrica란 무엇이며 SEO에서 왜 중요한가요?'
+          pl: 'Czym jest Yandex.Metrica i dlaczego ma znaczenie dla SEO?'
+          pt-br: 'O que é o Yandex.Metrica e por que ele importa para o SEO?'
+          pt-pt: 'O que é o Yandex.Metrica e porque é importante para o SEO?'
         answer:
           en: Yandex's free web analytics. Unlike Google Analytics, Yandex.Metrica data (bounce rate, time on site, page depth) can influence Yandex search ranking — behavioral signals feed back into the algorithm.
           cn: Yandex 的免费网站分析。与 Google Analytics 不同，Yandex.Metrica 数据（跳出率、停留时间、浏览深度）会影响 Yandex 搜索排名——行为信号回流到算法。
+          de: 'Die kostenlose Webanalyse von Yandex. Anders als bei Google Analytics können die Daten von Yandex.Metrica (Absprungrate, Verweildauer, Seitentiefe) das Ranking in der Yandex-Suche beeinflussen – Verhaltenssignale fließen in den Algorithmus zurück.'
+          es: 'La analítica web gratuita de Yandex. A diferencia de Google Analytics, los datos de Yandex.Metrica (tasa de rebote, tiempo en el sitio, profundidad de página) pueden influir en el posicionamiento en la búsqueda de Yandex: las señales de comportamiento retroalimentan el algoritmo.'
+          ja: 'Yandexが提供する無料のウェブ解析ツールです。Google Analyticsとは異なり、Yandex.Metricaのデータ(直帰率、サイト滞在時間、ページ階層の深さ)がYandex検索のランキングに影響することがあります。行動シグナルがアルゴリズムにフィードバックされるためです。'
+          ko: 'Yandex의 무료 웹 분석 서비스입니다. Google Analytics와 달리 Yandex.Metrica의 데이터(이탈률, 사이트 체류 시간, 페이지 깊이)가 Yandex 검색 순위에 영향을 줄 수 있습니다. 행동 신호가 알고리즘에 다시 반영되기 때문입니다.'
+          pl: 'Bezpłatne narzędzie analityki internetowej Yandex. W przeciwieństwie do Google Analytics dane z Yandex.Metrica (współczynnik odrzuceń, czas na stronie, głębokość wizyty) mogą wpływać na pozycje w wyszukiwarce Yandex – sygnały behawioralne wracają do algorytmu.'
+          pt-br: 'A análise web gratuita do Yandex. Ao contrário do Google Analytics, os dados do Yandex.Metrica (taxa de rejeição, tempo no site, profundidade de página) podem influenciar o ranqueamento na busca do Yandex: os sinais comportamentais realimentam o algoritmo.'
+          pt-pt: 'A análise web gratuita do Yandex. Ao contrário do Google Analytics, os dados do Yandex.Metrica (taxa de rejeição, tempo no site, profundidade de página) podem influenciar a classificação na pesquisa do Yandex: os sinais comportamentais realimentam o algoritmo.'
         confidence: 8
         reference:
           - docs/2-global-engines/5-yandex/en.md
@@ -57,14 +127,35 @@ data:
   - name:
       en: vs google
       cn: vs google
+      de: 'Vergleich mit Google'
+      es: 'Frente a Google'
+      ja: 'Googleとの比較'
+      ko: 'Google과의 비교'
+      pl: 'W porównaniu z Google'
+      pt-br: 'Comparação com o Google'
+      pt-pt: 'Comparação com a Google'
     qa:
       - id: yandex-vs-google
         question:
           en: How is Yandex SEO different from Google SEO?
           cn: Yandex SEO 与 Google SEO 有何不同？
+          de: 'Wie unterscheidet sich SEO für Yandex von SEO für Google?'
+          es: '¿En qué se diferencia el SEO para Yandex del SEO para Google?'
+          ja: 'Yandex向けSEOとGoogle向けSEOはどう違いますか?'
+          ko: 'Yandex SEO는 Google SEO와 어떻게 다른가요?'
+          pl: 'Czym SEO pod Yandex różni się od SEO pod Google?'
+          pt-br: 'Como o SEO para Yandex difere do SEO para Google?'
+          pt-pt: 'Em que difere o SEO para o Yandex do SEO para a Google?'
         answer:
           en: Yandex weighs behavioral signals (Yandex.Metrica data) and geo-targeting (host IP + .ru / .рф TLD) more heavily; no ICP-style filing required; Russian-language NLP is much stronger on Yandex.
           cn: Yandex 比 Google 更看重行为信号（Yandex.Metrica 数据）与地理位置（主机 IP + .ru / .рф TLD）；无需 ICP 类备案；Yandex 的俄语 NLP 显著更强。
+          de: 'Yandex gewichtet Verhaltenssignale (Daten aus Yandex.Metrica) und Geotargeting (Host-IP + .ru- / .рф-TLD) stärker; eine ICP-artige Registrierung ist nicht erforderlich; die Verarbeitung der russischen Sprache (NLP) ist bei Yandex deutlich stärker.'
+          es: 'Yandex da más peso a las señales de comportamiento (datos de Yandex.Metrica) y a la segmentación geográfica (IP del host + TLD .ru / .рф); no exige un registro de tipo ICP; su PLN para el ruso es mucho más sólido.'
+          ja: 'Yandexは行動シグナル(Yandex.Metricaのデータ)とジオターゲティング(ホストのIP + .ru / .рф のTLD)をより重く評価します。ICP型の届出は不要で、ロシア語の自然言語処理もYandexのほうがはるかに優れています。'
+          ko: 'Yandex는 행동 신호(Yandex.Metrica 데이터)와 지역 타기팅(호스트 IP + .ru / .рф TLD)을 더 비중 있게 평가합니다. ICP 같은 등록 절차가 필요 없고, 러시아어 자연어 처리 수준도 Yandex가 훨씬 뛰어납니다.'
+          pl: 'Yandex przywiązuje większą wagę do sygnałów behawioralnych (dane z Yandex.Metrica) i geotargetowania (IP hosta + domena .ru / .рф); nie wymaga rejestracji w stylu ICP; przetwarzanie języka rosyjskiego (NLP) jest w Yandex znacznie silniejsze.'
+          pt-br: 'O Yandex dá mais peso a sinais comportamentais (dados do Yandex.Metrica) e à segmentação geográfica (IP do host + TLD .ru / .рф); não exige registro no estilo ICP; o PLN para o russo é muito mais forte no Yandex.'
+          pt-pt: 'O Yandex dá mais peso a sinais comportamentais (dados do Yandex.Metrica) e à segmentação geográfica (IP do anfitrião + TLD .ru / .рф); não exige registo ao estilo ICP; o PLN para russo é muito mais forte no Yandex.'
         confidence: 8
         reference:
           - docs/2-global-engines/5-yandex/en.md

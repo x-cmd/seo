@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: japan-market-share
         question:
           en: What is Japan's search engine market share?
           cn: 日本搜索引擎的市场份额是多少？
+          de: 'Wie groß sind die Marktanteile der Suchmaschinen in Japan?'
+          es: '¿Cuál es la cuota de mercado de los motores de búsqueda en Japón?'
+          ja: '日本の検索エンジンのシェアはどのくらいですか？'
+          ko: '일본 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jaki jest udział wyszukiwarek w rynku w Japonii?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca no Japão?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa no Japão?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Google
@@ -27,6 +41,13 @@ data:
             设备拆分比总量更重要。移动端：Google 85.0%、Yahoo! JAPAN 12.2%、
             Bing 0.7%。桌面端：Google 73.2%、Bing 19.0%、Yahoo! JAPAN 6.1%。
             Bing 在日本的份额是随 Windows 和 Edge 一起送来的桌面现象。
+          de: "Jahresdurchschnitte 2025, alle Geräte, laut StatCounter: Google 79,5 %, Yahoo! JAPAN 9,4 %, Bing 9,2 %, DuckDuckGo 0,6 %, Yandex 0,6 %, CocCoc 0,4 %.\n\nDie Aufteilung nach Geräten ist aufschlussreicher als die Gesamtzahl. Mobil: Google 85,0 %, Yahoo! JAPAN 12,2 %, Bing 0,7 %. Desktop: Google 73,2 %, Bing 19,0 %, Yahoo! JAPAN 6,1 %. Bings Anteil in Japan ist ein Desktop-Phänomen, das mit Windows und Edge kommt."
+          es: "Promedios de todo 2025, todos los dispositivos, según StatCounter: Google 79,5 %, Yahoo! JAPAN 9,4 %, Bing 9,2 %, DuckDuckGo 0,6 %, Yandex 0,6 %, CocCoc 0,4 %.\n\nEl reparto por dispositivo importa más que la cifra global. Móvil: Google 85,0 %, Yahoo! JAPAN 12,2 %, Bing 0,7 %. Escritorio: Google 73,2 %, Bing 19,0 %, Yahoo! JAPAN 6,1 %. La cuota de Bing en Japón es un fenómeno de escritorio que llega con Windows y Edge."
+          ja: "StatCounterによる2025年通年の平均値（全デバイス）は、Google 79.5%、Yahoo! JAPAN 9.4%、Bing 9.2%、DuckDuckGo 0.6%、Yandex 0.6%、CocCoc 0.4%です。\n\n全体の数字よりも、デバイス別の内訳のほうが重要です。モバイルはGoogle 85.0%、Yahoo! JAPAN 12.2%、Bing 0.7%。デスクトップはGoogle 73.2%、Bing 19.0%、Yahoo! JAPAN 6.1%です。日本におけるBingのシェアは、WindowsとEdgeに付随して生じるデスクトップ特有の現象です。"
+          ko: "StatCounter 기준 2025년 연평균(전 기기)은 Google 79.5%, Yahoo! JAPAN 9.4%, Bing 9.2%, DuckDuckGo 0.6%, Yandex 0.6%, CocCoc 0.4%입니다.\n\n전체 수치보다 기기별 구성이 더 중요합니다. 모바일은 Google 85.0%, Yahoo! JAPAN 12.2%, Bing 0.7%이고, 데스크톱은 Google 73.2%, Bing 19.0%, Yahoo! JAPAN 6.1%입니다. 일본에서 Bing의 점유율은 Windows와 Edge에 딸려 오는 데스크톱 현상입니다."
+          pl: "Średnie roczne za 2025 r., wszystkie urządzenia, według StatCounter: Google 79,5%, Yahoo! JAPAN 9,4%, Bing 9,2%, DuckDuckGo 0,6%, Yandex 0,6%, CocCoc 0,4%.\n\nPodział według urządzeń jest ważniejszy niż wynik ogólny. Mobile: Google 85,0%, Yahoo! JAPAN 12,2%, Bing 0,7%. Desktop: Google 73,2%, Bing 19,0%, Yahoo! JAPAN 6,1%. Udział Binga w Japonii to zjawisko desktopowe, które wynika z Windows i Edge."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 79,5%, Yahoo! JAPAN 9,4%, Bing 9,2%, DuckDuckGo 0,6%, Yandex 0,6%, CocCoc 0,4%.\n\nA divisão por dispositivo importa mais do que o número geral. Celular: Google 85,0%, Yahoo! JAPAN 12,2%, Bing 0,7%. Desktop: Google 73,2%, Bing 19,0%, Yahoo! JAPAN 6,1%. A participação do Bing no Japão é um fenômeno de desktop, que vem com o Windows e o Edge."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 79,5%, Yahoo! JAPAN 9,4%, Bing 9,2%, DuckDuckGo 0,6%, Yandex 0,6%, CocCoc 0,4%.\n\nA divisão por dispositivo importa mais do que o valor global. Telemóvel: Google 85,0%, Yahoo! JAPAN 12,2%, Bing 0,7%. Computador: Google 73,2%, Bing 19,0%, Yahoo! JAPAN 6,1%. A quota do Bing no Japão é um fenómeno de computador, que vem com o Windows e o Edge."
         confidence: 9
         reference:
           - docs/4-regional-markets/3-japan/en.md
@@ -36,6 +57,13 @@ data:
         question:
           en: Does Yahoo! JAPAN use Google's search results?
           cn: Yahoo! JAPAN 用的是 Google 的搜索结果吗？
+          de: 'Nutzt Yahoo! JAPAN die Suchergebnisse von Google?'
+          es: '¿Yahoo! JAPAN usa los resultados de búsqueda de Google?'
+          ja: 'Yahoo! JAPANはGoogleの検索結果を使っていますか？'
+          ko: 'Yahoo! JAPAN은 Google의 검색 결과를 사용하나요?'
+          pl: 'Czy Yahoo! JAPAN korzysta z wyników wyszukiwania Google?'
+          pt-br: 'O Yahoo! JAPAN usa os resultados de busca do Google?'
+          pt-pt: 'O Yahoo! JAPAN usa os resultados de pesquisa do Google?'
         answer:
           en: |
             Yes, and this is the most useful fact about Japanese search.
@@ -59,6 +87,13 @@ data:
             所以你的 Google 排名本来就是你的 Yahoo! JAPAN 排名，也正因为
             没有独立索引需要提交，所以没有 Yahoo! JAPAN 站长工具。不同的是
             界面、叠在上面的垂直服务，以及由不同版式带来的点击率。
+          de: "Ja, und das ist die nützlichste Tatsache über die japanische Suche. Seit 2010 nutzt Yahoo! JAPAN für seine organischen Ergebnisse den Index von Google, im Rahmen einer von der japanischen Aufsichtsbehörde genehmigten Partnerschaft. Es ist keine Metasuche – es fragt keine anderen Suchmaschinen ab und führt keine Antworten zusammen –, sondern der Google-Index mit einem anderen Produkt drumherum.\n\nDein Google-Ranking ist also bereits dein Yahoo!-JAPAN-Ranking, und es gibt kein Webmaster-Tool für Yahoo! JAPAN, weil es keinen eigenen Index zum Einreichen gibt. Unterschiede bestehen bei der Oberfläche, den darübergelegten vertikalen Diensten und der Klickrate, die sich aus dem anderen Layout ergibt."
+          es: "Sí, y es el dato más útil sobre la búsqueda en Japón. Desde 2010, Yahoo! JAPAN usa el índice de Google para sus resultados orgánicos, en virtud de una alianza aprobada por el regulador japonés. No es un metabuscador (no consulta otros motores ni combina respuestas): es el índice de Google con un producto distinto alrededor.\n\nAsí que tu posición en Google ya es tu posición en Yahoo! JAPAN, y no existe una herramienta para webmasters de Yahoo! JAPAN porque no hay un índice aparte al que enviar nada. Lo que cambia es la interfaz, los servicios verticales superpuestos y el porcentaje de clics que se deriva de un diseño distinto."
+          ja: "はい。これは日本の検索について最も役立つ事実です。Yahoo! JAPANは2010年から、日本の規制当局が承認した提携に基づき、オーガニック検索結果にGoogleのインデックスを利用しています。他の検索エンジンに問い合わせて回答を統合するメタ検索ではなく、Googleのインデックスに別のプロダクトを被せたものです。\n\nそのため、Googleでの順位がそのままYahoo! JAPANでの順位になります。送信先となる独立したインデックスがないので、Yahoo! JAPAN用のウェブマスターツールもありません。違いは、インターフェース、その上に載るバーティカルなサービス、そしてレイアウトの違いから生じるクリック率です。"
+          ko: "네. 일본 검색에서 가장 유용한 사실입니다. Yahoo! JAPAN은 2010년부터 일본 규제 당국이 승인한 제휴에 따라 오가닉 결과에 Google의 색인을 사용합니다. 다른 엔진에 질의해 답을 합치는 메타 검색이 아니라, Google의 색인에 다른 제품을 씌운 것입니다.\n\n따라서 Google 순위가 곧 Yahoo! JAPAN 순위이며, 제출할 별도 색인이 없으므로 Yahoo! JAPAN 웹마스터 도구도 없습니다. 달라지는 것은 인터페이스, 그 위에 얹힌 버티컬 서비스, 그리고 다른 레이아웃에서 비롯되는 클릭률입니다."
+          pl: "Tak, i to najbardziej użyteczny fakt o japońskim wyszukiwaniu. Od 2010 r. Yahoo! JAPAN korzysta w wynikach organicznych z indeksu Google, na podstawie partnerstwa zatwierdzonego przez japońskiego regulatora. To nie jest metawyszukiwarka – nie odpytuje innych wyszukiwarek i nie łączy odpowiedzi – to indeks Google z innym produktem wokół niego.\n\nTwoja pozycja w Google jest więc już Twoją pozycją w Yahoo! JAPAN, a narzędzia dla webmasterów Yahoo! JAPAN nie ma, bo nie ma osobnego indeksu, do którego można coś zgłaszać. Różnią się interfejs, nałożone na niego usługi wertykalne oraz współczynnik klikalności wynikający z innego układu."
+          pt-br: "Sim, e esse é o fato mais útil sobre a busca no Japão. Desde 2010, o Yahoo! JAPAN usa o índice do Google para seus resultados orgânicos, por meio de uma parceria aprovada pelo regulador japonês. Não é uma metabusca (não consulta outros mecanismos nem combina respostas): é o índice do Google com um produto diferente em volta.\n\nPortanto, seu ranqueamento no Google já é seu ranqueamento no Yahoo! JAPAN, e não existe ferramenta para webmasters do Yahoo! JAPAN porque não há um índice separado para enviar. O que muda é a interface, os serviços verticais por cima e a taxa de cliques que decorre de um layout diferente."
+          pt-pt: "Sim, e este é o facto mais útil sobre a pesquisa no Japão. Desde 2010, o Yahoo! JAPAN usa o índice do Google nos seus resultados orgânicos, ao abrigo de uma parceria aprovada pelo regulador japonês. Não é uma metapesquisa (não consulta outros motores nem combina respostas): é o índice do Google com um produto diferente à volta.\n\nPortanto, a sua classificação no Google já é a sua classificação no Yahoo! JAPAN, e não existe uma ferramenta para webmasters do Yahoo! JAPAN porque não há um índice separado onde submeter. O que muda é a interface, os serviços verticais por cima e a taxa de cliques que resulta de um esquema diferente."
         confidence: 9
         reference:
           - docs/4-regional-markets/3-japan/en.md
@@ -68,6 +103,13 @@ data:
         question:
           en: What did Japan's Mobile Software Competition Act change?
           cn: 日本的移动软件竞争法改变了什么？
+          de: 'Was hat das japanische Mobile Software Competition Act geändert?'
+          es: '¿Qué cambió la Ley de Competencia de Software Móvil de Japón?'
+          ja: '日本のスマホソフトウェア競争促進法は何を変えましたか？'
+          ko: '일본의 모바일 소프트웨어 경쟁 촉진법은 무엇을 바꾸었나요?'
+          pl: 'Co zmieniła japońska ustawa o konkurencji w oprogramowaniu mobilnym (Mobile Software Competition Act)?'
+          pt-br: 'O que a Lei de Concorrência de Software Móvel do Japão mudou?'
+          pt-pt: 'O que mudou com a Lei de Concorrência de Software Móvel do Japão?'
         answer:
           en: |
             It changed who gets to be the default search engine on a phone.
@@ -92,6 +134,13 @@ data:
             过去很多年，日本移动搜索份额是「设置」而不是「选择」。现在
             原则上变得可以被争夺——这不等于 Google 要丢掉日本，但意味着
             Google 下面的地板变成了一个政策问题。
+          de: "Es hat geändert, wer auf dem Smartphone die Standardsuchmaschine sein darf. Das Gesetz trat im Dezember 2025 in Kraft. Apple lieferte mit iOS 26.2 im November 2025, noch vor dem Gesetz, in Japan einen Auswahlbildschirm für die Safari-Suchmaschine aus; auch Android zeigt jetzt einen Auswahlbildschirm für Browser und Such-App. Die JFTC veröffentlichte ihre ersten Compliance-Berichte und ordnete an, dass Google Praktiken unterlässt, die Wettbewerber bei Vorinstallation und Standardeinstellungen benachteiligen.\n\nJahrelang war der Marktanteil der mobilen Suche in Japan eine Voreinstellung und keine Wahl. Jetzt ist er im Prinzip angreifbar – das heißt nicht, dass Google Japan bald verliert, aber der Boden unter Google ist nun eine politische Frage."
+          es: "Cambió quién puede ser el motor de búsqueda predeterminado en un teléfono. La ley entró en vigor en diciembre de 2025. Apple lanzó en Japón una pantalla de elección de motor de búsqueda de Safari con iOS 26.2 en noviembre de 2025, antes de la ley; Android también muestra ahora una pantalla de elección de navegador y aplicación de búsqueda. La JFTC emitió sus primeros informes de cumplimiento y ordenó a Google que dejara de aplicar prácticas que perjudican a sus rivales en preinstalación y valores predeterminados.\n\nDurante años, la cuota de búsqueda móvil en Japón fue un ajuste y no una elección. Ahora es disputable en principio: eso no significa que Google vaya a perder Japón, pero sí que el suelo bajo Google es ahora una cuestión de política regulatoria."
+          ja: "スマートフォンで誰がデフォルトの検索エンジンになれるかが変わりました。同法は2025年12月に施行されました。Appleは法施行に先立つ2025年11月、iOS 26.2で日本向けにSafariの検索エンジン選択画面を提供しました。Androidでも、ブラウザーと検索アプリの選択画面が表示されるようになっています。公正取引委員会は最初のコンプライアンス報告を受け、プリインストールやデフォルト設定で競合を不利にする行為をやめるようGoogleに命じました。\n\n長年、日本のモバイル検索シェアは「選択」ではなく「初期設定」でした。今では原理的に競争可能になっています。Googleが日本を失うという意味ではありませんが、Googleのシェアの下支えが政策上の問題になったということです。"
+          ko: "스마트폰에서 어떤 검색 엔진이 기본값이 될 수 있는지가 바뀌었습니다. 이 법은 2025년 12월에 시행되었습니다. Apple은 법 시행에 앞선 2025년 11월 iOS 26.2와 함께 일본에 Safari 검색 엔진 선택 화면을 도입했고, Android에서도 이제 브라우저 및 검색 앱 선택 화면이 표시됩니다. 일본 공정거래위원회(JFTC)는 첫 준수 보고서를 받았으며, 사전 설치와 기본값 설정에서 경쟁사를 불리하게 만드는 관행을 중단하도록 Google에 명령했습니다.\n\n수년 동안 일본의 모바일 검색 점유율은 선택이 아니라 설정값이었습니다. 이제는 원칙적으로 경쟁이 가능해졌습니다. Google이 곧 일본을 잃는다는 뜻은 아니지만, Google의 점유율을 받치던 바닥이 이제 정책의 문제가 되었다는 뜻입니다."
+          pl: "Zmieniła to, kto może być domyślną wyszukiwarką w telefonie. Ustawa weszła w życie w grudniu 2025 r. Apple wprowadziło w Japonii ekran wyboru wyszukiwarki w Safari wraz z iOS 26.2 w listopadzie 2025 r., jeszcze przed wejściem ustawy w życie; Android również pokazuje teraz ekran wyboru przeglądarki i aplikacji wyszukiwania. Japońska komisja ds. uczciwego handlu (JFTC) opublikowała pierwsze raporty o zgodności i nakazała Google zaprzestania praktyk stawiających konkurentów w niekorzystnej sytuacji w zakresie preinstalacji i ustawień domyślnych.\n\nPrzez lata udział w japońskim wyszukiwaniu mobilnym był ustawieniem, a nie wyborem. Teraz co do zasady można o niego walczyć – nie znaczy to, że Google zaraz straci Japonię, ale podłoże pod pozycją Google stało się kwestią polityczną."
+          pt-br: "Mudou quem pode ser o mecanismo de busca padrão em um celular. A lei entrou em vigor em dezembro de 2025. A Apple lançou no Japão uma tela de escolha de mecanismo de busca do Safari com o iOS 26.2, em novembro de 2025, antes da lei; o Android também passou a exibir uma tela de escolha de navegador e app de busca. A JFTC emitiu seus primeiros relatórios de conformidade e ordenou que o Google parasse com práticas que colocam rivais em desvantagem na pré-instalação e nos padrões.\n\nDurante anos, a participação na busca móvel no Japão foi uma configuração, e não uma escolha. Agora ela é, em princípio, disputável. Isso não significa que o Google vá perder o Japão, mas que o chão sob o Google passou a ser uma questão de política."
+          pt-pt: "Mudou quem pode ser o motor de pesquisa predefinido num telemóvel. A lei entrou em vigor em dezembro de 2025. A Apple lançou no Japão um ecrã de escolha de motor de pesquisa do Safari com o iOS 26.2, em novembro de 2025, antes da lei; o Android também passou a mostrar um ecrã de escolha de navegador e aplicação de pesquisa. A JFTC emitiu os seus primeiros relatórios de conformidade e ordenou que a Google deixasse de aplicar práticas que colocam os concorrentes em desvantagem na pré-instalação e nas predefinições.\n\nDurante anos, a quota da pesquisa móvel no Japão foi uma configuração e não uma escolha. Agora é, em princípio, disputável. Isso não significa que a Google vá perder o Japão, mas que o chão sob a Google passou a ser uma questão de política."
         confidence: 9
         reference:
           - docs/4-regional-markets/3-japan/en.md
@@ -101,6 +150,13 @@ data:
         question:
           en: What happened to goo, BIGLOBE and OCN search in Japan?
           cn: 日本的 goo、BIGLOBE、OCN 搜索怎么样了？
+          de: 'Was ist aus goo, BIGLOBE und OCN Search in Japan geworden?'
+          es: '¿Qué pasó con las búsquedas de goo, BIGLOBE y OCN en Japón?'
+          ja: 'goo、BIGLOBE、OCNの検索は日本でどうなりましたか？'
+          ko: '일본의 goo, BIGLOBE, OCN 검색은 어떻게 되었나요?'
+          pl: 'Co stało się z wyszukiwarkami goo, BIGLOBE i OCN w Japonii?'
+          pt-br: 'O que aconteceu com as buscas goo, BIGLOBE e OCN no Japão?'
+          pt-pt: 'O que aconteceu com as pesquisas goo, BIGLOBE e OCN no Japão?'
         answer:
           en: |
             They are effectively gone as search engines. The goo portal
@@ -120,6 +176,13 @@ data:
 
             既然没有独立的索引可以进，「去优化运营商引擎」在日本已经
             不是一个任务了。
+          de: "Als Suchmaschinen sind sie praktisch verschwunden. Der goo-Portaldienst wurde im November 2025 eingestellt, und die Suchprodukte der Mobilfunkanbieter – goo (KDDI/au), BIGLOBE (SoftBank) und OCN (NTT Docomo) – sind weitgehend zu Weiterleitungen auf Yahoo! JAPAN oder Google geworden.\n\nDa es keinen eigenen Index mehr gibt, in dem man gefunden werden könnte, ist „für die Provider-Suchmaschine optimieren“ auf dem japanischen Markt keine Aufgabe mehr."
+          es: "Han desaparecido en la práctica como motores de búsqueda. El servicio de portal goo terminó en noviembre de 2025, y los productos de búsqueda de los operadores (goo de KDDI/au, BIGLOBE de SoftBank y OCN de NTT Docomo) se han convertido en gran medida en redirecciones a Yahoo! JAPAN o Google.\n\nComo ya no queda un índice aparte en el que aparecer, «optimizar para el motor del operador» ya no es una tarea en el mercado japonés."
+          ja: "検索エンジンとしては事実上姿を消しました。gooのポータルサービスは2025年11月に終了し、キャリア系の検索サービスであるgoo（KDDI/au）、BIGLOBE（ソフトバンク）、OCN（NTTドコモ）も、大半がYahoo! JAPANまたはGoogleへのリダイレクトに集約されています。\n\n見つけてもらうための独立したインデックスがもう残っていないため、「キャリアの検索エンジン向けに最適化する」ことは、日本市場ではもはや作業項目ではありません。"
+          ko: "검색 엔진으로서는 사실상 사라졌습니다. goo 포털 서비스는 2025년 11월에 종료되었고, 통신사 검색 서비스인 goo(KDDI/au), BIGLOBE(SoftBank), OCN(NTT Docomo)도 대부분 Yahoo! JAPAN 또는 Google로 연결되는 리디렉션으로 통합되었습니다.\n\n노출될 수 있는 별도 색인이 더는 남아 있지 않으므로, '통신사 검색 엔진에 맞춰 최적화'하는 일은 일본 시장에서 더 이상 할 일이 아닙니다."
+          pl: "Jako wyszukiwarki praktycznie zniknęły. Portal goo zakończył działalność w listopadzie 2025 r., a wyszukiwarki operatorów – goo (KDDI/au), BIGLOBE (SoftBank) i OCN (NTT Docomo) – w większości zamieniły się w przekierowania do Yahoo! JAPAN lub Google.\n\nSkoro nie ma już osobnego indeksu, w którym można by się znaleźć, „optymalizacja pod wyszukiwarkę operatora” nie jest już zadaniem na rynku japońskim."
+          pt-br: "Como mecanismos de busca, praticamente sumiram. O serviço de portal goo foi encerrado em novembro de 2025, e os produtos de busca das operadoras (goo da KDDI/au, BIGLOBE da SoftBank e OCN da NTT Docomo) viraram, em grande parte, redirecionamentos para o Yahoo! JAPAN ou o Google.\n\nComo não resta um índice separado em que ser encontrado, \"otimizar para o mecanismo da operadora\" deixou de ser uma tarefa no mercado japonês."
+          pt-pt: "Como motores de pesquisa, praticamente desapareceram. O serviço de portal goo foi encerrado em novembro de 2025, e os produtos de pesquisa das operadoras (goo da KDDI/au, BIGLOBE da SoftBank e OCN da NTT Docomo) converteram-se, em grande parte, em redirecionamentos para o Yahoo! JAPAN ou o Google.\n\nComo já não resta um índice separado onde ser encontrado, «otimizar para o motor da operadora» deixou de ser uma tarefa no mercado japonês."
         confidence: 8
         reference:
           - docs/4-regional-markets/3-japan/en.md
@@ -129,6 +192,13 @@ data:
         question:
           en: Could Yahoo! JAPAN drop Google?
           cn: Yahoo! JAPAN 会放弃 Google 吗？
+          de: 'Könnte Yahoo! JAPAN Google fallen lassen?'
+          es: '¿Podría Yahoo! JAPAN dejar Google?'
+          ja: 'Yahoo! JAPANがGoogleをやめる可能性はありますか？'
+          ko: 'Yahoo! JAPAN이 Google을 버릴 수 있나요?'
+          pl: 'Czy Yahoo! JAPAN mogłoby zrezygnować z Google?'
+          pt-br: 'O Yahoo! JAPAN poderia abandonar o Google?'
+          pt-pt: 'O Yahoo! JAPAN poderia deixar o Google?'
         answer:
           en: |
             It has been signalled but has not happened. LINE Yahoo — the
@@ -150,6 +220,13 @@ data:
 
             目前市场还没有变化。但如果真发生，日本会成为第一个「外资引擎
             靠自己的索引拿到两位数份额」的市场。
+          de: "Es wurde signalisiert, ist aber nicht passiert. LINE Yahoo – das fusionierte Unternehmen aus LINE und Yahoo Japan, die LY Corporation – hat öffentlich signalisiert, die Abhängigkeit von der seit 2010 laufenden Google-Vereinbarung verringern zu wollen. Es gab Berichte über Tests eines alternativen organischen Backends, auch mit der Möglichkeit, für einige Anfragen den Index eines anderen Betreibers zu nutzen.\n\nBislang hat sich am Markt nichts geändert. Würde es geschehen, wäre Japan aber der erste Markt, in dem eine ausländische Suchmaschine mit eigenem Index einen zweistelligen Anteil hielte."
+          es: "Se ha insinuado, pero no ha ocurrido. LINE Yahoo —la empresa resultante de la fusión de LINE y Yahoo Japan, LY Corporation— ha manifestado públicamente que quiere reducir su dependencia del acuerdo con Google vigente desde 2010. Se ha informado de pruebas con un backend orgánico alternativo, incluida la posibilidad de usar el índice de otro operador para algunas consultas.\n\nPor ahora nada ha cambiado en el mercado. Pero, si cambiara, Japón sería el primer mercado donde un motor extranjero con índice propio tendría una cuota de dos dígitos."
+          ja: "示唆はされていますが、実現はしていません。LINEヤフー（LINEとヤフーが統合した会社、LY Corporation）は、2010年から続くGoogleとの契約への依存を減らしたいという意向を公に示してきました。代替のオーガニック検索バックエンドをテストしているとの報道があり、一部のクエリで他社のインデックスを使う可能性にも触れられています。\n\n現時点で市場は何も変わっていません。ただ、もし変われば、日本は独自のインデックスを持つ海外のエンジンが2桁のシェアを握る初めての市場になります。"
+          ko: "시사는 되었지만 실제로 일어나지는 않았습니다. LINE과 Yahoo Japan이 합병한 회사인 LINE Yahoo(LY Corporation)는 2010년부터 이어진 Google과의 계약에 대한 의존도를 줄이고 싶다는 뜻을 공개적으로 밝혀 왔습니다. 대체 오가닉 백엔드를 테스트 중이라는 보도가 있었고, 일부 검색어에 다른 사업자의 색인을 사용할 가능성도 거론되었습니다.\n\n아직 시장에는 아무 변화도 없습니다. 하지만 변화가 생긴다면, 일본은 자체 색인을 가진 외국 엔진이 두 자릿수 점유율을 차지하는 첫 시장이 됩니다."
+          pl: "Sygnalizowano to, ale się nie stało. LINE Yahoo – połączona spółka LINE i Yahoo Japan, czyli LY Corporation – publicznie dała do zrozumienia, że chce ograniczyć zależność od umowy z Google obowiązującej od 2010 r. Pojawiły się doniesienia o testowaniu alternatywnego zaplecza organicznego, w tym o możliwości użycia indeksu innego operatora dla części zapytań.\n\nNa rynku nic się jeszcze nie zmieniło. Gdyby jednak się zmieniło, Japonia stałaby się pierwszym rynkiem, na którym zagraniczna wyszukiwarka z własnym indeksem ma dwucyfrowy udział."
+          pt-br: "Isso foi sinalizado, mas não aconteceu. A LINE Yahoo (a empresa resultante da fusão entre LINE e Yahoo Japan, a LY Corporation) sinalizou publicamente que quer reduzir a dependência do acordo com o Google em vigor desde 2010. Houve reportagens sobre testes com um backend orgânico alternativo, incluindo a possibilidade de usar o índice de outra operadora para algumas consultas.\n\nNada mudou no mercado até agora. Mas, se mudasse, o Japão seria o primeiro mercado em que um mecanismo estrangeiro com índice próprio teria participação de dois dígitos."
+          pt-pt: "Isso foi sinalizado, mas não aconteceu. A LINE Yahoo (a empresa resultante da fusão entre a LINE e a Yahoo Japan, a LY Corporation) sinalizou publicamente que quer reduzir a dependência do acordo com a Google em vigor desde 2010. Houve notícias sobre testes com um backend orgânico alternativo, incluindo a possibilidade de usar o índice de outro operador para algumas pesquisas.\n\nNada mudou ainda no mercado. Mas, se mudasse, o Japão seria o primeiro mercado em que um motor estrangeiro com índice próprio teria uma quota de dois dígitos."
         confidence: 7
         reference:
           - docs/4-regional-markets/3-japan/en.md
@@ -159,6 +236,13 @@ data:
         question:
           en: Do I need a separate SEO strategy for Yahoo! JAPAN?
           cn: 我需要为 Yahoo! JAPAN 单独做一套 SEO 策略吗？
+          de: 'Brauche ich eine eigene SEO-Strategie für Yahoo! JAPAN?'
+          es: '¿Necesito una estrategia de SEO distinta para Yahoo! JAPAN?'
+          ja: 'Yahoo! JAPAN向けに別のSEO戦略は必要ですか？'
+          ko: 'Yahoo! JAPAN을 위한 별도의 SEO 전략이 필요한가요?'
+          pl: 'Czy potrzebuję osobnej strategii SEO dla Yahoo! JAPAN?'
+          pt-br: 'Preciso de uma estratégia de SEO separada para o Yahoo! JAPAN?'
+          pt-pt: 'Preciso de uma estratégia de SEO separada para o Yahoo! JAPAN?'
         answer:
           en: |
             No. Because Yahoo! JAPAN runs on Google's index, your Google
@@ -181,6 +265,13 @@ data:
             meta 描述的功夫，不是外链。如果想在 Google 之外多覆盖日本，
             邻近的一步是 Bing——站长工具加 IndexNow——覆盖 Bing 的 9.2%
             以及几乎全部的桌面份额。
+          de: "Nein. Da Yahoo! JAPAN auf dem Index von Google läuft, gilt deine Google-Arbeit bereits mit – es gibt keinen eigenen Index zum Einreichen und kein eigenes Webmaster-Tool.\n\nAufmerksamkeit braucht die Darstellung: Das Layout von Yahoo! JAPAN unterscheidet sich von dem von Google, prüfe also, wie Title und Description dort aussehen und ob sie den Klick verdienen. Das ist eine Frage von Title-Tag und Meta-Description, nicht von Linkaufbau. Willst du in Japan über Google hinaus abgedeckt sein, ist der naheliegende Schritt Bing – Webmaster Tools plus IndexNow –, womit du Bings 9,2 % und fast den gesamten Desktop-Anteil erreichst."
+          es: "No. Como Yahoo! JAPAN funciona con el índice de Google, tu trabajo para Google ya se traslada: no hay un índice aparte al que enviar nada ni una herramienta para webmasters propia.\n\nLo que sí requiere atención es la presentación: el diseño de Yahoo! JAPAN difiere del de Google, así que comprueba cómo se muestran allí tu título y tu descripción y si merecen el clic. Eso es disciplina de etiqueta title y meta description, no de link building. Si quieres cobertura más allá de Google en Japón, el paso adyacente es Bing (Webmaster Tools más IndexNow), que alcanza el 9,2 % de Bing y casi toda su cuota de escritorio."
+          ja: "いいえ。Yahoo! JAPANはGoogleのインデックスで動いているため、Google向けの対策がそのまま反映されます。送信先となる独立したインデックスも、専用のウェブマスターツールもありません。\n\n注意が必要なのは見せ方です。Yahoo! JAPANのレイアウトはGoogleとは異なるので、タイトルとディスクリプションがそこでどう表示され、クリックを獲得できているかを確認してください。これはタイトルタグとメタディスクリプションの運用の話であり、リンク構築の話ではありません。日本でGoogle以外もカバーしたいなら、次の一手はBingです。Webmaster ToolsとIndexNowを使えば、Bingの9.2%と、そのデスクトップシェアのほぼすべてに届きます。"
+          ko: "아니요. Yahoo! JAPAN은 Google의 색인으로 동작하므로, Google용 작업이 그대로 적용됩니다. 제출할 별도 색인도, 별도 웹마스터 도구도 없습니다.\n\n신경 써야 할 것은 표시 방식입니다. Yahoo! JAPAN의 레이아웃은 Google과 다르므로, 제목과 설명이 그곳에서 어떻게 보이는지, 클릭을 끌어내는지 확인하세요. 이는 링크 빌딩이 아니라 title 태그와 meta description을 다듬는 일입니다. 일본에서 Google 외의 커버리지를 원한다면 다음 수는 Bing입니다. Webmaster Tools와 IndexNow를 쓰면 Bing의 9.2%와 데스크톱 점유율 대부분에 닿을 수 있습니다."
+          pl: "Nie. Ponieważ Yahoo! JAPAN działa na indeksie Google, Twoja praca pod Google już się przenosi – nie ma osobnego indeksu do zgłaszania ani osobnego narzędzia dla webmasterów.\n\nUwagi wymaga prezentacja: układ Yahoo! JAPAN różni się od układu Google, więc sprawdź, jak tam wyglądają Twój tytuł i opis oraz czy zachęcają do kliknięcia. To kwestia dbałości o tag title i meta description, a nie budowania linków. Jeśli w Japonii chcesz mieć zasięg poza Google, kolejnym krokiem jest Bing – Webmaster Tools plus IndexNow – który obejmuje 9,2% Binga i niemal cały jego udział na desktopie."
+          pt-br: "Não. Como o Yahoo! JAPAN roda no índice do Google, o seu trabalho para o Google já vale: não há índice separado para enviar nem ferramenta própria para webmasters.\n\nO que exige atenção é a apresentação: o layout do Yahoo! JAPAN é diferente do Google, então confira como o título e a descrição aparecem lá e se conquistam o clique. Isso é disciplina de tag title e meta description, não de link building. Se quiser cobertura além do Google no Japão, o passo seguinte é o Bing (Webmaster Tools mais IndexNow), que alcança os 9,2% do Bing e quase toda a sua participação no desktop."
+          pt-pt: "Não. Como o Yahoo! JAPAN funciona com o índice do Google, o seu trabalho para o Google já se aplica: não há índice separado onde submeter nem ferramenta própria para webmasters.\n\nO que exige atenção é a apresentação: o esquema do Yahoo! JAPAN é diferente do Google, por isso verifique como o título e a descrição aparecem lá e se conquistam o clique. Isto é rigor com a etiqueta title e a meta description, não com a construção de ligações. Se quiser cobertura além do Google no Japão, o passo seguinte é o Bing (Webmaster Tools mais IndexNow), que alcança os 9,2% do Bing e quase toda a sua quota em computador."
         confidence: 9
         reference:
           - docs/4-regional-markets/3-japan/en.md
