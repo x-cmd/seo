@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: czech-market-share
         question:
           en: What is the Czech Republic's search engine market share?
           cn: 捷克搜索引擎的市场份额是多少？
+          de: 'Wie hoch sind die Marktanteile der Suchmaschinen in Tschechien?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en la República Checa?'
+          ja: 'チェコの検索エンジン市場のシェアはどうなっていますか？'
+          ko: '체코의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jakie są udziały wyszukiwarek w rynku w Czechach?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca na República Tcheca?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa na República Checa?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Google
@@ -29,6 +43,13 @@ data:
             经验值：Google 在捷克约 81%，欧盟平均约 92%——中间那道缺口
             就是 Seznam，捷克也是欧盟唯一一个本土引擎还有可观份额的
             国家。
+          de: "Jahresdurchschnitt 2025, alle Geräte, laut StatCounter: Google 81,6 %, Seznam 11,6 %, Bing 4,1 %. Der Yandex-Wert (~1,7 %) ist überwiegend Panel-Rauschen und keine echte Nutzung in Tschechien.\n\nSeznam ist auf dem Desktop (~14,1 %) und bei Tablets (~26 %) am stärksten. Eine Faustregel aus Agenturen: Google liegt in Tschechien bei etwa 81 %, im EU-Durchschnitt bei etwa 92 % – die Lücke ist Seznam, und Tschechien ist das einzige EU-Land, in dem eine heimische Suchmaschine einen nennenswerten Anteil hält."
+          es: "Promedios de todo 2025, en todos los dispositivos, según StatCounter: Google 81,6 %, Seznam 11,6 %, Bing 4,1 %. La cifra de Yandex (~1,7 %) es en su mayor parte ruido del panel y no un uso real en Chequia.\n\nSeznam es más fuerte en escritorio (~14,1 %) y en tabletas (~26 %). Una regla práctica de las agencias: Google ronda el 81 % en Chequia frente a un promedio de la UE de ~92 %; la diferencia es Seznam, y es el único país de la UE donde un buscador nacional tiene una cuota significativa."
+          ja: "StatCounter による2025年通年・全デバイスの平均は、Google 81.6%、Seznam 11.6%、Bing 4.1%です。Yandex の数値（約1.7%）は、チェコでの実際の利用ではなく、ほとんどがパネル調査上のノイズです。\n\nSeznam は、デスクトップ（約14.1%）とタブレット（約26%）で特に強い存在です。代理店の経験則として、Google のシェアはチェコで約81%、EU 平均では約92%で、その差が Seznam であり、EU 加盟国の中で国産エンジンが意味のあるシェアを維持しているのはチェコだけです。"
+          ko: "StatCounter의 2025년 연간 평균(전체 기기 기준)은 Google 81.6%, Seznam 11.6%, Bing 4.1%입니다. Yandex 수치(약 1.7%)는 실제 체코 이용이라기보다 대부분 패널 노이즈입니다.\n\nSeznam은 데스크톱(약 14.1%)과 태블릿(약 26%)에서 가장 강합니다. 에이전시 업계의 경험칙으로, Google은 체코에서 약 81%이고 EU 평균은 약 92%인데, 그 차이가 바로 Seznam입니다. 자국 검색 엔진이 의미 있는 점유율을 유지하는 EU 국가는 체코뿐입니다."
+          pl: "Średnie roczne za 2025 rok, wszystkie urządzenia, według StatCounter: Google 81,6%, Seznam 11,6%, Bing 4,1%. Wynik Yandex (~1,7%) to w większości szum panelu, a nie rzeczywiste użycie w Czechach.\n\nSeznam jest najsilniejszy na desktopie (~14,1%) i tabletach (~26%). Reguła kciuka z agencji: Google ma w Czechach około 81%, wobec średniej unijnej ~92% – różnicę stanowi Seznam, a Czechy są jedynym krajem UE, w którym krajowa wyszukiwarka utrzymuje znaczący udział."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 81,6%, Seznam 11,6%, Bing 4,1%. O número do Yandex (~1,7%) é em sua maior parte ruído do painel, não uso real na Tchéquia.\n\nO Seznam é mais forte no desktop (~14,1%) e em tablets (~26%). Uma regra prática das agências: o Google fica perto de 81% na Tchéquia contra uma média de ~92% na UE; a diferença é o Seznam, e é o único país da UE em que um mecanismo de busca nacional mantém uma participação significativa."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Google 81,6 %, Seznam 11,6 %, Bing 4,1 %. O valor do Yandex (~1,7 %) é em grande parte ruído do painel, não utilização real na Chéquia.\n\nO Seznam é mais forte no computador (~14,1 %) e nos tablets (~26 %). Uma regra prática das agências: a Google ronda os 81 % na Chéquia contra uma média da UE de ~92 %; a diferença é o Seznam, e é o único país da UE em que um motor de pesquisa nacional mantém uma quota significativa."
         confidence: 9
         reference:
           - docs/4-regional-markets/7-czech/en.md
@@ -38,6 +59,13 @@ data:
         question:
           en: Does Seznam have its own search index, or does it use Google's?
           cn: Seznam 有自己的索引，还是用 Google 的？
+          de: 'Hat Seznam einen eigenen Suchindex oder nutzt es den von Google?'
+          es: '¿Seznam tiene su propio índice de búsqueda o usa el de Google?'
+          ja: 'Seznam は独自の検索インデックスを持っていますか、それとも Google のものを使っていますか？'
+          ko: 'Seznam은 자체 검색 색인을 가지고 있나요, 아니면 Google의 색인을 사용하나요?'
+          pl: 'Czy Seznam ma własny indeks wyszukiwania, czy korzysta z indeksu Google?'
+          pt-br: 'O Seznam tem um índice de busca próprio ou usa o do Google?'
+          pt-pt: 'O Seznam tem um índice de pesquisa próprio ou usa o da Google?'
         answer:
           en: |
             Its own. SeznamBot crawls the open web itself and the organic
@@ -57,6 +85,13 @@ data:
 
             结论：只做 Google 会漏掉约十分之一的捷克搜索，而且 Seznam
             需要在 Seznam 站长工具里单独验证和监控。
+          de: "Einen eigenen. SeznamBot crawlt das offene Web selbst, und die organischen Ergebnisse werden anhand von Seznams eigenen Signalen gerankt, darunter S-Rank, eine Autoritätsbewertung von 0 bis 10 für Websites, vergleichbar mit dem frühen PageRank. Seznam ist weder ein Wrapper noch eine Metasuchmaschine – und der einzige unabhängige Index im nationalen Maßstab innerhalb der EU.\n\nDie Folge: Eine reine Google-Strategie verpasst etwa ein Zehntel der tschechischen Suche, und Seznam braucht eine eigene Verifizierung und ein eigenes Monitoring in den Seznam Webmaster Tools."
+          es: "El suyo propio. SeznamBot rastrea la web abierta por sí mismo y los resultados orgánicos se posicionan con las señales propias de Seznam, entre ellas S-Rank, una puntuación de autoridad de sitio de 0 a 10 análoga al PageRank de los inicios. No es un envoltorio ni un metabuscador, y es el único índice independiente de escala nacional dentro de la UE.\n\nConsecuencia: una estrategia solo para Google pierde aproximadamente una décima parte de la búsqueda checa, y Seznam necesita su propia verificación y seguimiento en Seznam Webmaster Tools."
+          ja: "独自のものです。SeznamBot がオープンなウェブを自らクロールし、オーガニック検索結果は、初期の PageRank に似た0〜10のサイト権威性スコア「S-Rank」を含む Seznam 独自のシグナルでランク付けされます。ラッパーでもメタ検索でもなく、EU 域内で国単位の規模を持つ唯一の独立したインデックスです。\n\nその結果、Google だけを対象にした戦略ではチェコの検索の約1割を取りこぼすことになり、Seznam ウェブマスターツールで Seznam 向けの所有権確認とモニタリングを行う必要があります。"
+          ko: "자체 색인입니다. SeznamBot이 오픈 웹을 직접 크롤링하고, 자연 검색 결과는 초기 PageRank와 비슷한 0~10점의 사이트 권위 점수인 S-Rank를 포함한 Seznam 고유의 신호로 순위가 매겨집니다. 래퍼도 메타 검색도 아니며, EU 안에서 국가 단위 규모를 가진 유일한 독립 색인입니다.\n\n따라서 Google만 대상으로 하는 전략은 체코 검색의 약 10분의 1을 놓치게 되며, Seznam은 Seznam 웹마스터 도구에서 별도로 소유권 확인과 모니터링을 해야 합니다."
+          pl: "Własny. SeznamBot sam crawluje otwartą sieć, a wyniki organiczne są rankingowane według własnych sygnałów Seznamu, w tym S-Rank – oceny autorytetu witryny w skali 0–10, analogicznej do wczesnego PageRanku. To nie nakładka ani metawyszukiwarka – i jedyny niezależny indeks w skali krajowej w UE.\n\nKonsekwencja: strategia nastawiona wyłącznie na Google pomija mniej więcej jedną dziesiątą czeskiego wyszukiwania, a Seznam wymaga osobnej weryfikacji i monitorowania w Seznam Webmaster Tools."
+          pt-br: "O próprio. O SeznamBot rastreia a web aberta por conta própria e os resultados orgânicos são ranqueados pelos sinais do próprio Seznam, incluindo o S-Rank, uma nota de autoridade do site de 0 a 10 análoga ao PageRank do início. Ele não é uma camada sobre outro mecanismo nem um metabuscador, e é o único índice independente de escala nacional dentro da UE.\n\nConsequência: uma estratégia só para o Google perde cerca de um décimo da busca tcheca, e o Seznam precisa de verificação e monitoramento próprios no Seznam Webmaster Tools."
+          pt-pt: "O próprio. O SeznamBot rastreia a web aberta por conta própria e os resultados orgânicos são classificados pelos sinais do próprio Seznam, incluindo o S-Rank, uma pontuação de autoridade do sítio de 0 a 10 análoga ao PageRank do início. Não é uma camada sobre outro motor nem um metamotor de pesquisa, e é o único índice independente de escala nacional dentro da UE.\n\nConsequência: uma estratégia só para a Google perde cerca de um décimo da pesquisa checa, e o Seznam precisa de verificação e monitorização próprias no Seznam Webmaster Tools."
         confidence: 9
         reference:
           - docs/4-regional-markets/7-czech/en.md
@@ -66,6 +101,13 @@ data:
         question:
           en: What does Seznam Webmaster Tools offer?
           cn: Seznam 站长工具有什么功能？
+          de: 'Was bieten die Seznam Webmaster Tools?'
+          es: '¿Qué ofrece Seznam Webmaster Tools?'
+          ja: 'Seznam ウェブマスターツールでは何ができますか？'
+          ko: 'Seznam 웹마스터 도구는 어떤 기능을 제공하나요?'
+          pl: 'Co oferują Seznam Webmaster Tools?'
+          pt-br: 'O que o Seznam Webmaster Tools oferece?'
+          pt-pt: 'O que oferecem as Seznam Webmaster Tools?'
         answer:
           en: |
             It is the closest thing to a Czech Search Console: site
@@ -85,6 +127,13 @@ data:
 
             Seznam 还接受 IndexNow（2022 年起），所以即时提交可以用一个
             端点同时覆盖 Seznam、Bing 和 Yandex。
+          de: "Es ist das, was einer tschechischen Search Console am nächsten kommt: Verifizierung der Website per Meta-Tag oder Datei, gecrawlte gegenüber indexierten URLs, Weiterleitungen, Crawling-Fehler, Prüfung auf URL-Ebene und Anfragen zur erneuten Indexierung. Dazu gibt es ein einfaches Formular zum Hinzufügen einer Seite und die Sitemap-Einreichung direkt auf der Suchseite.\n\nSeznam akzeptiert außerdem IndexNow (seit 2022), sodass eine Sofort-Einreichung Seznam, Bing und Yandex über einen einzigen Endpunkt abdecken kann."
+          es: "Es lo más parecido a una Search Console checa: verificación del sitio mediante metaetiqueta o archivo, URL rastreadas frente a indexadas, redirecciones, errores de rastreo, inspección a nivel de URL y solicitudes de reindexación. También hay un sencillo formulario para «añadir página» y el envío de sitemaps en el propio sitio del buscador.\n\nAdemás, Seznam admite IndexNow (desde 2022), así que el envío instantáneo puede cubrir Seznam, Bing y Yandex desde un único endpoint."
+          ja: "チェコ版の Search Console に最も近いツールで、メタタグまたはファイルによるサイトの所有権確認、クロール済み URL とインデックス済み URL の比較、リダイレクト、クロールエラー、URL 単位の検査、再インデックスのリクエストが利用できます。検索サイト上には、シンプルな「ページを追加」フォームとサイトマップ送信もあります。\n\nSeznam は IndexNow（2022年から）にも対応しているため、1つのエンドポイントから Seznam、Bing、Yandex への即時送信をまとめて行えます。"
+          ko: "체코판 Search Console에 가장 가까운 도구입니다. 메타 태그 또는 파일을 통한 사이트 소유권 확인, 크롤링된 URL과 색인된 URL 비교, 리디렉션, 크롤링 오류, URL 단위 검사, 재색인 요청 기능이 있습니다. 검색 사이트 자체에는 간단한 “페이지 추가” 양식과 사이트맵 제출 기능도 있습니다.\n\nSeznam은 IndexNow도 지원하므로(2022년부터), 하나의 엔드포인트로 Seznam, Bing, Yandex에 즉시 제출할 수 있습니다."
+          pl: "To najbliższy odpowiednik czeskiej Search Console: weryfikacja witryny metatagiem lub plikiem, adresy URL przeskanowane a zaindeksowane, przekierowania, błędy crawlowania, inspekcja na poziomie URL i prośby o ponowne zaindeksowanie. Na samej stronie wyszukiwarki jest też prosty formularz „dodaj stronę” oraz zgłaszanie map witryny.\n\nSeznam obsługuje dodatkowo IndexNow (od 2022 roku), więc natychmiastowe zgłaszanie może obejmować Seznam, Bing i Yandex z jednego endpointu."
+          pt-br: "É o mais parecido com um Search Console tcheco: verificação do site por meta tag ou arquivo, URLs rastreadas versus indexadas, redirecionamentos, erros de rastreamento, inspeção no nível da URL e solicitações de reindexação. Há também um formulário simples de \"adicionar página\" e o envio de sitemap no próprio site de busca.\n\nO Seznam também aceita IndexNow (desde 2022), então o envio instantâneo pode cobrir Seznam, Bing e Yandex a partir de um único endpoint."
+          pt-pt: "É o que mais se aproxima de um Search Console checo: verificação do sítio por metaetiqueta ou ficheiro, URL rastreados versus indexados, redirecionamentos, erros de rastreamento, inspeção ao nível do URL e pedidos de reindexação. Existe também um formulário simples de «adicionar página» e a submissão de sitemaps no próprio sítio de pesquisa.\n\nO Seznam também aceita IndexNow (desde 2022), pelo que a submissão instantânea pode cobrir Seznam, Bing e Yandex a partir de um único endpoint."
         confidence: 9
         reference:
           - docs/4-regional-markets/7-czech/en.md
@@ -94,6 +143,13 @@ data:
         question:
           en: How should Czech diacritics be handled in content and URLs?
           cn: 捷克变音符号在内容和 URL 里怎么处理？
+          de: 'Wie sollte man tschechische Diakritika in Inhalten und URLs behandeln?'
+          es: '¿Cómo se deben tratar los signos diacríticos checos en el contenido y en las URL?'
+          ja: 'チェコ語のダイアクリティカルマークは、コンテンツと URL でどう扱うべきですか？'
+          ko: '체코어 발음 구별 기호는 콘텐츠와 URL에서 어떻게 처리해야 하나요?'
+          pl: 'Jak postępować z czeskimi znakami diakrytycznymi w treści i adresach URL?'
+          pt-br: 'Como tratar os diacríticos tchecos no conteúdo e nas URLs?'
+          pt-pt: 'Como tratar os diacríticos checos no conteúdo e nos URL?'
         answer:
           en: |
             Content: keep full diacritics and write proper Czech (česká
@@ -113,6 +169,13 @@ data:
             URL：去符号转成 ASCII（cestovani 而非 cestování），让 CMS
             一致地转写。另外，人们常说的「.cz 域名加成」只是相关而非
             因果——真正起作用的信号是内容语言和捷克外链，不是顶级域。
+          de: "Inhalt: Behalte alle Diakritika bei und schreibe korrektes Tschechisch (česká republika, nicht ceska republika). Seznam bevorzugt tschechischsprachige Inhalte und ignoriert rein englische Seiten unter Umständen faktisch.\n\nURLs: Reduziere sie auf ASCII (cestovani statt cestování) und lasse das CMS einheitlich transliterieren. Beachte, dass der oft wiederholte „.cz-Domain-Boost“ nur eine Korrelation ist – Inhaltssprache und tschechische Backlinks sind die eigentlichen Ranking-Signale, nicht die TLD."
+          es: "Contenido: conserva todos los signos diacríticos y escribe un checo correcto (česká republika, no ceska republika). Seznam favorece el contenido en checo y puede llegar a ignorar de hecho las páginas solo en inglés.\n\nURL: reduce a ASCII (cestovani en lugar de cestování) y haz que el CMS transliteree de forma coherente. Ten en cuenta que el «impulso del dominio .cz» que tanta gente repite es solo una correlación: el idioma del contenido y los backlinks checos son las señales reales de posicionamiento, no el TLD."
+          ja: "コンテンツ：ダイアクリティカルマークはすべて残し、正しいチェコ語で書きます（ceska republika ではなく česká republika）。Seznam はチェコ語のコンテンツを優遇し、英語のみのページを事実上無視することがあります。\n\nURL：ASCII 文字だけにし（cestování ではなく cestovani）、CMS が一貫して文字を置き換えるようにします。よく言われる「.cz ドメインの優遇」は相関関係にすぎず、実際のランキングシグナルは TLD ではなく、コンテンツの言語とチェコ国内からの被リンクです。"
+          ko: "콘텐츠: 발음 구별 기호를 모두 유지하고 올바른 체코어로 작성하세요(ceska republika가 아니라 česká republika). Seznam은 체코어 콘텐츠를 선호하며 영어로만 된 페이지는 사실상 무시할 수 있습니다.\n\nURL: ASCII 문자로만 구성하고(cestování가 아니라 cestovani) CMS가 일관되게 음역하도록 하세요. 흔히 말하는 “.cz 도메인 가산점”은 상관관계일 뿐이며, 실제 순위 신호는 TLD가 아니라 콘텐츠 언어와 체코 백링크입니다."
+          pl: "Treść: zachowaj wszystkie znaki diakrytyczne i pisz poprawną czeszczyzną (česká republika, a nie ceska republika). Seznam faworyzuje treści po czesku i może faktycznie ignorować strony wyłącznie po angielsku.\n\nAdresy URL: sprowadź do ASCII (cestovani zamiast cestování) i zadbaj, by CMS transliterował konsekwentnie. Pamiętaj, że powtarzany często „bonus domeny .cz” to tylko korelacja – rzeczywistymi sygnałami rankingowymi są język treści i czeskie linki zwrotne, a nie TLD."
+          pt-br: "Conteúdo: mantenha todos os diacríticos e escreva um tcheco correto (česká republika, e não ceska republika). O Seznam favorece conteúdo em tcheco e pode, na prática, ignorar páginas só em inglês.\n\nURLs: reduza a ASCII (cestovani em vez de cestování) e faça o CMS transliterar de forma consistente. Note que o \"impulso do domínio .cz\" que tanta gente repete é só correlação: o idioma do conteúdo e os backlinks tchecos são os sinais reais de ranqueamento, não o TLD."
+          pt-pt: "Conteúdo: mantenha todos os diacríticos e escreva um checo correto (česká republika, e não ceska republika). O Seznam favorece conteúdo em checo e pode, na prática, ignorar páginas só em inglês.\n\nURL: reduza a ASCII (cestovani em vez de cestování) e faça o CMS transliterar de forma consistente. Note que o «impulso do domínio .cz» que tanta gente repete é só correlação: a língua do conteúdo e as backlinks checas são os sinais reais de classificação, não o TLD."
         confidence: 9
         reference:
           - docs/4-regional-markets/7-czech/en.md
@@ -122,6 +185,13 @@ data:
         question:
           en: Will my JavaScript SPA index on Seznam?
           cn: 我的 JavaScript 单页应用能被 Seznam 收录吗？
+          de: 'Wird meine JavaScript-SPA bei Seznam indexiert?'
+          es: '¿Se indexará mi SPA de JavaScript en Seznam?'
+          ja: 'JavaScript 製の SPA は Seznam にインデックスされますか？'
+          ko: '내 JavaScript SPA가 Seznam에 색인될까요?'
+          pl: 'Czy moja aplikacja SPA w JavaScripcie zostanie zaindeksowana w Seznamie?'
+          pt-br: 'Meu SPA em JavaScript será indexado no Seznam?'
+          pt-pt: 'A minha SPA em JavaScript vai ser indexada no Seznam?'
         answer:
           en: |
             Probably not, without server-side rendering. SeznamBot's
@@ -139,6 +209,13 @@ data:
 
             导航和核心内容要输出真实 HTML。方向和 Google 的建议相同，
             但 Seznam 执行得更字面。
+          de: "Wahrscheinlich nicht, jedenfalls nicht ohne serverseitiges Rendering. Das JavaScript-Rendering von SeznamBot ist schwach, und eine reine Client-Side-Anwendung (React, Angular, Vue ohne SSR) wird unter Umständen schlicht nicht indexiert.\n\nLiefere echtes HTML für Navigation und Kerninhalte. Der Rat geht in dieselbe Richtung wie bei Google, wird bei Seznam aber wörtlicher durchgesetzt."
+          es: "Probablemente no, sin renderizado en el servidor. El renderizado de JavaScript de SeznamBot es débil, y una aplicación solo del lado del cliente (React, Angular, Vue sin SSR) puede simplemente no indexarse.\n\nSirve HTML real para la navegación y el contenido principal. El consejo va en la misma dirección que el de Google, pero con Seznam se aplica de forma más literal."
+          ja: "サーバーサイドレンダリングがなければ、おそらくされません。SeznamBot の JavaScript レンダリングは弱く、クライアントサイドのみで動くアプリケーション（SSR なしの React、Angular、Vue）は、単純にインデックスされない場合があります。\n\nナビゲーションと主要コンテンツは、実際の HTML として配信してください。Google が示す方針と同じ方向ですが、Seznam ではより文字どおりに厳しく適用されます。"
+          ko: "서버 사이드 렌더링이 없다면 아마 색인되지 않을 것입니다. SeznamBot의 JavaScript 렌더링 능력은 약해서, 클라이언트 측에서만 동작하는 애플리케이션(SSR 없는 React, Angular, Vue)은 그냥 색인되지 않을 수 있습니다.\n\n탐색 메뉴와 핵심 콘텐츠는 실제 HTML로 제공하세요. Google이 주는 조언과 같은 방향이지만, Seznam에서는 더 문자 그대로 엄격하게 적용됩니다."
+          pl: "Prawdopodobnie nie, bez renderowania po stronie serwera. Renderowanie JavaScriptu w SeznamBot jest słabe, a aplikacja działająca wyłącznie po stronie klienta (React, Angular, Vue bez SSR) może po prostu nie zostać zaindeksowana.\n\nSerwuj prawdziwy HTML dla nawigacji i głównej treści. Rada jest zbieżna z tym, co mówi Google, ale w przypadku Seznamu egzekwuje się ją dosłowniej."
+          pt-br: "Provavelmente não, sem renderização no servidor. A renderização de JavaScript do SeznamBot é fraca, e um aplicativo só do lado do cliente (React, Angular, Vue sem SSR) pode simplesmente não ser indexado.\n\nEntregue HTML de verdade para a navegação e o conteúdo principal. O conselho vai na mesma direção do que o Google recomenda, mas com o Seznam ele é aplicado de forma mais literal."
+          pt-pt: "Provavelmente não, sem renderização no servidor. A renderização de JavaScript do SeznamBot é fraca, e uma aplicação só do lado do cliente (React, Angular, Vue sem SSR) pode simplesmente não ser indexada.\n\nEntregue HTML real para a navegação e o conteúdo principal. O conselho vai na mesma direção do que a Google recomenda, mas com o Seznam é aplicado de forma mais literal."
         confidence: 8
         reference:
           - docs/4-regional-markets/7-czech/en.md
@@ -148,6 +225,13 @@ data:
         question:
           en: Beyond the search box, which Seznam products matter for visibility?
           cn: 搜索框之外，哪些 Seznam 产品影响曝光？
+          de: 'Welche Seznam-Produkte sind über die Suchleiste hinaus für die Sichtbarkeit wichtig?'
+          es: 'Más allá del cuadro de búsqueda, ¿qué productos de Seznam importan para la visibilidad?'
+          ja: '検索ボックス以外で、可視性の面で重要な Seznam のサービスはどれですか？'
+          ko: '검색창 외에 노출에 중요한 Seznam 서비스에는 어떤 것이 있나요?'
+          pl: 'Które produkty Seznamu, poza wyszukiwarką, mają znaczenie dla widoczności?'
+          pt-br: 'Além da caixa de busca, quais produtos do Seznam importam para a visibilidade?'
+          pt-pt: 'Para além da caixa de pesquisa, que produtos do Seznam importam para a visibilidade?'
         answer:
           en: |
             Firmy.cz (business directory — the citation layer for local
@@ -169,6 +253,13 @@ data:
 
             对一家捷克公司，被列进 Firmy.cz、出现在正确的垂类里，往往和
             自然排名本身一样重要。
+          de: "Firmy.cz (Branchenverzeichnis – die Zitierungsebene für die lokale Suche), Mapy.com (Karten), Zboží.cz (Produktsuche), Sreality.cz (Immobilien), Seznam Zprávy (Nachrichten) und Email.cz (das die Gewohnheit der Startseite festigt). Bei bezahlter Suche ist Sklik nach Google Ads der zweitwichtigste Kanal des Landes – und ein eigenes Konto, keine Checkbox in Google Ads.\n\nFür ein tschechisches Unternehmen ist der Eintrag in Firmy.cz und die Präsenz im richtigen Vertikal oft genauso wichtig wie das organische Ranking selbst."
+          es: "Firmy.cz (directorio de empresas, la capa de citas para la búsqueda local), Mapy.com (mapas), Zboží.cz (búsqueda de productos), Sreality.cz (inmobiliaria), Seznam Zprávy (noticias) y Email.cz (que fija el hábito de la página de inicio). En búsqueda de pago, Sklik es el segundo canal del país después de Google Ads, y es una cuenta aparte, no una casilla dentro de Google Ads.\n\nPara una empresa checa, figurar en Firmy.cz y estar presente en el vertical adecuado suele importar tanto como el propio posicionamiento orgánico."
+          ja: "Firmy.cz（ビジネスディレクトリで、ローカル検索のサイテーション層）、Mapy.com（地図）、Zboží.cz（商品検索）、Sreality.cz（不動産）、Seznam Zprávy（ニュース）、Email.cz（ホームページを開く習慣を定着させるメール）です。有料検索では、Sklik が Google 広告に次ぐ国内第2のチャネルで、Google 広告内のチェックボックスではなく、別のアカウントです。\n\nチェコの事業者にとっては、Firmy.cz への掲載と適切なバーティカルでの露出が、オーガニックの順位そのものと同じくらい重要になることがよくあります。"
+          ko: "Firmy.cz(업체 디렉터리로, 로컬 검색의 인용 레이어), Mapy.com(지도), Zboží.cz(상품 검색), Sreality.cz(부동산), Seznam Zprávy(뉴스), Email.cz(홈페이지를 여는 습관을 굳히는 서비스)입니다. 유료 검색에서는 Sklik이 Google Ads에 이어 체코 2위 채널이며, Google Ads 안의 체크박스가 아니라 별도 계정입니다.\n\n체코 업체에는 Firmy.cz 등록과 알맞은 버티컬에서의 노출이 자연 검색 순위 자체만큼 중요한 경우가 많습니다."
+          pl: "Firmy.cz (katalog firm – warstwa cytowań dla wyszukiwania lokalnego), Mapy.com (mapy), Zboží.cz (wyszukiwarka produktów), Sreality.cz (nieruchomości), Seznam Zprávy (wiadomości) i Email.cz (utrwala nawyk otwierania strony głównej). W płatnym wyszukiwaniu Sklik jest drugim kanałem w kraju po Google Ads i wymaga osobnego konta, a nie jest opcją do zaznaczenia w Google Ads.\n\nDla czeskiej firmy wpis w Firmy.cz i obecność we właściwym vertikalu często znaczą tyle samo co samo pozycjonowanie organiczne."
+          pt-br: "Firmy.cz (diretório de empresas, a camada de citações para a busca local), Mapy.com (mapas), Zboží.cz (busca de produtos), Sreality.cz (imóveis), Seznam Zprávy (notícias) e Email.cz (que fixa o hábito da página inicial). Na busca paga, o Sklik é o segundo canal do país depois do Google Ads, e é uma conta separada, não uma caixa de seleção dentro do Google Ads.\n\nPara uma empresa tcheca, estar listada no Firmy.cz e presente na vertical certa muitas vezes importa tanto quanto o próprio ranqueamento orgânico."
+          pt-pt: "Firmy.cz (diretório de empresas, a camada de citações para a pesquisa local), Mapy.com (mapas), Zboží.cz (pesquisa de produtos), Sreality.cz (imobiliário), Seznam Zprávy (notícias) e Email.cz (que fixa o hábito da página inicial). Na pesquisa paga, o Sklik é o segundo canal do país a seguir ao Google Ads, e é uma conta separada, não uma caixa de seleção dentro do Google Ads.\n\nPara uma empresa checa, estar listada no Firmy.cz e presente na vertical certa muitas vezes importa tanto como a própria classificação orgânica."
         confidence: 9
         reference:
           - docs/4-regional-markets/7-czech/en.md

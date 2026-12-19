@@ -4,11 +4,25 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: russia-market-share
         question:
           en: What is Russia's search engine market share?
           cn: 俄罗斯搜索引擎的市场份额是多少？
+          de: 'Wie sehen die Marktanteile der Suchmaschinen in Russland aus?'
+          es: '¿Cuál es la cuota de mercado de los buscadores en Rusia?'
+          ja: 'ロシアの検索エンジンの市場シェアはどうなっていますか?'
+          ko: '러시아의 검색 엔진 시장 점유율은 어떻게 되나요?'
+          pl: 'Jaki jest udział wyszukiwarek w rynku w Rosji?'
+          pt-br: 'Qual é a participação de mercado dos mecanismos de busca na Rússia?'
+          pt-pt: 'Qual é a quota de mercado dos motores de pesquisa na Rússia?'
         answer:
           en: |
             2025 full-year averages, all devices, from StatCounter: Yandex
@@ -25,6 +39,13 @@ data:
             俄罗斯是唯一一个 Google 不是第一的超大市场。这个形状多年
             稳定；2022 年后 Google 走弱，份额流向 Yandex，但 Google
             并没有变成脚注。
+          de: "Jahresdurchschnitt 2025, alle Geräte, laut StatCounter: Yandex 73,2 %, Google 25,1 %, Bing 0,9 %, Mail.ru 0,5 %, DuckDuckGo 0,2 %.\n\nRussland ist der einzige sehr große Markt, in dem Google nicht auf Platz 1 liegt. Das Bild ist seit Jahren stabil; die Schwächung von Google nach 2022 hat Anteile zu Yandex verschoben, ohne Google zur Randnotiz zu machen."
+          es: "Medias anuales de 2025, todos los dispositivos, según StatCounter: Yandex 73,2 %, Google 25,1 %, Bing 0,9 %, Mail.ru 0,5 %, DuckDuckGo 0,2 %.\n\nRusia es el único mercado muy grande en el que Google no es el n.º 1. La estructura es estable desde hace años; el debilitamiento de Google tras 2022 trasladó cuota a Yandex sin convertir a Google en una nota a pie de página."
+          ja: "StatCounter による 2025 年通年の平均値(全デバイス)は、Yandex 73.2%、Google 25.1%、Bing 0.9%、Mail.ru 0.5%、DuckDuckGo 0.2% です。\n\nロシアは、Google が 1 位ではない唯一の非常に大きな市場です。この構図は長年安定しており、2022 年以降の Google の弱体化でシェアは Yandex に移りましたが、Google が取るに足らない存在になったわけではありません。"
+          ko: "StatCounter 기준 2025년 연평균(전체 기기)은 Yandex 73.2%, Google 25.1%, Bing 0.9%, Mail.ru 0.5%, DuckDuckGo 0.2%입니다.\n\n러시아는 Google이 1위가 아닌 유일한 초대형 시장입니다. 이 구도는 수년째 안정적이며, 2022년 이후 Google이 약해지면서 점유율이 Yandex로 옮겨 갔지만 Google이 무시할 만한 존재가 된 것은 아닙니다."
+          pl: "Średnie roczne za 2025 r., wszystkie urządzenia, według StatCounter: Yandex 73,2%, Google 25,1%, Bing 0,9%, Mail.ru 0,5%, DuckDuckGo 0,2%.\n\nRosja to jedyny bardzo duży rynek, na którym Google nie jest numerem 1. Układ ten od lat jest stabilny; osłabienie Google po 2022 r. przesunęło udziały do Yandexa, nie czyniąc z Google przypisu."
+          pt-br: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Yandex 73,2%, Google 25,1%, Bing 0,9%, Mail.ru 0,5%, DuckDuckGo 0,2%.\n\nA Rússia é o único mercado muito grande em que o Google não é o nº 1. O cenário é estável há anos; o enfraquecimento do Google após 2022 transferiu participação para o Yandex sem transformar o Google em nota de rodapé."
+          pt-pt: "Médias anuais de 2025, todos os dispositivos, segundo o StatCounter: Yandex 73,2 %, Google 25,1 %, Bing 0,9 %, Mail.ru 0,5 %, DuckDuckGo 0,2 %.\n\nA Rússia é o único mercado muito grande em que a Google não é a n.º 1. O panorama é estável há anos; o enfraquecimento da Google após 2022 transferiu quota para o Yandex sem transformar a Google numa nota de rodapé."
         confidence: 9
         reference:
           - docs/4-regional-markets/9-russia/en.md
@@ -34,6 +55,13 @@ data:
         question:
           en: Should I optimize for Yandex or Google in Russia?
           cn: 在俄罗斯该做 Yandex 还是 Google？
+          de: 'Soll ich in Russland für Yandex oder für Google optimieren?'
+          es: '¿Debo optimizar para Yandex o para Google en Rusia?'
+          ja: 'ロシアでは Yandex と Google のどちらに向けて最適化すべきですか?'
+          ko: '러시아에서는 Yandex와 Google 중 어느 쪽에 맞춰 최적화해야 하나요?'
+          pl: 'Czy w Rosji optymalizować pod Yandex, czy pod Google?'
+          pt-br: 'Devo otimizar para o Yandex ou para o Google na Rússia?'
+          pt-pt: 'Devo otimizar para o Yandex ou para a Google na Rússia?'
         answer:
           en: |
             Yandex first, Google second — not the other way round. Yandex
@@ -50,6 +78,13 @@ data:
 
             但也别丢掉 Google：四分之一的市场在绝对值上仍然巨大，
             Search Console 原样能用。
+          de: "Erst Yandex, dann Google – nicht umgekehrt. Yandex hat einen eigenen Index, deshalb lassen sich Google-Rankings nur eingeschränkt übertragen: Bestätige die Website in Yandex.Webmaster, reiche eine Sitemap ein, aktiviere IndexNow und schreibe russische Inhalte für Russen.\n\nGoogle solltest du trotzdem nicht aufgeben: Ein Viertel des Marktes ist in absoluten Zahlen riesig, und die Search Console funktioniert unverändert."
+          es: "Primero Yandex y después Google, no al revés. Yandex tiene su propio índice, así que las posiciones en Google no se trasladan del todo: verifica el sitio en Yandex.Webmaster, envía un sitemap, activa IndexNow y escribe contenido ruso para rusos.\n\nPero no abandones Google: un cuarto del mercado es enorme en términos absolutos, y Search Console funciona igual."
+          ja: "Yandex が先、Google は二番目です。逆ではありません。Yandex は独自のインデックスを持つため、Google での順位はそのまま引き継がれません。Yandex.Webmaster で所有権を確認し、サイトマップを送信し、IndexNow を有効にして、ロシア人向けにロシア語のコンテンツを書いてください。\n\nただし Google を切り捨ててはいけません。市場の 4 分の 1 は絶対数では非常に大きく、Search Console もそのまま使えます。"
+          ko: "Yandex가 먼저, Google이 그다음이며 순서를 바꾸면 안 됩니다. Yandex는 자체 색인을 갖고 있어 Google 순위가 그대로 이어지지 않습니다. Yandex.Webmaster에서 소유권을 확인하고, 사이트맵을 제출하고, IndexNow를 활성화하고, 러시아인을 위한 러시아어 콘텐츠를 작성하세요.\n\n그렇다고 Google을 버려서는 안 됩니다. 시장의 4분의 1은 절대 규모로 매우 크고, Search Console도 그대로 사용할 수 있습니다."
+          pl: "Najpierw Yandex, potem Google – nie odwrotnie. Yandex ma własny indeks, więc pozycje w Google przenoszą się niedoskonale: zweryfikuj witrynę w Yandex.Webmaster, prześlij mapę witryny, włącz IndexNow i pisz rosyjskie treści dla Rosjan.\n\nNie rezygnuj jednak z Google: ćwierć rynku to w liczbach bezwzględnych ogromna grupa, a Search Console działa bez zmian."
+          pt-br: "Yandex primeiro, Google depois, não o contrário. O Yandex tem o próprio índice, então o ranqueamento no Google não se transfere por completo: verifique o site no Yandex.Webmaster, envie um sitemap, ative o IndexNow e escreva conteúdo em russo para russos.\n\nMas não abandone o Google: um quarto do mercado é enorme em termos absolutos, e o Search Console funciona normalmente."
+          pt-pt: "Yandex primeiro, Google depois, e não o contrário. O Yandex tem o seu próprio índice, pelo que as posições na Google não se transferem na totalidade: verifique o site no Yandex.Webmaster, submeta um sitemap, ative o IndexNow e escreva conteúdo em russo para russos.\n\nMas não abandone a Google: um quarto do mercado é enorme em termos absolutos, e a Search Console funciona sem alterações."
         confidence: 9
         reference:
           - docs/4-regional-markets/9-russia/en.md
@@ -59,6 +94,13 @@ data:
         question:
           en: What non-search constraints matter when entering the Russian market?
           cn: 进入俄罗斯市场，搜索之外还有哪些约束要紧？
+          de: 'Welche Rahmenbedingungen jenseits der Suche sind beim Markteintritt in Russland wichtig?'
+          es: '¿Qué restricciones ajenas a la búsqueda importan al entrar en el mercado ruso?'
+          ja: 'ロシア市場に参入する際、検索以外のどんな制約が重要ですか?'
+          ko: '러시아 시장에 진출할 때 검색 외에 어떤 제약이 중요한가요?'
+          pl: 'Jakie ograniczenia niezwiązane z wyszukiwaniem mają znaczenie przy wejściu na rynek rosyjski?'
+          pt-br: 'Quais restrições além da busca importam ao entrar no mercado russo?'
+          pt-pt: 'Que restrições, para além da pesquisa, são importantes ao entrar no mercado russo?'
         answer:
           en: |
             Three, and they decide whether the market is worth entering at
@@ -77,6 +119,13 @@ data:
             流量，而慢的主机会伤害排序信号。合规：俄罗斯数据本地化
             法律要求公民个人信息存在物理位于俄罗斯的服务器上——
             Metrica 天然合规，自建分析则是法务问题。
+          de: 'Drei, und sie entscheiden darüber, ob sich der Markteintritt überhaupt lohnt. Zahlungen: Internationale Karten funktionieren in Russland nicht normal, sodass es schwierig ist, aus dem Ausland Yandex-Direct-Anzeigen zu buchen oder Yandex-Dienste zu bezahlen. Infrastruktur: Manche Hoster und CDNs liefern keinen russischen Traffic aus, und langsames Hosting schadet einem Ranking-Signal. Compliance: Das russische Datenlokalisierungsgesetz verlangt, personenbezogene Daten von Bürgern auf Servern physisch in Russland zu speichern – Metrica ist von Haus aus konform; eigene Analytics-Lösungen sind eine Rechtsfrage.'
+          es: 'Tres, y deciden si merece la pena entrar en el mercado. Pagos: las tarjetas internacionales no funcionan con normalidad en Rusia, lo que dificulta comprar anuncios de Yandex Direct o pagar servicios de Yandex desde el extranjero. Infraestructura: algunos hosts y CDN no sirven tráfico ruso, y un hosting lento perjudica una señal de posicionamiento. Cumplimiento normativo: la ley rusa de localización de datos exige que los datos personales de sus ciudadanos estén en servidores físicamente ubicados en Rusia; Metrica cumple por diseño, y una analítica propia es una cuestión legal.'
+          ja: '3 つあり、そもそもその市場に参入する価値があるかを左右します。決済:国際カードがロシアでは通常どおり使えないため、海外から Yandex Direct の広告を購入したり Yandex のサービス料金を支払ったりするのが困難です。インフラ:ロシアからのトラフィックを配信しないホスティング事業者や CDN があり、ホスティングが遅いとランキングシグナルに悪影響が出ます。コンプライアンス:ロシアのデータローカライゼーション法は、国民の個人データをロシア国内に物理的に置かれたサーバーに保存するよう求めています。Metrica は設計上これに準拠していますが、自前のアナリティクスは法的な検討が必要です。'
+          ko: '세 가지가 있으며, 시장에 진출할 가치가 있는지를 좌우합니다. 결제: 해외 발급 카드가 러시아에서 정상적으로 작동하지 않아 해외에서 Yandex Direct 광고를 구매하거나 Yandex 서비스 요금을 결제하기 어렵습니다. 인프라: 러시아 트래픽을 처리하지 않는 호스트와 CDN이 있으며, 느린 호스팅은 순위 신호에 악영향을 줍니다. 규정 준수: 러시아의 데이터 현지화법은 자국민의 개인정보를 러시아 내에 물리적으로 위치한 서버에 두도록 요구합니다. Metrica는 설계상 이를 준수하지만, 자체 구축한 애널리틱스는 법적 검토가 필요합니다.'
+          pl: 'Trzy, i to one decydują, czy w ogóle warto wchodzić na ten rynek. Płatności: karty międzynarodowe nie działają w Rosji normalnie, co utrudnia zakup reklam Yandex Direct lub opłacanie usług Yandex z zagranicy. Infrastruktura: niektórzy dostawcy hostingu i CDN nie obsługują ruchu z Rosji, a wolny hosting szkodzi sygnałowi rankingowemu. Zgodność z przepisami: rosyjskie prawo o lokalizacji danych wymaga przechowywania danych osobowych obywateli na serwerach fizycznie znajdujących się w Rosji – Metrica jest zgodna z założenia; własna analityka to kwestia prawna.'
+          pt-br: 'Três, e elas decidem se vale a pena entrar no mercado. Pagamentos: cartões internacionais não funcionam normalmente na Rússia, o que dificulta comprar anúncios do Yandex Direct ou pagar serviços do Yandex a partir do exterior. Infraestrutura: alguns provedores de hospedagem e CDNs não atendem tráfego russo, e hospedagem lenta prejudica um sinal de ranqueamento. Conformidade: a lei russa de localização de dados exige que os dados pessoais de cidadãos fiquem em servidores fisicamente na Rússia; o Metrica é compatível por design, e uma solução de analytics própria é uma questão jurídica.'
+          pt-pt: 'Três, e decidem se vale a pena entrar no mercado. Pagamentos: os cartões internacionais não funcionam normalmente na Rússia, o que dificulta comprar anúncios do Yandex Direct ou pagar serviços do Yandex a partir do estrangeiro. Infraestrutura: alguns fornecedores de alojamento e CDN não servem tráfego russo, e um alojamento lento prejudica um sinal de classificação. Conformidade: a lei russa de localização de dados exige que os dados pessoais dos cidadãos estejam em servidores fisicamente na Rússia; o Metrica é conforme por conceção, e uma solução de analítica própria é uma questão jurídica.'
         confidence: 8
         reference:
           - docs/4-regional-markets/9-russia/en.md
@@ -86,6 +135,13 @@ data:
         question:
           en: Does Yandex support IndexNow?
           cn: Yandex 支持 IndexNow 吗？
+          de: 'Unterstützt Yandex IndexNow?'
+          es: '¿Yandex es compatible con IndexNow?'
+          ja: 'Yandex は IndexNow に対応していますか?'
+          ko: 'Yandex는 IndexNow를 지원하나요?'
+          pl: 'Czy Yandex obsługuje IndexNow?'
+          pt-br: 'O Yandex oferece suporte ao IndexNow?'
+          pt-pt: 'O Yandex suporta o IndexNow?'
         answer:
           en: |
             Yes — Yandex was a founding participant of IndexNow together
@@ -96,6 +152,13 @@ data:
             支持——Yandex 是和 Bing 一起的 IndexNow 创始参与方。一个端点
             覆盖 Yandex、Bing 和 Seznam，俄罗斯市场的即时提交因此是一个
             已解决的问题，而不是苦等。
+          de: 'Ja – Yandex war gemeinsam mit Bing Gründungsteilnehmer von IndexNow. Ein einziger Endpunkt deckt Yandex, Bing und Seznam ab, womit die sofortige Übermittlung im russischen Markt ein gelöstes Problem ist, statt Wartezeit zu bedeuten.'
+          es: 'Sí: Yandex fue participante fundador de IndexNow junto con Bing. Un único endpoint cubre Yandex, Bing y Seznam, lo que convierte el envío instantáneo en el mercado ruso en un problema resuelto en lugar de una espera.'
+          ja: 'はい。Yandex は Bing とともに IndexNow の創設メンバーです。1 つのエンドポイントで Yandex、Bing、Seznam をカバーできるため、ロシア市場での即時送信は、待つものではなく解決済みの課題になっています。'
+          ko: '네. Yandex는 Bing과 함께 IndexNow의 창립 참여사입니다. 하나의 엔드포인트로 Yandex, Bing, Seznam을 모두 커버하므로, 러시아 시장에서의 즉시 제출은 기다려야 하는 일이 아니라 이미 해결된 문제입니다.'
+          pl: 'Tak – Yandex był współzałożycielem IndexNow razem z Bingiem. Jeden endpoint obsługuje Yandex, Bing i Seznam, dzięki czemu natychmiastowe zgłaszanie na rynku rosyjskim jest problemem rozwiązanym, a nie czekaniem.'
+          pt-br: 'Sim: o Yandex foi participante fundador do IndexNow, junto com o Bing. Um único endpoint cobre Yandex, Bing e Seznam, o que faz do envio instantâneo no mercado russo um problema resolvido, e não uma espera.'
+          pt-pt: 'Sim: o Yandex foi participante fundador do IndexNow, juntamente com o Bing. Um único endpoint abrange Yandex, Bing e Seznam, o que faz da submissão instantânea no mercado russo um problema resolvido, e não uma espera.'
         confidence: 9
         reference:
           - docs/4-regional-markets/9-russia/en.md

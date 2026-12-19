@@ -4,14 +4,35 @@ data:
   - name:
       en: indexnow
       cn: indexnow
+      de: 'IndexNow'
+      es: 'IndexNow'
+      ja: 'IndexNow'
+      ko: 'IndexNow'
+      pl: 'IndexNow'
+      pt-br: 'IndexNow'
+      pt-pt: 'IndexNow'
     qa:
       - id: what-is-indexnow
         question:
           en: What is IndexNow?
           cn: 什么是 IndexNow？
+          de: 'Was ist IndexNow?'
+          es: '¿Qué es IndexNow?'
+          ja: 'IndexNow とは何ですか？'
+          ko: 'IndexNow란 무엇인가요?'
+          pl: 'Czym jest IndexNow?'
+          pt-br: 'O que é o IndexNow?'
+          pt-pt: 'O que é o IndexNow?'
         answer:
           en: A protocol co-developed by Microsoft Bing and Yandex (joined by Seznam, Naver, DuckDuckGo via Bing). Submit URLs as soon as they're added / updated / deleted, and the engines crawl within minutes.
           cn: 微软 Bing 与 Yandex（Seznam、Naver、DuckDuckGo via Bing 加入）共同开发的协议。URL 添加 / 更新 / 删除即提交，引擎在分钟级爬取。
+          de: 'Ein Protokoll, das Microsoft Bing und Yandex gemeinsam entwickelt haben (hinzu kommen Seznam, Naver und – über Bing – DuckDuckGo). Du reichst URLs ein, sobald sie hinzugefügt, aktualisiert oder gelöscht werden, und die Suchmaschinen crawlen sie innerhalb weniger Minuten.'
+          es: 'Un protocolo desarrollado conjuntamente por Microsoft Bing y Yandex (al que se suman Seznam, Naver y DuckDuckGo a través de Bing). Envías las URL en cuanto se añaden, actualizan o eliminan, y los buscadores las rastrean en cuestión de minutos.'
+          ja: 'Microsoft Bing と Yandex が共同で開発したプロトコルです（Seznam、Naver、および Bing 経由の DuckDuckGo も対応しています）。URL が追加・更新・削除された時点ですぐに送信すると、検索エンジンが数分以内にクロールします。'
+          ko: 'Microsoft Bing과 Yandex가 공동 개발한 프로토콜입니다(Seznam, Naver, 그리고 Bing을 통한 DuckDuckGo도 지원합니다). URL이 추가, 갱신, 삭제되는 즉시 제출하면 검색 엔진이 몇 분 안에 크롤링합니다.'
+          pl: 'Protokół opracowany wspólnie przez Microsoft Bing i Yandex (dołączyły do niego Seznam, Naver oraz – przez Bing – DuckDuckGo). Zgłaszasz adresy URL zaraz po ich dodaniu, zaktualizowaniu lub usunięciu, a wyszukiwarki crawlują je w ciągu kilku minut.'
+          pt-br: 'Um protocolo desenvolvido em conjunto pelo Microsoft Bing e pelo Yandex (com adesão de Seznam, Naver e DuckDuckGo via Bing). Você envia as URLs assim que elas são adicionadas, atualizadas ou excluídas, e os mecanismos de busca as rastreiam em poucos minutos.'
+          pt-pt: 'Um protocolo desenvolvido em conjunto pelo Microsoft Bing e pelo Yandex (com adesão de Seznam, Naver e DuckDuckGo via Bing). Submete os URL assim que são adicionados, atualizados ou eliminados, e os motores de pesquisa rastreiam-nos em poucos minutos.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How do I use IndexNow?
           cn: 如何用 IndexNow？
+          de: 'Wie nutze ich IndexNow?'
+          es: '¿Cómo uso IndexNow?'
+          ja: 'IndexNow はどのように使いますか？'
+          ko: 'IndexNow는 어떻게 사용하나요?'
+          pl: 'Jak korzystać z IndexNow?'
+          pt-br: 'Como uso o IndexNow?'
+          pt-pt: 'Como se utiliza o IndexNow?'
         answer:
           en: "(1) Generate an 8+ char lowercase alphanumeric key at indexnow.org. (2) Host the key as a text file at your root: /<key>.txt. (3) POST to api.indexnow.org with your key and URL list. (4) Hook your CMS to POST on publish / update / delete."
           cn: （1）在 indexnow.org 生成 8+ 字符的小写字母数字 key。（2）把 key 作为文本文件托管在根目录：/<key>.txt。（3）POST 到 api.indexnow.org，带上 key 与 URL 列表。（4）钩 CMS 在发布 / 更新 / 删除时 POST。
+          de: '(1) Erzeuge auf indexnow.org einen Schlüssel aus mindestens 8 Kleinbuchstaben und Ziffern. (2) Lege den Schlüssel als Textdatei im Stammverzeichnis ab: /<key>.txt. (3) Sende einen POST an api.indexnow.org mit deinem Schlüssel und der URL-Liste. (4) Binde dein CMS so ein, dass es beim Veröffentlichen, Aktualisieren und Löschen einen POST auslöst.'
+          es: '(1) Genera en indexnow.org una clave alfanumérica en minúsculas de al menos 8 caracteres. (2) Aloja la clave como archivo de texto en la raíz del sitio: /<key>.txt. (3) Haz un POST a api.indexnow.org con tu clave y la lista de URL. (4) Configura tu CMS para que haga el POST al publicar, actualizar o eliminar contenido.'
+          ja: '(1) indexnow.org で、小文字の英数字8文字以上のキーを生成します。(2) そのキーをテキストファイルとしてルートに配置します：/<key>.txt。(3) キーと URL リストを付けて api.indexnow.org に POST します。(4) CMS を設定し、公開・更新・削除のたびに POST が実行されるようにします。'
+          ko: '(1) indexnow.org에서 소문자 영숫자 8자 이상의 키를 생성합니다. (2) 키를 텍스트 파일로 루트에 올립니다: /<key>.txt. (3) 키와 URL 목록을 담아 api.indexnow.org로 POST합니다. (4) CMS에서 게시, 수정, 삭제 시마다 POST가 전송되도록 연동합니다.'
+          pl: '(1) Wygeneruj na indexnow.org klucz złożony z co najmniej 8 małych liter i cyfr. (2) Umieść klucz jako plik tekstowy w katalogu głównym: /<key>.txt. (3) Wyślij POST na api.indexnow.org z kluczem i listą adresów URL. (4) Skonfiguruj CMS tak, aby wysyłał POST przy publikacji, aktualizacji i usunięciu treści.'
+          pt-br: '(1) Gere em indexnow.org uma chave alfanumérica em minúsculas com pelo menos 8 caracteres. (2) Hospede a chave como arquivo de texto na raiz do site: /<key>.txt. (3) Faça um POST para api.indexnow.org com a sua chave e a lista de URLs. (4) Configure o seu CMS para fazer o POST ao publicar, atualizar ou excluir conteúdo.'
+          pt-pt: '(1) Gere em indexnow.org uma chave alfanumérica em minúsculas com pelo menos 8 carateres. (2) Aloje a chave como ficheiro de texto na raiz do sítio: /<key>.txt. (3) Faça um POST para api.indexnow.org com a sua chave e a lista de URL. (4) Configure o seu CMS para fazer o POST ao publicar, atualizar ou eliminar conteúdo.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -32,9 +67,23 @@ data:
         question:
           en: Which search engines support IndexNow?
           cn: 哪些搜索引擎支持 IndexNow？
+          de: 'Welche Suchmaschinen unterstützen IndexNow?'
+          es: '¿Qué buscadores admiten IndexNow?'
+          ja: 'IndexNow に対応している検索エンジンはどれですか？'
+          ko: 'IndexNow를 지원하는 검색 엔진은 어디인가요?'
+          pl: 'Które wyszukiwarki obsługują IndexNow?'
+          pt-br: 'Quais mecanismos de busca oferecem suporte ao IndexNow?'
+          pt-pt: 'Que motores de pesquisa suportam o IndexNow?'
         answer:
           en: Bing, Yandex, Seznam, Naver (Korea), and DuckDuckGo (indirectly via Bing back-end). Google does not support IndexNow.
           cn: Bing、Yandex、Seznam、Naver（韩国）、DuckDuckGo（通过 Bing 后端间接）。Google 不支持 IndexNow。
+          de: 'Bing, Yandex, Seznam, Naver (Korea) und DuckDuckGo (indirekt über das Bing-Backend). Google unterstützt IndexNow nicht.'
+          es: 'Bing, Yandex, Seznam, Naver (Corea) y DuckDuckGo (de forma indirecta, a través del backend de Bing). Google no admite IndexNow.'
+          ja: 'Bing、Yandex、Seznam、Naver（韓国）、そして DuckDuckGo（Bing のバックエンド経由で間接的に）が対応しています。Google は IndexNow に対応していません。'
+          ko: 'Bing, Yandex, Seznam, Naver(한국), 그리고 DuckDuckGo(Bing 백엔드를 통해 간접적으로)가 지원합니다. Google은 IndexNow를 지원하지 않습니다.'
+          pl: 'Bing, Yandex, Seznam, Naver (Korea) oraz DuckDuckGo (pośrednio, przez backend Binga). Google nie obsługuje IndexNow.'
+          pt-br: 'Bing, Yandex, Seznam, Naver (Coreia) e DuckDuckGo (indiretamente, pelo back-end do Bing). O Google não oferece suporte ao IndexNow.'
+          pt-pt: 'Bing, Yandex, Seznam, Naver (Coreia) e DuckDuckGo (indiretamente, através do backend do Bing). A Google não suporta o IndexNow.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -43,9 +92,23 @@ data:
         question:
           en: What are IndexNow limits?
           cn: IndexNow 有什么限制？
+          de: 'Welche Limits hat IndexNow?'
+          es: '¿Cuáles son los límites de IndexNow?'
+          ja: 'IndexNow にはどのような制限がありますか？'
+          ko: 'IndexNow의 제한 사항은 무엇인가요?'
+          pl: 'Jakie są limity IndexNow?'
+          pt-br: 'Quais são os limites do IndexNow?'
+          pt-pt: 'Quais são os limites do IndexNow?'
         answer:
           en: 10,000 URLs per POST; 1 request per second rate limit; URLs must be absolute and percent-encoded.
           cn: 每次 POST 10,000 URL；速率限制每秒 1 次请求；URL 必须绝对且 percent-encoded。
+          de: '10.000 URLs pro POST; Ratenlimit von 1 Anfrage pro Sekunde; URLs müssen absolut und prozentkodiert sein.'
+          es: '10.000 URL por POST; límite de frecuencia de 1 solicitud por segundo; las URL deben ser absolutas y estar codificadas con porcentaje.'
+          ja: '1回の POST につき最大10,000 URL、レート制限は1秒あたり1リクエスト、URL は絶対 URL でパーセントエンコードされている必要があります。'
+          ko: 'POST 한 번에 URL 최대 10,000개, 속도 제한은 초당 1회 요청이며, URL은 절대 경로여야 하고 퍼센트 인코딩되어 있어야 합니다.'
+          pl: '10 000 adresów URL na jedno żądanie POST; limit 1 żądania na sekundę; adresy URL muszą być bezwzględne i zakodowane procentowo.'
+          pt-br: '10.000 URLs por POST; limite de taxa de 1 requisição por segundo; as URLs devem ser absolutas e codificadas com porcentagem.'
+          pt-pt: '10 000 URL por POST; limite de 1 pedido por segundo; os URL têm de ser absolutos e codificados com percentagem.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -53,14 +116,35 @@ data:
   - name:
       en: bing webmaster tools
       cn: bing webmaster tools
+      de: 'Bing Webmaster Tools'
+      es: 'Bing Webmaster Tools'
+      ja: 'Bing ウェブマスターツール'
+      ko: 'Bing 웹마스터 도구'
+      pl: 'Bing Webmaster Tools'
+      pt-br: 'Bing Webmaster Tools'
+      pt-pt: 'Bing Webmaster Tools'
     qa:
       - id: what-is-bwt
         question:
           en: What is Bing Webmaster Tools?
           cn: 什么是 Bing Webmaster Tools？
+          de: 'Was sind die Bing Webmaster Tools?'
+          es: '¿Qué es Bing Webmaster Tools?'
+          ja: 'Bing ウェブマスターツールとは何ですか？'
+          ko: 'Bing 웹마스터 도구란 무엇인가요?'
+          pl: 'Czym są Bing Webmaster Tools?'
+          pt-br: 'O que é o Bing Webmaster Tools?'
+          pt-pt: 'O que são as Bing Webmaster Tools?'
         answer:
           en: A free tool from Microsoft that mirrors Google Search Console — indexing status, sitemaps, URL inspection, manual actions, backlinks, keyword analysis, IndexNow submission.
           cn: 微软提供的免费工具，镜像 Google Search Console——收录状态、sitemap、URL 检查、人工操作、反向链接、关键词分析、IndexNow 提交。
+          de: 'Ein kostenloses Tool von Microsoft, das der Google Search Console entspricht – mit Indexierungsstatus, Sitemaps, URL-Prüfung, manuellen Maßnahmen, Backlinks, Keyword-Analyse und IndexNow-Einreichung.'
+          es: 'Una herramienta gratuita de Microsoft que replica Google Search Console: estado de indexación, sitemaps, inspección de URL, acciones manuales, backlinks, análisis de palabras clave y envío por IndexNow.'
+          ja: 'Google Search Console に相当する Microsoft の無料ツールです。インデックス状況、サイトマップ、URL 検査、手動による対策、被リンク、キーワード分析、IndexNow による送信などが利用できます。'
+          ko: 'Google Search Console과 유사한 Microsoft의 무료 도구로, 색인 상태, 사이트맵, URL 검사, 수동 조치, 백링크, 키워드 분석, IndexNow 제출 기능을 제공합니다.'
+          pl: 'Bezpłatne narzędzie Microsoftu odpowiadające Google Search Console – z informacjami o indeksowaniu, mapami witryny, inspekcją adresów URL, działaniami ręcznymi, linkami zwrotnymi, analizą słów kluczowych i zgłaszaniem przez IndexNow.'
+          pt-br: 'Uma ferramenta gratuita da Microsoft que espelha o Google Search Console: status de indexação, sitemaps, inspeção de URL, ações manuais, backlinks, análise de palavras-chave e envio por IndexNow.'
+          pt-pt: 'Uma ferramenta gratuita da Microsoft que espelha o Google Search Console: estado da indexação, sitemaps, inspeção de URL, ações manuais, backlinks, análise de palavras-chave e submissão por IndexNow.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -69,9 +153,23 @@ data:
         question:
           en: How do I verify my site in Bing Webmaster Tools?
           cn: 如何在 Bing Webmaster Tools 验证站点？
+          de: 'Wie verifiziere ich meine Website in den Bing Webmaster Tools?'
+          es: '¿Cómo verifico mi sitio en Bing Webmaster Tools?'
+          ja: 'Bing ウェブマスターツールでサイトを確認（所有権の確認）するにはどうすればよいですか？'
+          ko: 'Bing 웹마스터 도구에서 내 사이트를 소유권 확인하려면 어떻게 하나요?'
+          pl: 'Jak zweryfikować witrynę w Bing Webmaster Tools?'
+          pt-br: 'Como verifico meu site no Bing Webmaster Tools?'
+          pt-pt: 'Como verifico o meu sítio nas Bing Webmaster Tools?'
         answer:
           en: Bingbot XML file upload, meta tag, DNS CNAME, or import from Google Search Console. Importing from GSC is the fastest if you already verified there.
           cn: 上传 Bingbot XML 文件、meta 标签、DNS CNAME，或从 Google Search Console 导入。如果你已在 GSC 验证，从 GSC 导入最快。
+          de: 'Per Upload der Bingbot-XML-Datei, Meta-Tag, DNS-CNAME oder per Import aus der Google Search Console. Der Import aus der GSC ist am schnellsten, wenn du dort schon verifiziert hast.'
+          es: 'Mediante la subida del archivo XML de Bingbot, una metaetiqueta, un CNAME de DNS o la importación desde Google Search Console. Importar desde GSC es lo más rápido si ya verificaste el sitio allí.'
+          ja: 'Bingbot 用 XML ファイルのアップロード、メタタグ、DNS の CNAME、または Google Search Console からのインポートで確認できます。すでに GSC で確認済みの場合は、GSC からのインポートが最も手早い方法です。'
+          ko: 'Bingbot XML 파일 업로드, 메타 태그, DNS CNAME, 또는 Google Search Console에서 가져오기로 확인할 수 있습니다. 이미 GSC에서 확인을 마쳤다면 GSC에서 가져오는 방법이 가장 빠릅니다.'
+          pl: 'Przez przesłanie pliku XML dla Bingbota, metatag, rekord DNS CNAME albo import z Google Search Console. Import z GSC jest najszybszy, jeśli witryna jest już tam zweryfikowana.'
+          pt-br: 'Pelo upload do arquivo XML do Bingbot, por meta tag, por CNAME de DNS ou pela importação do Google Search Console. Importar do GSC é o mais rápido se você já verificou o site lá.'
+          pt-pt: 'Através do carregamento do ficheiro XML do Bingbot, de uma metaetiqueta, de um CNAME de DNS ou da importação a partir do Google Search Console. Importar do GSC é o mais rápido se já verificou o sítio lá.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -79,14 +177,35 @@ data:
   - name:
       en: ranking differences
       cn: 排名差异
+      de: 'Ranking-Unterschiede'
+      es: 'Diferencias de posicionamiento'
+      ja: 'ランキングの違い'
+      ko: '순위 결정의 차이'
+      pl: 'Różnice w rankingu'
+      pt-br: 'Diferenças de ranqueamento'
+      pt-pt: 'Diferenças de classificação'
     qa:
       - id: bing-vs-google
         question:
           en: How is Bing SEO different from Google SEO?
           cn: Bing SEO 与 Google SEO 有何不同？
+          de: 'Wie unterscheidet sich Bing-SEO von Google-SEO?'
+          es: '¿En qué se diferencia el SEO para Bing del SEO para Google?'
+          ja: 'Bing の SEO と Google の SEO はどう違いますか？'
+          ko: 'Bing SEO는 Google SEO와 어떻게 다른가요?'
+          pl: 'Czym SEO pod Binga różni się od SEO pod Google?'
+          pt-br: 'Como o SEO para Bing é diferente do SEO para Google?'
+          pt-pt: 'Em que difere o SEO para o Bing do SEO para a Google?'
         answer:
           en: "Bing weighs social signals more heavily, prefers exact-match keywords, gives more weight to domain age, and rewards multimedia more. Where they agree: content quality, E-E-A-T-like signals, backlinks, HTTPS, mobile, page speed, structured data."
           cn: Bing 更重视社交信号，偏好精确匹配关键词，对域名年龄权重更大，对多媒体奖励更多。一致之处：内容质量、E-E-A-T 类信号、反向链接、HTTPS、移动、页面速度、结构化数据。
+          de: 'Bing gewichtet Social Signals stärker, bevorzugt Exact-Match-Keywords, misst dem Domainalter mehr Gewicht bei und belohnt Multimedia-Inhalte stärker. Gemeinsamkeiten: Inhaltsqualität, E-E-A-T-ähnliche Signale, Backlinks, HTTPS, Mobilfreundlichkeit, Seitengeschwindigkeit und strukturierte Daten.'
+          es: 'Bing da más peso a las señales sociales, prefiere las palabras clave de concordancia exacta, valora más la antigüedad del dominio y recompensa más el contenido multimedia. Coinciden en la calidad del contenido, las señales de tipo E-E-A-T, los backlinks, HTTPS, la compatibilidad con móviles, la velocidad de página y los datos estructurados.'
+          ja: 'Bing はソーシャルシグナルをより重視し、完全一致のキーワードを好み、ドメインの運用年数をより高く評価し、マルチメディアをより優遇します。両者に共通するのは、コンテンツの品質、E-E-A-T に近いシグナル、被リンク、HTTPS、モバイル対応、ページ速度、構造化データです。'
+          ko: 'Bing은 소셜 신호를 더 중요하게 보고, 정확히 일치하는 키워드를 선호하며, 도메인 연식에 더 큰 비중을 두고, 멀티미디어를 더 높이 평가합니다. 두 검색 엔진이 공통으로 중시하는 요소는 콘텐츠 품질, E-E-A-T와 유사한 신호, 백링크, HTTPS, 모바일 대응, 페이지 속도, 구조화된 데이터입니다.'
+          pl: 'Bing mocniej uwzględnia sygnały społecznościowe, preferuje dokładne dopasowanie słów kluczowych, przykłada większą wagę do wieku domeny i bardziej nagradza treści multimedialne. Wspólne dla obu wyszukiwarek są: jakość treści, sygnały zbliżone do E-E-A-T, linki zwrotne, HTTPS, dostosowanie do urządzeń mobilnych, szybkość strony i dane strukturalne.'
+          pt-br: 'O Bing dá mais peso a sinais sociais, prefere palavras-chave de correspondência exata, valoriza mais a idade do domínio e recompensa mais o conteúdo multimídia. Os dois concordam em qualidade do conteúdo, sinais semelhantes ao E-E-A-T, backlinks, HTTPS, compatibilidade com dispositivos móveis, velocidade de página e dados estruturados.'
+          pt-pt: 'O Bing dá mais peso aos sinais sociais, prefere palavras-chave de correspondência exata, valoriza mais a idade do domínio e recompensa mais o conteúdo multimédia. Os dois coincidem na qualidade do conteúdo, nos sinais semelhantes ao E-E-A-T, nas backlinks, no HTTPS, na compatibilidade com dispositivos móveis, na velocidade da página e nos dados estruturados.'
         confidence: 8
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -95,9 +214,23 @@ data:
         question:
           en: Why do social signals matter more on Bing?
           cn: 为什么社交信号在 Bing 上更重要？
+          de: 'Warum sind Social Signals bei Bing wichtiger?'
+          es: '¿Por qué las señales sociales importan más en Bing?'
+          ja: 'Bing でソーシャルシグナルがより重要なのはなぜですか？'
+          ko: 'Bing에서 소셜 신호가 더 중요한 이유는 무엇인가요?'
+          pl: 'Dlaczego sygnały społecznościowe są ważniejsze w Bingu?'
+          pt-br: 'Por que os sinais sociais importam mais no Bing?'
+          pt-pt: 'Porque é que os sinais sociais têm mais importância no Bing?'
         answer:
           en: Bing officially weighs social shares (Twitter, Facebook, Reddit) more than Google. Aim for engagement on Reddit / X / Facebook / LinkedIn in addition to SEO.
           cn: Bing 官方比 Google 更重视社交分享（Twitter、Facebook、Reddit）。除 SEO 外，也要在 Reddit / X / Facebook / LinkedIn 上做互动。
+          de: 'Bing gewichtet Social Shares (Twitter, Facebook, Reddit) offiziell stärker als Google. Sorge neben der SEO auch für Interaktion auf Reddit, X, Facebook und LinkedIn.'
+          es: 'Bing da oficialmente más peso que Google a los contenidos compartidos en redes sociales (Twitter, Facebook, Reddit). Además del SEO, busca generar interacción en Reddit, X, Facebook y LinkedIn.'
+          ja: 'Bing は、Google よりもソーシャルでのシェア（Twitter、Facebook、Reddit）を公式に重視しています。SEO に加えて、Reddit、X、Facebook、LinkedIn でのエンゲージメントも狙いましょう。'
+          ko: 'Bing은 Google보다 소셜 공유(Twitter, Facebook, Reddit)를 더 중요하게 반영한다고 공식적으로 밝혔습니다. SEO와 함께 Reddit, X, Facebook, LinkedIn에서의 참여도 높이는 것이 좋습니다.'
+          pl: 'Bing oficjalnie przykłada do udostępnień w mediach społecznościowych (Twitter, Facebook, Reddit) większą wagę niż Google. Poza SEO warto budować zaangażowanie na Reddicie, X, Facebooku i LinkedInie.'
+          pt-br: 'O Bing oficialmente dá mais peso a compartilhamentos sociais (Twitter, Facebook, Reddit) do que o Google. Além do SEO, busque engajamento no Reddit, no X, no Facebook e no LinkedIn.'
+          pt-pt: 'O Bing dá oficialmente mais peso às partilhas sociais (Twitter, Facebook, Reddit) do que a Google. Além do SEO, procure gerar interação no Reddit, no X, no Facebook e no LinkedIn.'
         confidence: 7
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md
@@ -105,14 +238,35 @@ data:
   - name:
       en: google vs bing
       cn: google vs bing
+      de: 'Google vs. Bing'
+      es: 'Google frente a Bing'
+      ja: 'Google と Bing の比較'
+      ko: 'Google과 Bing 비교'
+      pl: 'Google a Bing'
+      pt-br: 'Google vs. Bing'
+      pt-pt: 'Google vs. Bing'
     qa:
       - id: shared-backend
         question:
           en: Does Yahoo / DuckDuckGo / Ecosia use the same index as Bing?
           cn: Yahoo / DuckDuckGo / Ecosia 与 Bing 用同一索引吗？
+          de: 'Nutzen Yahoo, DuckDuckGo und Ecosia denselben Index wie Bing?'
+          es: '¿Yahoo, DuckDuckGo y Ecosia usan el mismo índice que Bing?'
+          ja: 'Yahoo、DuckDuckGo、Ecosia は Bing と同じインデックスを使っていますか？'
+          ko: 'Yahoo, DuckDuckGo, Ecosia는 Bing과 같은 색인을 사용하나요?'
+          pl: 'Czy Yahoo, DuckDuckGo i Ecosia korzystają z tego samego indeksu co Bing?'
+          pt-br: 'Yahoo, DuckDuckGo e Ecosia usam o mesmo índice do Bing?'
+          pt-pt: 'Yahoo, DuckDuckGo e Ecosia usam o mesmo índice do Bing?'
         answer:
           en: Yahoo has used Bing's index since 2009. DuckDuckGo and Ecosia also use Bing's index for most queries (DuckDuckGo adds its own crawler for some links). Optimize for Bing once; coverage follows.
           cn: Yahoo 自 2009 年起使用 Bing 的索引。DuckDuckGo 与 Ecosia 也在大多数查询上用 Bing 的索引（DuckDuckGo 对部分链接加自己的爬虫）。为 Bing 优化一次；覆盖随之而来。
+          de: 'Yahoo nutzt den Index von Bing seit 2009. Auch DuckDuckGo und Ecosia greifen für die meisten Suchanfragen auf den Bing-Index zurück (DuckDuckGo ergänzt für einige Links einen eigenen Crawler). Optimiere einmal für Bing, dann folgt die Abdeckung automatisch.'
+          es: 'Yahoo usa el índice de Bing desde 2009. DuckDuckGo y Ecosia también usan el índice de Bing para la mayoría de las consultas (DuckDuckGo añade su propio rastreador para algunos enlaces). Optimiza para Bing una vez y la cobertura llega sola.'
+          ja: 'Yahoo は2009年から Bing のインデックスを使っています。DuckDuckGo と Ecosia も、ほとんどのクエリで Bing のインデックスを利用しています（DuckDuckGo は一部のリンクについて独自のクローラーも併用しています）。Bing 向けに一度最適化すれば、その分のカバー範囲も付いてきます。'
+          ko: 'Yahoo는 2009년부터 Bing의 색인을 사용해 왔습니다. DuckDuckGo와 Ecosia도 대부분의 검색어에서 Bing의 색인을 사용합니다(DuckDuckGo는 일부 링크에 대해 자체 크롤러를 함께 씁니다). Bing에 한 번만 최적화하면 나머지 노출 범위는 따라옵니다.'
+          pl: 'Yahoo korzysta z indeksu Binga od 2009 roku. DuckDuckGo i Ecosia również opierają się na indeksie Binga przy większości zapytań (DuckDuckGo dodaje własnego crawlera dla części linków). Wystarczy raz zoptymalizować stronę pod Binga, a zasięg pojawi się sam.'
+          pt-br: 'O Yahoo usa o índice do Bing desde 2009. O DuckDuckGo e o Ecosia também usam o índice do Bing para a maioria das consultas (o DuckDuckGo adiciona um rastreador próprio para alguns links). Otimize para o Bing uma vez e a cobertura vem junto.'
+          pt-pt: 'O Yahoo usa o índice do Bing desde 2009. O DuckDuckGo e o Ecosia também usam o índice do Bing para a maioria das consultas (o DuckDuckGo acrescenta um rastreador próprio para algumas ligações). Otimize uma vez para o Bing e a cobertura vem por arrasto.'
         confidence: 9
         reference:
           - docs/2-global-engines/2-bing-indexnow/en.md

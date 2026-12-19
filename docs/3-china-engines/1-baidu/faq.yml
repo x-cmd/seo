@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: what-is-baidu
         question:
           en: What is Baidu?
           cn: 什么是百度？
+          de: 'Was ist Baidu?'
+          es: '¿Qué es Baidu?'
+          ja: 'Baidu とは何ですか？'
+          ko: 'Baidu란 무엇인가요?'
+          pl: 'Czym jest Baidu?'
+          pt-br: 'O que é o Baidu?'
+          pt-pt: 'O que é o Baidu?'
         answer:
           en: The dominant Chinese-language search engine. ~75% of Chinese-language search market in 2026. Operates the Search Resource Platform (ziyuan.baidu.com) and its own product ecosystem (Tieba, Baike, Zhidao, Maps).
           cn: 中文搜索的龙头。2026 年占据中文搜索市场约 75%。运营搜索资源平台（ziyuan.baidu.com）与自有产品生态（贴吧、百科、知道、地图）。
+          de: 'Die dominierende chinesischsprachige Suchmaschine. 2026 hat sie rund 75 % des chinesischsprachigen Suchmarkts. Baidu betreibt die Search Resource Platform (ziyuan.baidu.com) und ein eigenes Produkt-Ökosystem (Tieba, Baike, Zhidao, Maps).'
+          es: 'El buscador dominante en chino. En 2026 concentra alrededor del 75 % del mercado de búsqueda en chino. Opera la Search Resource Platform (ziyuan.baidu.com) y su propio ecosistema de productos (Tieba, Baike, Zhidao, Maps).'
+          ja: '中国語圏で圧倒的なシェアを持つ検索エンジンです。2026年時点で、中国語の検索市場の約75%を占めています。Search Resource Platform（ziyuan.baidu.com）と、独自のプロダクトエコシステム（Tieba、Baike、Zhidao、Maps）を運営しています。'
+          ko: '중국어권을 장악한 검색 엔진입니다. 2026년 기준 중국어 검색 시장의 약 75%를 차지합니다. Search Resource Platform(ziyuan.baidu.com)과 자체 서비스 생태계(Tieba, Baike, Zhidao, Maps)를 운영합니다.'
+          pl: 'Dominująca wyszukiwarka w języku chińskim. W 2026 roku ma około 75% chińskojęzycznego rynku wyszukiwania. Prowadzi Search Resource Platform (ziyuan.baidu.com) oraz własny ekosystem produktów (Tieba, Baike, Zhidao, Maps).'
+          pt-br: 'O mecanismo de busca dominante em chinês. Em 2026, tem cerca de 75% do mercado de busca em chinês. Opera a Search Resource Platform (ziyuan.baidu.com) e seu próprio ecossistema de produtos (Tieba, Baike, Zhidao, Maps).'
+          pt-pt: 'O motor de pesquisa dominante em chinês. Em 2026, tem cerca de 75 % do mercado de pesquisa em chinês. Opera a Search Resource Platform (ziyuan.baidu.com) e o seu próprio ecossistema de produtos (Tieba, Baike, Zhidao, Maps).'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How do I optimize for Baidu?
           cn: 如何为百度优化？
+          de: 'Wie optimiere ich für Baidu?'
+          es: '¿Cómo optimizo para Baidu?'
+          ja: 'Baidu 向けに最適化するにはどうすればよいですか？'
+          ko: 'Baidu에 맞춰 최적화하려면 어떻게 해야 하나요?'
+          pl: 'Jak zoptymalizować stronę pod Baidu?'
+          pt-br: 'Como otimizo para o Baidu?'
+          pt-pt: 'Como otimizo para o Baidu?'
         answer:
           en: ICP filing + Simplified Chinese content + Baidu Search Resource Platform + sitemap submission + auto-push JS + backlinks from Chinese .cn / .com.cn domains + presence in Tieba / Baike / Zhidao.
           cn: ICP 备案 + 简体中文内容 + 百度搜索资源平台 + sitemap 提交 + 自动推送 JS + 来自中国 .cn / .com.cn 域的反向链接 + 在贴吧 / 百科 / 知道上的存在。
+          de: 'ICP-Registrierung + Inhalte in vereinfachtem Chinesisch + Baidu Search Resource Platform + Sitemap-Einreichung + Auto-Push-JS + Backlinks von chinesischen .cn- / .com.cn-Domains + Präsenz in Tieba / Baike / Zhidao.'
+          es: 'Registro ICP + contenido en chino simplificado + Baidu Search Resource Platform + envío de sitemap + JS de envío automático + backlinks de dominios chinos .cn / .com.cn + presencia en Tieba / Baike / Zhidao.'
+          ja: 'ICP ライセンス（届出）の取得、簡体字中国語のコンテンツ、Baidu Search Resource Platform の利用、サイトマップの送信、自動プッシュ JS の設置、中国の .cn / .com.cn ドメインからの被リンク、そして Tieba / Baike / Zhidao への露出が基本になります。'
+          ko: 'ICP 등록 + 중국어 간체 콘텐츠 + Baidu Search Resource Platform + 사이트맵 제출 + 자동 푸시 JS + 중국 .cn / .com.cn 도메인의 백링크 + Tieba / Baike / Zhidao 노출이 기본입니다.'
+          pl: 'Rejestracja ICP + treści w chińskim uproszczonym + Baidu Search Resource Platform + zgłoszenie mapy witryny + skrypt JS do automatycznego wysyłania adresów + linki zwrotne z chińskich domen .cn / .com.cn + obecność w Tieba / Baike / Zhidao.'
+          pt-br: 'Registro ICP + conteúdo em chinês simplificado + Baidu Search Resource Platform + envio de sitemap + JS de envio automático + backlinks de domínios chineses .cn / .com.cn + presença no Tieba / Baike / Zhidao.'
+          pt-pt: 'Registo ICP + conteúdo em chinês simplificado + Baidu Search Resource Platform + submissão de sitemap + JS de envio automático + backlinks de domínios chineses .cn / .com.cn + presença no Tieba / Baike / Zhidao.'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -31,14 +66,35 @@ data:
   - name:
       en: icp filing
       cn: icp 备案
+      de: 'ICP-Registrierung'
+      es: 'Registro ICP'
+      ja: 'ICP ライセンス（届出）'
+      ko: 'ICP 등록'
+      pl: 'Rejestracja ICP'
+      pt-br: 'Registro ICP'
+      pt-pt: 'Registo ICP'
     qa:
       - id: what-is-icp
         question:
           en: What is ICP filing?
           cn: 什么是 ICP 备案？
+          de: 'Was ist die ICP-Registrierung?'
+          es: '¿Qué es el registro ICP?'
+          ja: 'ICP ライセンス（届出）とは何ですか？'
+          ko: 'ICP 등록이란 무엇인가요?'
+          pl: 'Czym jest rejestracja ICP?'
+          pt-br: 'O que é o registro ICP?'
+          pt-pt: 'O que é o registo ICP?'
         answer:
           en: A filing with China's Ministry of Industry and Information Technology (MIIT) required for sites hosted on mainland China servers. Done via your host provider (Aliyun, Tencent Cloud); takes 7-20 days.
           cn: 向中国工信部（MIIT）的备案，大陆服务器上的站点必需。通过主机商（阿里云、腾讯云）办理；7-20 天。
+          de: 'Eine Registrierung beim chinesischen Ministerium für Industrie und Informationstechnologie (MIIT), die für Websites auf Servern in Festlandchina vorgeschrieben ist. Sie läuft über deinen Hosting-Anbieter (Aliyun, Tencent Cloud) und dauert 7 bis 20 Tage.'
+          es: 'Un registro ante el Ministerio de Industria y Tecnologías de la Información de China (MIIT), obligatorio para los sitios alojados en servidores de China continental. Se tramita a través de tu proveedor de hosting (Aliyun, Tencent Cloud) y tarda de 7 a 20 días.'
+          ja: '中国の工業情報化部（MIIT）への届出で、中国本土のサーバーでホスティングするサイトに必須です。ホスティング事業者（Aliyun、Tencent Cloud）を通じて手続きし、7〜20日ほどかかります。'
+          ko: '중국 공업정보화부(MIIT)에 하는 등록으로, 중국 본토 서버에서 호스팅되는 사이트에 필수입니다. 호스팅 업체(Aliyun, Tencent Cloud)를 통해 진행하며 7~20일이 걸립니다.'
+          pl: 'Rejestracja w chińskim Ministerstwie Przemysłu i Technologii Informacyjnych (MIIT), wymagana dla witryn hostowanych na serwerach w Chinach kontynentalnych. Załatwia się ją przez dostawcę hostingu (Aliyun, Tencent Cloud) i trwa 7–20 dni.'
+          pt-br: 'Um registro junto ao Ministério da Indústria e Tecnologia da Informação da China (MIIT), obrigatório para sites hospedados em servidores da China continental. É feito pelo seu provedor de hospedagem (Aliyun, Tencent Cloud) e leva de 7 a 20 dias.'
+          pt-pt: 'Um registo junto do Ministério da Indústria e das Tecnologias da Informação da China (MIIT), obrigatório para sítios alojados em servidores da China continental. É feito através do seu fornecedor de alojamento (Aliyun, Tencent Cloud) e demora entre 7 e 20 dias.'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -47,9 +103,23 @@ data:
         question:
           en: Do I need ICP filing for overseas servers?
           cn: 海外服务器需要 ICP 备案吗？
+          de: 'Brauche ich die ICP-Registrierung für Server im Ausland?'
+          es: '¿Necesito el registro ICP si uso servidores en el extranjero?'
+          ja: '海外のサーバーでも ICP ライセンス（届出）は必要ですか？'
+          ko: '해외 서버에도 ICP 등록이 필요한가요?'
+          pl: 'Czy rejestracja ICP jest potrzebna przy serwerach zagranicznych?'
+          pt-br: 'Preciso do registro ICP para servidores no exterior?'
+          pt-pt: 'Preciso do registo ICP para servidores no estrangeiro?'
         answer:
           en: No — ICP filing is required only for mainland China servers. Sites on Hong Kong / Singapore / US servers don't need ICP. Baidu still indexes them but they may have less competitive advantage.
           cn: 不 —— ICP 备案只对大陆服务器必需。香港 / 新加坡 / 美国服务器上的站点不需要 ICP。百度仍会收录，但竞争优势可能较小。
+          de: 'Nein – die ICP-Registrierung ist nur für Server in Festlandchina erforderlich. Websites auf Servern in Hongkong, Singapur oder den USA brauchen kein ICP. Baidu indexiert sie trotzdem, sie haben aber möglicherweise einen geringeren Wettbewerbsvorteil.'
+          es: 'No: el registro ICP solo es obligatorio para los servidores de China continental. Los sitios alojados en servidores de Hong Kong, Singapur o Estados Unidos no necesitan ICP. Baidu los indexa igualmente, aunque pueden tener menos ventaja competitiva.'
+          ja: 'いいえ。ICP ライセンス（届出）が必要なのは、中国本土のサーバーの場合だけです。香港、シンガポール、米国のサーバー上のサイトには ICP は不要です。Baidu はそれらのサイトもインデックスしますが、競争面では不利になる場合があります。'
+          ko: '아니요. ICP 등록은 중국 본토 서버에만 필요합니다. 홍콩, 싱가포르, 미국 서버에 있는 사이트는 ICP가 필요 없습니다. Baidu는 이런 사이트도 색인하지만 경쟁력 면에서는 불리할 수 있습니다.'
+          pl: 'Nie – rejestracja ICP jest wymagana tylko dla serwerów w Chinach kontynentalnych. Witryny na serwerach w Hongkongu, Singapurze czy USA nie potrzebują ICP. Baidu nadal je indeksuje, ale mogą mieć mniejszą przewagę konkurencyjną.'
+          pt-br: 'Não — o registro ICP é exigido apenas para servidores da China continental. Sites em servidores de Hong Kong, Singapura ou Estados Unidos não precisam de ICP. O Baidu continua a indexá-los, mas eles podem ter menos vantagem competitiva.'
+          pt-pt: 'Não — o registo ICP é exigido apenas para servidores da China continental. Os sítios em servidores de Hong Kong, Singapura ou Estados Unidos não precisam de ICP. O Baidu continua a indexá-los, mas podem ter menos vantagem competitiva.'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -57,14 +127,35 @@ data:
   - name:
       en: submission
       cn: 提交
+      de: 'Einreichung'
+      es: 'Envío'
+      ja: '送信'
+      ko: '제출'
+      pl: 'Zgłaszanie'
+      pt-br: 'Envio'
+      pt-pt: 'Submissão'
     qa:
       - id: how-to-submit
         question:
           en: How do I submit URLs to Baidu?
           cn: 如何向百度提交 URL？
+          de: 'Wie reiche ich URLs bei Baidu ein?'
+          es: '¿Cómo envío URL a Baidu?'
+          ja: 'Baidu に URL を送信するにはどうすればよいですか？'
+          ko: 'Baidu에 URL을 제출하려면 어떻게 하나요?'
+          pl: 'Jak zgłosić adresy URL do Baidu?'
+          pt-br: 'Como envio URLs ao Baidu?'
+          pt-pt: 'Como submeto URL ao Baidu?'
         answer:
           en: "Four ways: (1) Submit XML sitemap via the Search Resource Platform; (2) Manual URL submission (max 20 URLs at a time); (3) API submission (1000 URLs/submit, 10 submits/day per site); (4) Auto-push JS snippet that pushes URLs to Baidu on every page view."
           cn: 四种方式：（1）通过搜索资源平台提交 XML sitemap；（2）手动 URL 提交（每次最多 20 个 URL）；（3）API 提交（每次提交 1000 URL，每站每天 10 次）；（4）自动推送 JS 代码段，每次页面访问时推送 URL 给百度。
+          de: 'Auf vier Wegen: (1) XML-Sitemap über die Search Resource Platform einreichen; (2) manuelle URL-Einreichung (maximal 20 URLs auf einmal); (3) API-Einreichung (1000 URLs pro Einreichung, 10 Einreichungen pro Tag und Website); (4) Auto-Push-JS-Snippet, das bei jedem Seitenaufruf die URL an Baidu übermittelt.'
+          es: 'De cuatro formas: (1) enviar el sitemap XML a través de la Search Resource Platform; (2) envío manual de URL (máximo 20 URL a la vez); (3) envío por API (1000 URL por envío, 10 envíos al día por sitio); (4) un fragmento de JS de envío automático que manda la URL a Baidu en cada visita a la página.'
+          ja: '4つの方法があります。(1) Search Resource Platform から XML サイトマップを送信する。(2) URL を手動で送信する（1回あたり最大20 URL）。(3) API で送信する（1回あたり1,000 URL、サイトごとに1日10回まで）。(4) ページが表示されるたびに URL を Baidu に送る自動プッシュ JS スニペットを設置する。'
+          ko: '네 가지 방법이 있습니다. (1) Search Resource Platform에서 XML 사이트맵을 제출합니다. (2) URL을 수동으로 제출합니다(한 번에 최대 20개). (3) API로 제출합니다(제출당 URL 1,000개, 사이트당 하루 10회). (4) 페이지가 조회될 때마다 URL을 Baidu에 전송하는 자동 푸시 JS 스니펫을 사용합니다.'
+          pl: 'Są cztery sposoby: (1) wysłanie mapy witryny XML przez Search Resource Platform; (2) ręczne zgłaszanie adresów URL (maksymalnie 20 naraz); (3) zgłaszanie przez API (1000 adresów URL na zgłoszenie, 10 zgłoszeń dziennie na witrynę); (4) fragment kodu JS z automatycznym wysyłaniem, który przy każdym wyświetleniu strony przekazuje jej adres do Baidu.'
+          pt-br: 'De quatro formas: (1) enviar o sitemap XML pela Search Resource Platform; (2) envio manual de URLs (no máximo 20 por vez); (3) envio por API (1000 URLs por envio, 10 envios por dia por site); (4) um trecho de JS de envio automático que manda a URL ao Baidu a cada visualização da página.'
+          pt-pt: 'De quatro formas: (1) submeter o sitemap XML através da Search Resource Platform; (2) submissão manual de URL (no máximo 20 de cada vez); (3) submissão por API (1000 URL por submissão, 10 submissões por dia por sítio); (4) um excerto de JS de envio automático que envia o URL ao Baidu a cada visualização da página.'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -73,9 +164,23 @@ data:
         question:
           en: What is Baidu's auto-push JS?
           cn: 什么是百度的自动推送 JS？
+          de: 'Was ist das Auto-Push-JS von Baidu?'
+          es: '¿Qué es el JS de envío automático de Baidu?'
+          ja: 'Baidu の自動プッシュ JS とは何ですか？'
+          ko: 'Baidu의 자동 푸시 JS란 무엇인가요?'
+          pl: 'Czym jest automatyczne wysyłanie JS w Baidu?'
+          pt-br: 'O que é o JS de envio automático do Baidu?'
+          pt-pt: 'O que é o JS de envio automático do Baidu?'
         answer:
           en: A JS snippet hosted at //push.zhanzhang.baidu.com/push.js. Embed in your page and every page view pushes the URL to Baidu's crawl queue. The easiest way to get fast indexing.
           cn: 一个 JS 代码段托管在 //push.zhanzhang.baidu.com/push.js。嵌入页面后，每次页面访问把 URL 推到百度的爬取队列。最快收录的最简单方式。
+          de: 'Ein JS-Snippet, das unter //push.zhanzhang.baidu.com/push.js bereitgestellt wird. Bindest du es in deine Seite ein, wird bei jedem Seitenaufruf die URL in die Crawl-Warteschlange von Baidu gestellt. Der einfachste Weg zu schneller Indexierung.'
+          es: 'Un fragmento de JS alojado en //push.zhanzhang.baidu.com/push.js. Si lo incrustas en tu página, cada visita envía la URL a la cola de rastreo de Baidu. Es la forma más sencilla de conseguir una indexación rápida.'
+          ja: '//push.zhanzhang.baidu.com/push.js で配信されている JS スニペットです。ページに埋め込むと、ページが表示されるたびに、その URL が Baidu のクロールキューに送られます。インデックスを早める最も簡単な方法です。'
+          ko: '//push.zhanzhang.baidu.com/push.js에서 제공하는 JS 스니펫입니다. 페이지에 삽입해 두면 페이지가 조회될 때마다 해당 URL이 Baidu의 크롤링 대기열로 전송됩니다. 빠르게 색인되게 하는 가장 쉬운 방법입니다.'
+          pl: 'Fragment kodu JS udostępniany pod adresem //push.zhanzhang.baidu.com/push.js. Po osadzeniu go na stronie każde jej wyświetlenie wysyła adres URL do kolejki crawlowania Baidu. To najprostszy sposób na szybkie indeksowanie.'
+          pt-br: 'Um trecho de JS hospedado em //push.zhanzhang.baidu.com/push.js. Se você o incorporar na página, cada visualização envia a URL para a fila de rastreamento do Baidu. É a maneira mais fácil de conseguir indexação rápida.'
+          pt-pt: 'Um excerto de JS alojado em //push.zhanzhang.baidu.com/push.js. Se o incorporar na página, cada visualização envia o URL para a fila de rastreamento do Baidu. É a forma mais fácil de obter uma indexação rápida.'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -83,14 +188,35 @@ data:
   - name:
       en: ranking differences
       cn: 排名差异
+      de: 'Ranking-Unterschiede'
+      es: 'Diferencias de posicionamiento'
+      ja: 'ランキングの違い'
+      ko: '순위 결정의 차이'
+      pl: 'Różnice w rankingu'
+      pt-br: 'Diferenças de ranqueamento'
+      pt-pt: 'Diferenças de classificação'
     qa:
       - id: baidu-vs-google
         question:
           en: How is Baidu SEO different from Google SEO?
           cn: 百度 SEO 与 Google SEO 有何不同？
+          de: 'Wie unterscheidet sich Baidu-SEO von Google-SEO?'
+          es: '¿En qué se diferencia el SEO para Baidu del SEO para Google?'
+          ja: 'Baidu の SEO と Google の SEO はどう違いますか？'
+          ko: 'Baidu SEO는 Google SEO와 어떻게 다른가요?'
+          pl: 'Czym SEO pod Baidu różni się od SEO pod Google?'
+          pt-br: 'Como o SEO para Baidu é diferente do SEO para Google?'
+          pt-pt: 'Em que difere o SEO para o Baidu do SEO para a Google?'
         answer:
           en: Baidu requires ICP filing, weighs meta keywords + keyword density + domain age more than Google, ranks its own products (Tieba/Baike/Zhidao) higher, and indexes slower (1-4 weeks vs 1-7 days). Both agree on content quality, backlinks, HTTPS, mobile, structured data.
           cn: 百度需要 ICP 备案，比 Google 更看重 meta keywords + 关键词密度 + 域名年龄，给自有产品（贴吧/百科/知道）更高排名，收录更慢（1-4 周对比 1-7 天）。一致之处：内容质量、反向链接、HTTPS、移动、结构化数据。
+          de: 'Baidu setzt eine ICP-Registrierung voraus, gewichtet Meta-Keywords, Keyword-Dichte und Domainalter stärker als Google, rankt eigene Produkte (Tieba/Baike/Zhidao) höher und indexiert langsamer (1–4 Wochen statt 1–7 Tage). Einig sind sich beide bei Inhaltsqualität, Backlinks, HTTPS, Mobilfreundlichkeit und strukturierten Daten.'
+          es: 'Baidu exige el registro ICP, da más peso que Google a las meta keywords, la densidad de palabras clave y la antigüedad del dominio, posiciona mejor sus propios productos (Tieba/Baike/Zhidao) e indexa más despacio (de 1 a 4 semanas frente a 1–7 días). Ambos coinciden en la calidad del contenido, los backlinks, HTTPS, la compatibilidad con móviles y los datos estructurados.'
+          ja: 'Baidu は ICP ライセンス（届出）を必要とし、meta keywords、キーワード密度、ドメインの運用年数を Google より重視し、自社サービス（Tieba/Baike/Zhidao）を上位に表示し、インデックスも遅めです（Google が1〜7日なのに対し1〜4週間）。コンテンツの品質、被リンク、HTTPS、モバイル対応、構造化データを重視する点は共通しています。'
+          ko: 'Baidu는 ICP 등록이 필요하고, Google보다 meta keywords, 키워드 밀도, 도메인 연식에 더 큰 비중을 두며, 자사 서비스(Tieba/Baike/Zhidao)를 더 상위에 노출하고, 색인 속도도 더 느립니다(Google은 1~7일, Baidu는 1~4주). 콘텐츠 품질, 백링크, HTTPS, 모바일 대응, 구조화된 데이터를 중시하는 점은 같습니다.'
+          pl: 'Baidu wymaga rejestracji ICP, przykłada większą niż Google wagę do meta keywords, gęstości słów kluczowych i wieku domeny, wyżej pozycjonuje własne produkty (Tieba/Baike/Zhidao) i wolniej indeksuje (1–4 tygodnie wobec 1–7 dni). Obie wyszukiwarki zgadzają się co do jakości treści, linków zwrotnych, HTTPS, dostosowania do urządzeń mobilnych i danych strukturalnych.'
+          pt-br: 'O Baidu exige registro ICP, dá mais peso que o Google a meta keywords, densidade de palavras-chave e idade do domínio, ranqueia melhor os próprios produtos (Tieba/Baike/Zhidao) e indexa mais devagar (de 1 a 4 semanas contra 1–7 dias). Os dois concordam em qualidade do conteúdo, backlinks, HTTPS, compatibilidade com dispositivos móveis e dados estruturados.'
+          pt-pt: 'O Baidu exige registo ICP, dá mais peso do que a Google às meta keywords, à densidade de palavras-chave e à idade do domínio, classifica melhor os seus próprios produtos (Tieba/Baike/Zhidao) e indexa mais devagar (1 a 4 semanas contra 1–7 dias). Os dois coincidem na qualidade do conteúdo, nas backlinks, no HTTPS, na compatibilidade com dispositivos móveis e nos dados estruturados.'
         confidence: 8
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -99,9 +225,23 @@ data:
         question:
           en: Can I target Baidu with English content?
           cn: 我能用英文内容针对百度吗？
+          de: 'Kann ich Baidu mit englischen Inhalten ansprechen?'
+          es: '¿Puedo dirigirme a Baidu con contenido en inglés?'
+          ja: '英語のコンテンツで Baidu を狙えますか？'
+          ko: '영어 콘텐츠로 Baidu를 공략할 수 있나요?'
+          pl: 'Czy mogę targetować Baidu treściami po angielsku?'
+          pt-br: 'Posso atingir o Baidu com conteúdo em inglês?'
+          pt-pt: 'Posso visar o Baidu com conteúdo em inglês?'
         answer:
           en: Bad idea — Baidu ranks Simplified Chinese content much higher than English. Translate to Simplified Chinese and use Simplified Chinese keywords.
           cn: 不好——百度给简体中文内容的排名远高于英文。翻译成简体中文，用简体中文关键词。
+          de: 'Keine gute Idee – Baidu rankt Inhalte in vereinfachtem Chinesisch deutlich höher als englische. Übersetze ins vereinfachte Chinesisch und verwende Keywords in vereinfachtem Chinesisch.'
+          es: 'Mala idea: Baidu posiciona mucho mejor el contenido en chino simplificado que en inglés. Traduce al chino simplificado y usa palabras clave en chino simplificado.'
+          ja: 'おすすめできません。Baidu は英語よりも簡体字中国語のコンテンツをはるかに高く評価します。簡体字中国語に翻訳し、簡体字中国語のキーワードを使ってください。'
+          ko: '권하지 않습니다. Baidu는 영어보다 중국어 간체 콘텐츠를 훨씬 높게 평가합니다. 중국어 간체로 번역하고 중국어 간체 키워드를 사용하세요.'
+          pl: 'To zły pomysł – Baidu znacznie wyżej rankinguje treści w chińskim uproszczonym niż po angielsku. Przetłumacz treści na chiński uproszczony i używaj słów kluczowych w tym języku.'
+          pt-br: 'Má ideia — o Baidu ranqueia o conteúdo em chinês simplificado muito acima do conteúdo em inglês. Traduza para chinês simplificado e use palavras-chave em chinês simplificado.'
+          pt-pt: 'Má ideia — o Baidu classifica o conteúdo em chinês simplificado muito acima do conteúdo em inglês. Traduza para chinês simplificado e utilize palavras-chave em chinês simplificado.'
         confidence: 9
         reference:
           - docs/3-china-engines/1-baidu/en.md
@@ -109,14 +249,35 @@ data:
   - name:
       en: ai features
       cn: ai 功能
+      de: 'KI-Funktionen'
+      es: 'Funciones de IA'
+      ja: 'AI 機能'
+      ko: 'AI 기능'
+      pl: 'Funkcje AI'
+      pt-br: 'Recursos de IA'
+      pt-pt: 'Funcionalidades de IA'
     qa:
       - id: ai-summary
         question:
           en: Does Baidu have an AI Overview equivalent?
           cn: 百度有 AI Overview 对应物吗？
+          de: 'Hat Baidu ein Pendant zu AI Overviews?'
+          es: '¿Tiene Baidu algo equivalente a AI Overviews?'
+          ja: 'Baidu には AI による概要のような機能はありますか？'
+          ko: 'Baidu에도 AI Overview와 같은 기능이 있나요?'
+          pl: 'Czy Baidu ma odpowiednik AI Overviews?'
+          pt-br: 'O Baidu tem um equivalente ao AI Overview?'
+          pt-pt: 'O Baidu tem um equivalente aos AI Overviews?'
         answer:
           en: "Yes — Baidu AI 摘要 (AI Summary). Backed by Baidu Wenxin Yiyan (Ernie). Same pattern as Google AI Overviews / DuckDuckGo DuckAssist: cites sources; long-form first-hand Chinese content wins."
           cn: 有 —— 百度 AI 摘要。由百度文心一言驱动。模式与 Google AI Overviews / DuckDuckGo DuckAssist 一样：引用来源；长篇一手中文内容胜出。
+          de: 'Ja – Baidu AI 摘要 (AI Summary), basierend auf Baidu Wenxin Yiyan (Ernie). Das Muster ist dasselbe wie bei Google AI Overviews und DuckDuckGo DuckAssist: Quellen werden zitiert, und ausführliche chinesische Inhalte aus erster Hand setzen sich durch.'
+          es: 'Sí: Baidu AI 摘要 (AI Summary), respaldado por Baidu Wenxin Yiyan (Ernie). Sigue el mismo patrón que Google AI Overviews y DuckDuckGo DuckAssist: cita fuentes, y gana el contenido extenso en chino y de primera mano.'
+          ja: 'はい。Baidu AI 摘要（AI Summary）があり、Baidu Wenxin Yiyan（Ernie）を基盤としています。Google の AI Overviews や DuckDuckGo の DuckAssist と同じく情報源を引用し、一次情報に基づく長文の中国語コンテンツが有利です。'
+          ko: '네. Baidu Wenxin Yiyan(Ernie)을 기반으로 한 Baidu AI 摘要(AI Summary)가 있습니다. Google AI Overviews, DuckDuckGo DuckAssist와 같은 방식으로 출처를 인용하며, 직접 경험에 바탕한 긴 중국어 콘텐츠가 유리합니다.'
+          pl: 'Tak – Baidu AI 摘要 (AI Summary), oparte na Baidu Wenxin Yiyan (Ernie). Działa tak samo jak Google AI Overviews i DuckDuckGo DuckAssist: cytuje źródła, a wygrywają obszerne chińskie treści z pierwszej ręki.'
+          pt-br: 'Sim — o Baidu AI 摘要 (AI Summary), baseado no Baidu Wenxin Yiyan (Ernie). Segue o mesmo padrão do Google AI Overviews e do DuckDuckGo DuckAssist: cita fontes, e conteúdo longo em chinês e de primeira mão sai na frente.'
+          pt-pt: 'Sim — o Baidu AI 摘要 (AI Summary), assente no Baidu Wenxin Yiyan (Ernie). Segue o mesmo padrão dos Google AI Overviews e do DuckDuckGo DuckAssist: cita fontes, e o conteúdo extenso em chinês e de primeira mão sai a ganhar.'
         confidence: 8
         reference:
           - docs/3-china-engines/1-baidu/en.md

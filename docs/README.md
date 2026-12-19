@@ -8,12 +8,11 @@ vocabulary, chapter 2 the engines that compete worldwide, chapter 3 the
 Chinese-language engines, and chapter 4 the markets where the local
 engine beats the global one.
 
-Every article below exists in six languages — English, 中文,
-Deutsch, Português (BR e PT), 日本語 (`en.md`, `cn.md`, `de.md`,
-`pt-br.md`, `pt-pt.md`, `ja.md`,
-the set used by x-cmd/dbnomics) — and carries a language-neutral
-`llms.md` summary and a bilingual `faq.yml`. Articles not yet at five
-languages are being extended from en+cn.
+Every article below exists in nine languages — English, 中文,
+Deutsch, Español, 日本語, 한국어, Polski, Português (BR e PT)
+(`en.md`, `cn.md`, `de.md`, `es.md`, `ja.md`, `ko.md`, `pl.md`,
+`pt-br.md`, `pt-pt.md`) — and carries a language-neutral `llms.md`
+summary and a `faq.yml` in the same set of languages.
 
 ## 1 · Fundamentals
 

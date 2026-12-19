@@ -4,14 +4,35 @@ data:
   - name:
       en: search console
       cn: search console
+      de: 'Search Console'
+      es: 'Search Console'
+      ja: 'サーチコンソール'
+      ko: '서치 콘솔'
+      pl: 'Search Console'
+      pt-br: 'Search Console'
+      pt-pt: 'Search Console'
     qa:
       - id: what-is-search-console
         question:
           en: What is Google Search Console?
           cn: 什么是 Google Search Console？
+          de: 'Was ist die Google Search Console?'
+          es: '¿Qué es Google Search Console?'
+          ja: 'Google Search Console とは何ですか?'
+          ko: 'Google Search Console이란 무엇인가요?'
+          pl: 'Czym jest Google Search Console?'
+          pt-br: 'O que é o Google Search Console?'
+          pt-pt: 'O que é a Google Search Console?'
         answer:
           en: A free tool from Google that shows how Google sees your site — indexing status, search queries, sitemaps, manual actions. Verify your domain at search.google.com/search-console.
           cn: Google 提供的免费工具，展示 Google 如何看待你的网站——收录状态、搜索查询、sitemap、人工操作。在 search.google.com/search-console 验证域名。
+          de: 'Ein kostenloses Tool von Google, das zeigt, wie Google deine Website sieht – Indexierungsstatus, Suchanfragen, Sitemaps und manuelle Maßnahmen. Bestätige deine Domain unter search.google.com/search-console.'
+          es: 'Una herramienta gratuita de Google que muestra cómo ve Google tu sitio: estado de indexación, consultas de búsqueda, sitemaps y acciones manuales. Verifica tu dominio en search.google.com/search-console.'
+          ja: 'Google が提供する無料ツールで、Google からサイトがどう見えているか(インデックス状況、検索クエリ、サイトマップ、手動による対策など)を確認できます。search.google.com/search-console でドメインを所有権確認してください。'
+          ko: 'Google이 제공하는 무료 도구로, Google이 사이트를 어떻게 보는지(색인 상태, 검색어, 사이트맵, 수동 조치 등)를 보여 줍니다. search.google.com/search-console에서 도메인 소유권을 확인하세요.'
+          pl: 'Bezpłatne narzędzie Google, które pokazuje, jak Google widzi Twoją witrynę: stan indeksowania, zapytania wyszukiwania, mapy witryn i działania ręczne. Zweryfikuj swoją domenę na search.google.com/search-console.'
+          pt-br: 'Uma ferramenta gratuita do Google que mostra como o Google enxerga seu site: status de indexação, consultas de pesquisa, sitemaps e ações manuais. Verifique seu domínio em search.google.com/search-console.'
+          pt-pt: 'Uma ferramenta gratuita da Google que mostra como a Google vê o seu site: estado de indexação, pesquisas, sitemaps e ações manuais. Verifique o seu domínio em search.google.com/search-console.'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How do I verify my domain in Search Console?
           cn: 如何在 Search Console 验证我的域名？
+          de: 'Wie bestätige ich meine Domain in der Search Console?'
+          es: '¿Cómo verifico mi dominio en Search Console?'
+          ja: 'Search Console でドメインの所有権を確認するにはどうすればよいですか?'
+          ko: 'Search Console에서 도메인 소유권을 어떻게 확인하나요?'
+          pl: 'Jak zweryfikować domenę w Search Console?'
+          pt-br: 'Como verifico meu domínio no Search Console?'
+          pt-pt: 'Como verifico o meu domínio na Search Console?'
         answer:
           en: "Add a property (URL prefix or Domain). URL prefix: verify via HTML file upload, DNS record, or Google Analytics. Domain: verify via DNS TXT record. Data starts collecting within 24-72 hours."
           cn: 添加资源（URL 前缀或域名）。URL 前缀：通过上传 HTML 文件、DNS 记录或 Google Analytics 验证。域名：通过 DNS TXT 记录验证。24-72 小时内开始收集数据。
+          de: 'Füge eine Property hinzu (URL-Präfix oder Domain). URL-Präfix: Bestätigung per HTML-Datei-Upload, DNS-Eintrag oder Google Analytics. Domain: Bestätigung per DNS-TXT-Eintrag. Die Daten werden innerhalb von 24–72 Stunden erfasst.'
+          es: 'Añade una propiedad (prefijo de URL o dominio). Prefijo de URL: verifica mediante la subida de un archivo HTML, un registro DNS o Google Analytics. Dominio: verifica mediante un registro DNS TXT. Los datos empiezan a recopilarse en 24-72 horas.'
+          ja: 'プロパティ(URL プレフィックスまたはドメイン)を追加します。URL プレフィックスの場合は、HTML ファイルのアップロード、DNS レコード、Google アナリティクスのいずれかで確認します。ドメインの場合は DNS TXT レコードで確認します。データの収集は 24~72 時間以内に始まります。'
+          ko: '속성(URL 접두어 또는 도메인)을 추가합니다. URL 접두어는 HTML 파일 업로드, DNS 레코드, Google 애널리틱스 중 하나로 확인하고, 도메인은 DNS TXT 레코드로 확인합니다. 데이터 수집은 24~72시간 이내에 시작됩니다.'
+          pl: 'Dodaj usługę (prefiks adresu URL lub domenę). Prefiks adresu URL: weryfikacja przez przesłanie pliku HTML, rekord DNS lub Google Analytics. Domena: weryfikacja rekordem DNS TXT. Zbieranie danych rozpoczyna się w ciągu 24–72 godzin.'
+          pt-br: 'Adicione uma propriedade (prefixo do URL ou domínio). Prefixo do URL: verifique por upload de arquivo HTML, registro DNS ou Google Analytics. Domínio: verifique por registro DNS TXT. A coleta de dados começa em 24 a 72 horas.'
+          pt-pt: 'Adicione uma propriedade (prefixo do URL ou domínio). Prefixo do URL: verifique através do carregamento de um ficheiro HTML, de um registo DNS ou do Google Analytics. Domínio: verifique através de um registo DNS TXT. A recolha de dados começa em 24 a 72 horas.'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -31,14 +66,35 @@ data:
   - name:
       en: ranking factors
       cn: 排名因素
+      de: 'Ranking-Faktoren'
+      es: 'Factores de posicionamiento'
+      ja: 'ランキング要因'
+      ko: '순위 결정 요소'
+      pl: 'Czynniki rankingowe'
+      pt-br: 'Fatores de ranqueamento'
+      pt-pt: 'Fatores de classificação'
     qa:
       - id: top-factor
         question:
           en: What is Google's most important ranking factor?
           cn: 谷歌最重要的排名因素是什么？
+          de: 'Was ist der wichtigste Ranking-Faktor bei Google?'
+          es: '¿Cuál es el factor de posicionamiento más importante de Google?'
+          ja: 'Google で最も重要なランキング要因は何ですか?'
+          ko: 'Google에서 가장 중요한 순위 결정 요소는 무엇인가요?'
+          pl: 'Jaki jest najważniejszy czynnik rankingowy Google?'
+          pt-br: 'Qual é o fator de ranqueamento mais importante do Google?'
+          pt-pt: 'Qual é o fator de classificação mais importante da Google?'
         answer:
           en: "There's no single #1. Top factors: content quality + E-E-A-T, backlinks, Core Web Vitals, search intent match, brand authority."
           cn: "没有单一的 #1。顶级因素：内容质量 + E-E-A-T、反向链接、Core Web Vitals、搜索意图匹配、品牌权威。"
+          de: 'Es gibt keinen einzelnen Faktor auf Platz 1. Die wichtigsten sind: Content-Qualität + E-E-A-T, Backlinks, Core Web Vitals, Passung zur Suchintention und Markenautorität.'
+          es: 'No hay un único factor n.º 1. Los principales son: calidad del contenido + E-E-A-T, backlinks, Core Web Vitals, ajuste a la intención de búsqueda y autoridad de marca.'
+          ja: '単独の 1 位はありません。主な要因は、コンテンツの品質と E-E-A-T、被リンク、Core Web Vitals、検索意図との一致、ブランドの権威性です。'
+          ko: '단독 1위 요소는 없습니다. 주요 요소는 콘텐츠 품질 + E-E-A-T, 백링크, Core Web Vitals, 검색 의도와의 일치, 브랜드 권위입니다.'
+          pl: 'Nie ma jednego czynnika numer 1. Najważniejsze to: jakość treści + E-E-A-T, linki zwrotne, Core Web Vitals, dopasowanie do intencji wyszukiwania i autorytet marki.'
+          pt-br: 'Não existe um único fator nº 1. Os principais são: qualidade do conteúdo + E-E-A-T, backlinks, Core Web Vitals, adequação à intenção de busca e autoridade da marca.'
+          pt-pt: 'Não existe um único fator n.º 1. Os principais são: qualidade do conteúdo + E-E-A-T, backlinks, Core Web Vitals, adequação à intenção de pesquisa e autoridade da marca.'
         confidence: 8
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -47,9 +103,23 @@ data:
         question:
           en: What is E-E-A-T?
           cn: 什么是 E-E-A-T？
+          de: 'Was ist E-E-A-T?'
+          es: '¿Qué es E-E-A-T?'
+          ja: 'E-E-A-T とは何ですか?'
+          ko: 'E-E-A-T란 무엇인가요?'
+          pl: 'Czym jest E-E-A-T?'
+          pt-br: 'O que é E-E-A-T?'
+          pt-pt: 'O que é o E-E-A-T?'
         answer:
           en: Experience, Expertise, Authoritativeness, Trustworthiness. Google's framework for content quality. Especially enforced for YMYL (Your Money or Your Life) topics.
           cn: 经验、专业性、权威性、可信度。Google 的内容质量框架。对 YMYL（Your Money or Your Life）话题尤其严格执行。
+          de: 'Experience, Expertise, Authoritativeness, Trustworthiness (Erfahrung, Fachkompetenz, Autorität, Vertrauenswürdigkeit). Googles Rahmenwerk zur Bewertung der Content-Qualität. Besonders streng angewendet bei YMYL-Themen (Your Money or Your Life).'
+          es: 'Experience, Expertise, Authoritativeness, Trustworthiness (experiencia, pericia, autoridad y fiabilidad). Es el marco de Google para evaluar la calidad del contenido. Se aplica con especial rigor en temas YMYL (Your Money or Your Life).'
+          ja: 'Experience(経験)、Expertise(専門性)、Authoritativeness(権威性)、Trustworthiness(信頼性)の頭文字です。Google がコンテンツの品質を評価するための枠組みで、特に YMYL(Your Money or Your Life)のトピックでは厳格に適用されます。'
+          ko: 'Experience(경험), Expertise(전문성), Authoritativeness(권위성), Trustworthiness(신뢰성)의 약자입니다. Google이 콘텐츠 품질을 평가하는 기준 체계로, 특히 YMYL(Your Money or Your Life) 주제에 엄격하게 적용됩니다.'
+          pl: 'Experience, Expertise, Authoritativeness, Trustworthiness (doświadczenie, ekspertyza, autorytatywność, wiarygodność). Ramy Google do oceny jakości treści. Szczególnie rygorystycznie stosowane w tematach YMYL (Your Money or Your Life).'
+          pt-br: 'Experience, Expertise, Authoritativeness, Trustworthiness (experiência, especialização, autoridade e confiabilidade). É a estrutura do Google para avaliar a qualidade do conteúdo, aplicada com mais rigor em temas YMYL (Your Money or Your Life).'
+          pt-pt: 'Experience, Expertise, Authoritativeness, Trustworthiness (experiência, especialização, autoridade e fiabilidade). É o quadro de referência da Google para avaliar a qualidade do conteúdo, aplicado com especial rigor em temas YMYL (Your Money or Your Life).'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -58,9 +128,23 @@ data:
         question:
           en: What is the Helpful Content Update?
           cn: 什么是 Helpful Content Update？
+          de: 'Was ist das Helpful Content Update?'
+          es: '¿Qué es el Helpful Content Update?'
+          ja: 'ヘルプフルコンテンツアップデートとは何ですか?'
+          ko: '유용한 콘텐츠 업데이트(Helpful Content Update)란 무엇인가요?'
+          pl: 'Czym jest Helpful Content Update?'
+          pt-br: 'O que é o Helpful Content Update?'
+          pt-pt: 'O que é o Helpful Content Update?'
         answer:
           en: "A Google algorithm update (since 2022, iterated multiple times) that targets content written for search engines rather than humans. Fix: write content for humans first; use SEO as a guide, not the goal."
           cn: Google 算法更新（自 2022 年起，多次迭代），针对为搜索引擎而非为人写的内容。修复：为人先写内容；把 SEO 当指引而非目标。
+          de: 'Ein Google-Algorithmus-Update (seit 2022, mehrfach weiterentwickelt), das Inhalte ins Visier nimmt, die für Suchmaschinen statt für Menschen geschrieben wurden. Abhilfe: zuerst für Menschen schreiben und SEO als Orientierung nutzen, nicht als Ziel.'
+          es: 'Una actualización del algoritmo de Google (desde 2022, con varias iteraciones) dirigida a los contenidos escritos para los buscadores en lugar de para las personas. Solución: escribe primero para las personas y usa el SEO como guía, no como objetivo.'
+          ja: '2022 年に始まり、その後何度も更新されている Google のアルゴリズムアップデートで、人ではなく検索エンジン向けに書かれたコンテンツを対象としています。対処法は、まず人のためにコンテンツを書き、SEO は目的ではなく指針として使うことです。'
+          ko: '2022년에 시작되어 여러 차례 개선된 Google 알고리즘 업데이트로, 사람이 아닌 검색 엔진을 위해 작성된 콘텐츠를 겨냥합니다. 해결 방법은 사람을 위한 콘텐츠를 먼저 작성하고, SEO는 목표가 아니라 지침으로 활용하는 것입니다.'
+          pl: 'Aktualizacja algorytmu Google (od 2022 r., wielokrotnie rozwijana), która dotyczy treści pisanych pod wyszukiwarki, a nie dla ludzi. Rozwiązanie: pisz najpierw dla ludzi, a SEO traktuj jako wskazówkę, nie cel.'
+          pt-br: 'Uma atualização do algoritmo do Google (desde 2022, com várias iterações) que mira conteúdo escrito para mecanismos de busca em vez de para pessoas. Solução: escreva primeiro para as pessoas e use o SEO como guia, não como objetivo.'
+          pt-pt: 'Uma atualização do algoritmo da Google (desde 2022, com várias iterações) que visa conteúdo escrito para motores de pesquisa em vez de para pessoas. Solução: escreva primeiro para as pessoas e use o SEO como orientação, não como objetivo.'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -69,9 +153,23 @@ data:
         question:
           en: What is AI Overview (formerly SGE)?
           cn: 什么是 AI Overview（前身为 SGE）？
+          de: 'Was ist AI Overview (früher SGE)?'
+          es: '¿Qué es AI Overview (antes SGE)?'
+          ja: 'AI による概要(旧 SGE)とは何ですか?'
+          ko: 'AI 개요(구 SGE)란 무엇인가요?'
+          pl: 'Czym jest AI Overview (dawniej SGE)?'
+          pt-br: 'O que é o AI Overview (antes chamado de SGE)?'
+          pt-pt: 'O que é o AI Overview (anteriormente SGE)?'
         answer:
           en: AI-generated summaries at the top of Google Search results, with citations. Launched as SGE in 2023, rebranded AI Overview in May 2025. Clicks shift down; being cited still drives awareness.
           cn: AI 生成的摘要出现在 Google 搜索结果顶部。2023 年作为 SGE 推出，2025 年 5 月重命名为 AI Overview。点击下移；被引用仍能带来曝光。
+          de: 'KI-generierte Zusammenfassungen am Anfang der Google-Suchergebnisse, mit Quellenangaben. 2023 als SGE gestartet, im Mai 2025 in AI Overview umbenannt. Die Klicks wandern nach unten; als Quelle zitiert zu werden bringt aber weiterhin Sichtbarkeit.'
+          es: 'Resúmenes generados por IA en la parte superior de los resultados de Google, con citas. Se lanzaron como SGE en 2023 y pasaron a llamarse AI Overview en mayo de 2025. Los clics bajan en la página, pero que te citen sigue aportando notoriedad.'
+          ja: 'Google 検索結果の上部に表示される、出典付きの AI 生成の要約です。2023 年に SGE として開始され、2025 年 5 月に AI Overview に名称が変わりました。クリックは下位の結果に流れますが、引用されることは引き続き認知につながります。'
+          ko: 'Google 검색 결과 상단에 출처와 함께 표시되는 AI 생성 요약입니다. 2023년 SGE로 시작해 2025년 5월 AI 개요(AI Overview)로 이름이 바뀌었습니다. 클릭은 아래쪽 결과로 분산되지만, 인용되는 것만으로도 인지도에는 여전히 도움이 됩니다.'
+          pl: 'Generowane przez AI podsumowania na górze wyników wyszukiwania Google, z cytowanymi źródłami. Uruchomione jako SGE w 2023 r., w maju 2025 r. przemianowane na AI Overview. Kliknięcia przesuwają się niżej, ale bycie cytowanym nadal buduje rozpoznawalność.'
+          pt-br: 'Resumos gerados por IA no topo dos resultados de pesquisa do Google, com citações. Lançado como SGE em 2023 e renomeado para AI Overview em maio de 2025. Os cliques descem na página, mas ser citado ainda gera awareness.'
+          pt-pt: 'Resumos gerados por IA no topo dos resultados de pesquisa da Google, com citações. Lançado como SGE em 2023 e rebatizado como AI Overview em maio de 2025. Os cliques descem na página, mas ser citado continua a gerar notoriedade.'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -79,14 +177,35 @@ data:
   - name:
       en: tools
       cn: 工具
+      de: 'Tools'
+      es: 'Herramientas'
+      ja: 'ツール'
+      ko: '도구'
+      pl: 'Narzędzia'
+      pt-br: 'Ferramentas'
+      pt-pt: 'Ferramentas'
     qa:
       - id: free-tools
         question:
           en: What free tools should I use for Google SEO?
           cn: 做谷歌 SEO 应该用什么免费工具？
+          de: 'Welche kostenlosen Tools sollte ich für Google SEO nutzen?'
+          es: '¿Qué herramientas gratuitas debería usar para el SEO en Google?'
+          ja: 'Google SEO にはどんな無料ツールを使えばよいですか?'
+          ko: 'Google SEO에는 어떤 무료 도구를 써야 하나요?'
+          pl: 'Z jakich bezpłatnych narzędzi warto korzystać w SEO pod Google?'
+          pt-br: 'Quais ferramentas gratuitas devo usar para o SEO no Google?'
+          pt-pt: 'Que ferramentas gratuitas devo usar para o SEO na Google?'
         answer:
           en: Google Search Console (indexing, queries), PageSpeed Insights (Core Web Vitals), Lighthouse (full audit), Rich Results Test (structured data), Google Business Profile (local).
           cn: Google Search Console（收录、查询）、PageSpeed Insights（Core Web Vitals）、Lighthouse（完整审计）、Rich Results Test（结构化数据）、Google Business Profile（本地）。
+          de: 'Google Search Console (Indexierung, Suchanfragen), PageSpeed Insights (Core Web Vitals), Lighthouse (vollständiges Audit), Rich-Results-Test (strukturierte Daten), Google Unternehmensprofil (lokal).'
+          es: 'Google Search Console (indexación, consultas), PageSpeed Insights (Core Web Vitals), Lighthouse (auditoría completa), Prueba de resultados enriquecidos (datos estructurados) y Perfil de Empresa de Google (local).'
+          ja: 'Google Search Console(インデックス、検索クエリ)、PageSpeed Insights(Core Web Vitals)、Lighthouse(総合監査)、リッチリザルトテスト(構造化データ)、Google ビジネス プロフィール(ローカル)です。'
+          ko: 'Google Search Console(색인, 검색어), PageSpeed Insights(Core Web Vitals), Lighthouse(종합 감사), 리치 결과 테스트(구조화된 데이터), Google 비즈니스 프로필(로컬)을 사용하세요.'
+          pl: 'Google Search Console (indeksowanie, zapytania), PageSpeed Insights (Core Web Vitals), Lighthouse (pełny audyt), Test wyników z elementami rozszerzonymi (dane strukturalne), Profil Firmy w Google (lokalne SEO).'
+          pt-br: 'Google Search Console (indexação, consultas), PageSpeed Insights (Core Web Vitals), Lighthouse (auditoria completa), Teste de Resultados Aprimorados (dados estruturados) e Perfil da Empresa no Google (local).'
+          pt-pt: 'Google Search Console (indexação, pesquisas), PageSpeed Insights (Core Web Vitals), Lighthouse (auditoria completa), Teste de Resultados Multimédia (dados estruturados) e Perfil da Empresa no Google (local).'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -95,9 +214,23 @@ data:
         question:
           en: Lighthouse vs PageSpeed Insights — which one?
           cn: Lighthouse 还是 PageSpeed Insights？
+          de: 'Lighthouse oder PageSpeed Insights – welches nehmen?'
+          es: 'Lighthouse o PageSpeed Insights: ¿cuál usar?'
+          ja: 'Lighthouse と PageSpeed Insights はどちらを使うべきですか?'
+          ko: 'Lighthouse와 PageSpeed Insights 중 무엇을 써야 하나요?'
+          pl: 'Lighthouse czy PageSpeed Insights – którego użyć?'
+          pt-br: 'Lighthouse ou PageSpeed Insights: qual usar?'
+          pt-pt: 'Lighthouse ou PageSpeed Insights: qual usar?'
         answer:
           en: Lighthouse runs locally in Chrome DevTools or as a CI step; PageSpeed Insights runs Lighthouse + CrUX (real-user data) in the cloud. Use both — Lighthouse for development, PageSpeed Insights for field data.
           cn: Lighthouse 在 Chrome DevTools 本地跑或作为 CI 步骤；PageSpeed Insights 在云端跑 Lighthouse + CrUX（真实用户数据）。两者都用——开发用 Lighthouse，实地数据用 PageSpeed Insights。
+          de: 'Lighthouse läuft lokal in den Chrome DevTools oder als CI-Schritt; PageSpeed Insights führt Lighthouse + CrUX (Daten echter Nutzer) in der Cloud aus. Nutze beide – Lighthouse für die Entwicklung, PageSpeed Insights für Felddaten.'
+          es: 'Lighthouse se ejecuta en local, en Chrome DevTools o como paso de CI; PageSpeed Insights ejecuta Lighthouse + CrUX (datos de usuarios reales) en la nube. Usa ambos: Lighthouse para el desarrollo y PageSpeed Insights para los datos de campo.'
+          ja: 'Lighthouse は Chrome DevTools 上、または CI のステップとしてローカルで実行されます。PageSpeed Insights は Lighthouse と CrUX(実ユーザーのデータ)をクラウドで実行します。開発には Lighthouse、フィールドデータの確認には PageSpeed Insights と、両方を使い分けてください。'
+          ko: 'Lighthouse는 Chrome DevTools나 CI 단계에서 로컬로 실행되고, PageSpeed Insights는 Lighthouse와 CrUX(실제 사용자 데이터)를 클라우드에서 실행합니다. 개발에는 Lighthouse, 필드 데이터 확인에는 PageSpeed Insights를 쓰는 식으로 둘 다 활용하세요.'
+          pl: 'Lighthouse działa lokalnie w Chrome DevTools lub jako krok CI; PageSpeed Insights uruchamia Lighthouse + CrUX (dane od prawdziwych użytkowników) w chmurze. Używaj obu: Lighthouse do pracy nad kodem, PageSpeed Insights do danych terenowych.'
+          pt-br: 'O Lighthouse roda localmente no Chrome DevTools ou como etapa de CI; o PageSpeed Insights roda o Lighthouse + CrUX (dados de usuários reais) na nuvem. Use os dois: Lighthouse para o desenvolvimento e PageSpeed Insights para os dados de campo.'
+          pt-pt: 'O Lighthouse corre localmente no Chrome DevTools ou como passo de CI; o PageSpeed Insights corre o Lighthouse + CrUX (dados de utilizadores reais) na nuvem. Use ambos: Lighthouse para o desenvolvimento e PageSpeed Insights para os dados de campo.'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -105,14 +238,35 @@ data:
   - name:
       en: penalties
       cn: 处罚
+      de: 'Strafen'
+      es: 'Penalizaciones'
+      ja: 'ペナルティ'
+      ko: '페널티'
+      pl: 'Kary'
+      pt-br: 'Penalidades'
+      pt-pt: 'Penalizações'
     qa:
       - id: manual-action
         question:
           en: How do I know if Google penalized my site?
           cn: 我怎么知道我的站被谷歌处罚了？
+          de: 'Woran erkenne ich, ob Google meine Website abgestraft hat?'
+          es: '¿Cómo sé si Google ha penalizado mi sitio?'
+          ja: 'Google からペナルティを受けたかどうかはどうすれば分かりますか?'
+          ko: 'Google에서 내 사이트에 페널티를 줬는지 어떻게 알 수 있나요?'
+          pl: 'Skąd wiem, czy Google ukarało moją witrynę?'
+          pt-br: 'Como saber se o Google penalizou meu site?'
+          pt-pt: 'Como saber se a Google penalizou o meu site?'
         answer:
           en: Check GSC → Manual Actions. A red banner appears if Google has penalized your site. Each action has a description and a path to fix.
           cn: 检查 GSC → 人工操作。如果 Google 处罚过你的站，会出现红色横幅。每条操作有描述与修复路径。
+          de: 'Prüfe in der GSC unter „Manuelle Maßnahmen“. Hat Google deine Website abgestraft, erscheint dort ein rotes Banner. Jede Maßnahme kommt mit einer Beschreibung und einem Lösungsweg.'
+          es: 'Revisa GSC → Acciones manuales. Si Google ha penalizado tu sitio, aparece un banner rojo. Cada acción incluye una descripción y los pasos para solucionarla.'
+          ja: 'GSC の「手動による対策」を確認してください。Google からペナルティを受けている場合は赤いバナーが表示されます。各対策には説明と、解決に向けた手順が記載されています。'
+          ko: 'GSC의 ''수동 조치''를 확인하세요. Google이 사이트에 페널티를 부과했다면 빨간색 배너가 표시됩니다. 각 조치에는 설명과 해결 방법이 함께 안내됩니다.'
+          pl: 'Sprawdź GSC → Działania ręczne. Jeśli Google ukarało Twoją witrynę, pojawi się czerwony baner. Każde działanie ma opis i wskazówki, jak je naprawić.'
+          pt-br: 'Verifique GSC → Ações manuais. Se o Google penalizou seu site, aparece um banner vermelho. Cada ação traz uma descrição e o caminho para corrigi-la.'
+          pt-pt: 'Verifique GSC → Ações manuais. Se a Google penalizou o seu site, aparece uma faixa vermelha. Cada ação inclui uma descrição e o caminho para a corrigir.'
         confidence: 9
         reference:
           - docs/2-global-engines/1-google-seo/en.md
@@ -121,9 +275,23 @@ data:
         question:
           en: My Google traffic dropped with no manual action. What happened?
           cn: 我的谷歌流量下滑但没人工操作。发生了什么？
+          de: 'Mein Google-Traffic ist eingebrochen, aber es gibt keine manuelle Maßnahme. Was ist passiert?'
+          es: 'Mi tráfico de Google ha caído y no hay ninguna acción manual. ¿Qué ha pasado?'
+          ja: '手動による対策がないのに Google からのトラフィックが減りました。何が起きたのでしょうか?'
+          ko: '수동 조치가 없는데 Google 트래픽이 떨어졌습니다. 무슨 일일까요?'
+          pl: 'Ruch z Google spadł, a nie ma żadnego działania ręcznego. Co się stało?'
+          pt-br: 'Meu tráfego do Google caiu e não há nenhuma ação manual. O que aconteceu?'
+          pt-pt: 'O meu tráfego da Google caiu e não há nenhuma ação manual. O que aconteceu?'
         answer:
           en: Likely an algorithmic change — Helpful Content Update, core update, or spam update. Compare timing to Google's Search Status Dashboard. Audit content for first-hand experience + value; remove or improve low-quality pages.
           cn: 可能是算法变化——有用内容更新、核心更新或垃圾更新。对照时间看 Google 的 Search Status Dashboard。审计内容的一手经验与价值；删除或改进低质量页面。
+          de: 'Wahrscheinlich eine algorithmische Änderung – Helpful Content Update, Core Update oder Spam-Update. Vergleiche den Zeitpunkt mit dem Google Search Status Dashboard. Prüfe deine Inhalte auf eigene Erfahrung und echten Mehrwert; entferne oder verbessere minderwertige Seiten.'
+          es: 'Probablemente un cambio algorítmico: Helpful Content Update, core update o spam update. Compara las fechas con el Panel de estado de Búsqueda de Google. Revisa que tu contenido aporte experiencia de primera mano y valor; elimina o mejora las páginas de baja calidad.'
+          ja: 'アルゴリズムの変更が原因である可能性が高く、ヘルプフルコンテンツアップデート、コアアップデート、スパムアップデートなどが考えられます。時期を Google 検索ステータス ダッシュボードと照らし合わせてください。コンテンツに実体験と価値があるかを見直し、低品質なページは削除または改善しましょう。'
+          ko: '알고리즘 변경일 가능성이 높습니다. 유용한 콘텐츠 업데이트, 코어 업데이트, 스팸 업데이트 등이 해당합니다. 시점을 Google 검색 상태 대시보드와 비교해 보세요. 콘텐츠에 직접 경험과 가치가 담겨 있는지 점검하고, 품질이 낮은 페이지는 삭제하거나 개선하세요.'
+          pl: 'Prawdopodobnie zmiana algorytmiczna: Helpful Content Update, aktualizacja podstawowa (core update) lub aktualizacja antyspamowa. Porównaj daty z Google Search Status Dashboard. Sprawdź, czy treści opierają się na własnym doświadczeniu i dają wartość; usuń lub popraw strony niskiej jakości.'
+          pt-br: 'Provavelmente uma mudança algorítmica: Helpful Content Update, core update ou spam update. Compare as datas com o Painel de status da Pesquisa Google. Revise o conteúdo para garantir experiência de primeira mão e valor; remova ou melhore as páginas de baixa qualidade.'
+          pt-pt: 'Provavelmente uma alteração algorítmica: Helpful Content Update, core update ou spam update. Compare as datas com o Painel de estado da Pesquisa Google. Reveja o conteúdo para garantir experiência em primeira mão e valor; remova ou melhore as páginas de baixa qualidade.'
         confidence: 8
         reference:
           - docs/2-global-engines/1-google-seo/en.md

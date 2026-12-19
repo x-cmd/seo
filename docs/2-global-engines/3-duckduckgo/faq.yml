@@ -4,14 +4,35 @@ data:
   - name:
       en: overview
       cn: 概览
+      de: 'Überblick'
+      es: 'Descripción general'
+      ja: '概要'
+      ko: '개요'
+      pl: 'Przegląd'
+      pt-br: 'Visão geral'
+      pt-pt: 'Visão geral'
     qa:
       - id: what-is-duckduckgo
         question:
           en: What is DuckDuckGo?
           cn: 什么是 DuckDuckGo？
+          de: 'Was ist DuckDuckGo?'
+          es: '¿Qué es DuckDuckGo?'
+          ja: 'DuckDuckGo とは何ですか?'
+          ko: 'DuckDuckGo란 무엇인가요?'
+          pl: 'Czym jest DuckDuckGo?'
+          pt-br: 'O que é o DuckDuckGo?'
+          pt-pt: 'O que é o DuckDuckGo?'
         answer:
           en: A privacy-focused search engine founded in 2008 by Gabriel Weinberg. ~0.7% global search market in 2026. Mostly backed by Bing's index; runs its own DuckDuckBot crawler for select verticals; ships DuckAssist + AI Chat.
           cn: 2008 年由 Gabriel Weinberg 创立的注重隐私的搜索引擎。2026 年全球搜索市场约 0.7%。主要由 Bing 索引支撑；为部分垂类运行自己的 DuckDuckBot 爬虫；提供 DuckAssist + AI Chat。
+          de: 'Eine auf Privatsphäre ausgerichtete Suchmaschine, 2008 von Gabriel Weinberg gegründet. Marktanteil an der weltweiten Suche 2026: etwa 0,7 %. Stützt sich überwiegend auf den Bing-Index, betreibt für ausgewählte Bereiche einen eigenen Crawler (DuckDuckBot) und bietet DuckAssist + AI Chat.'
+          es: 'Un buscador centrado en la privacidad fundado en 2008 por Gabriel Weinberg. Tiene alrededor del 0,7 % del mercado mundial de búsqueda en 2026. Se apoya sobre todo en el índice de Bing, usa su propio rastreador DuckDuckBot para algunas verticales y ofrece DuckAssist + AI Chat.'
+          ja: 'プライバシー重視の検索エンジンで、2008 年に Gabriel Weinberg 氏が創業しました。2026 年の世界の検索シェアは約 0.7% です。インデックスの大半は Bing のものを利用しており、一部の分野では独自のクローラー DuckDuckBot を運用し、DuckAssist と AI Chat も提供しています。'
+          ko: '개인정보 보호에 중점을 둔 검색 엔진으로, 2008년 Gabriel Weinberg가 설립했습니다. 2026년 전 세계 검색 점유율은 약 0.7%입니다. 색인은 대부분 Bing에 의존하며, 일부 버티컬에서는 자체 크롤러인 DuckDuckBot을 운영하고, DuckAssist와 AI Chat을 제공합니다.'
+          pl: 'Wyszukiwarka stawiająca na prywatność, założona w 2008 r. przez Gabriela Weinberga. W 2026 r. ma ok. 0,7% światowego rynku wyszukiwania. Opiera się głównie na indeksie Binga, dla wybranych obszarów używa własnego robota indeksującego DuckDuckBot i oferuje DuckAssist + AI Chat.'
+          pt-br: 'Um mecanismo de busca focado em privacidade, fundado em 2008 por Gabriel Weinberg. Tem cerca de 0,7% do mercado global de busca em 2026. Usa principalmente o índice do Bing, roda o próprio rastreador DuckDuckBot para algumas verticais e oferece DuckAssist + AI Chat.'
+          pt-pt: 'Um motor de pesquisa focado na privacidade, fundado em 2008 por Gabriel Weinberg. Tem cerca de 0,7 % do mercado mundial de pesquisa em 2026. Assenta sobretudo no índice do Bing, usa o seu próprio rastreador DuckDuckBot em algumas verticais e disponibiliza o DuckAssist + AI Chat.'
         confidence: 9
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
@@ -21,9 +42,23 @@ data:
         question:
           en: How do I optimize for DuckDuckGo?
           cn: 如何为 DuckDuckGo 优化？
+          de: 'Wie optimiere ich für DuckDuckGo?'
+          es: '¿Cómo optimizo para DuckDuckGo?'
+          ja: 'DuckDuckGo 向けに最適化するにはどうすればよいですか?'
+          ko: 'DuckDuckGo에 맞춰 최적화하려면 어떻게 하나요?'
+          pl: 'Jak zoptymalizować witrynę pod DuckDuckGo?'
+          pt-br: 'Como otimizo para o DuckDuckGo?'
+          pt-pt: 'Como otimizo para o DuckDuckGo?'
         answer:
           en: "95% is Bing optimization. The DDG-specific 5%: Wikipedia presence for instant answers, privacy-friendly content, optimize Apple Maps for local SEO, allow DuckDuckBot in robots.txt."
           cn: 95% 是 Bing 优化。DDG 专属 5%：Wikipedia 存在带来即时答案、注重隐私的内容、为本地 SEO 优化 Apple Maps、允许 DuckDuckBot 在 robots.txt。
+          de: '95 % davon ist Bing-Optimierung. Die DDG-spezifischen 5 %: eine Wikipedia-Präsenz für Sofortantworten, datenschutzfreundliche Inhalte, Apple Maps für lokales SEO optimieren und DuckDuckBot in der robots.txt zulassen.'
+          es: 'El 95 % es optimización para Bing. El 5 % específico de DDG: presencia en Wikipedia para las respuestas instantáneas, contenido respetuoso con la privacidad, optimizar Apple Maps para el SEO local y permitir DuckDuckBot en robots.txt.'
+          ja: '95% は Bing 向けの最適化です。DDG 固有の 5% は、インスタントアンサー向けの Wikipedia への掲載、プライバシーに配慮したコンテンツ、ローカル SEO のための Apple マップの最適化、robots.txt での DuckDuckBot の許可です。'
+          ko: '95%는 Bing 최적화입니다. DDG 고유의 나머지 5%는 즉석 답변을 위한 Wikipedia 등재, 개인정보 보호에 친화적인 콘텐츠, 로컬 SEO를 위한 Apple 지도 최적화, robots.txt에서 DuckDuckBot 허용입니다.'
+          pl: '95% to optymalizacja pod Binga. Specyficzne dla DDG 5%: obecność w Wikipedii (odpowiedzi błyskawiczne), treści przyjazne prywatności, optymalizacja Apple Maps pod lokalne SEO i zezwolenie DuckDuckBotowi w pliku robots.txt.'
+          pt-br: '95% é otimização para o Bing. Os 5% específicos do DDG: presença na Wikipédia para respostas instantâneas, conteúdo que respeite a privacidade, otimizar o Apple Maps para o SEO local e permitir o DuckDuckBot no robots.txt.'
+          pt-pt: '95 % é otimização para o Bing. Os 5 % específicos do DDG: presença na Wikipédia para respostas instantâneas, conteúdo que respeite a privacidade, otimizar o Apple Maps para o SEO local e permitir o DuckDuckBot no robots.txt.'
         confidence: 8
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
@@ -31,14 +66,35 @@ data:
   - name:
       en: privacy
       cn: 隐私
+      de: 'Datenschutz'
+      es: 'Privacidad'
+      ja: 'プライバシー'
+      ko: '개인정보 보호'
+      pl: 'Prywatność'
+      pt-br: 'Privacidade'
+      pt-pt: 'Privacidade'
     qa:
       - id: why-privacy
         question:
           en: Why is DuckDuckGo privacy-focused?
           cn: 为什么 DuckDuckGo 注重隐私？
+          de: 'Warum legt DuckDuckGo den Fokus auf Privatsphäre?'
+          es: '¿Por qué DuckDuckGo se centra en la privacidad?'
+          ja: 'DuckDuckGo はなぜプライバシーを重視しているのですか?'
+          ko: 'DuckDuckGo는 왜 개인정보 보호에 중점을 두나요?'
+          pl: 'Dlaczego DuckDuckGo stawia na prywatność?'
+          pt-br: 'Por que o DuckDuckGo é focado em privacidade?'
+          pt-pt: 'Porque é que o DuckDuckGo é focado na privacidade?'
         answer:
           en: No `referer` header leaks (clicks don't carry search query); no search history stored; no cookies; no IP address logged; no personalization / filter bubble.
           cn: 没有 referer 头泄漏（点击不携带搜索词）；不存储搜索历史；没有 cookie；不记录 IP；没有个性化 / 过滤气泡。
+          de: 'Kein Leak über den `referer`-Header (Klicks übertragen die Suchanfrage nicht); kein Suchverlauf; keine Cookies; keine Speicherung von IP-Adressen; keine Personalisierung / Filterblase.'
+          es: 'Sin filtración del encabezado `referer` (los clics no transmiten la consulta de búsqueda); sin historial de búsqueda; sin cookies; sin registro de direcciones IP; sin personalización ni burbuja de filtros.'
+          ja: '`referer` ヘッダーによる漏えいがなく(クリックしても検索クエリは渡されません)、検索履歴の保存、Cookie、IP アドレスの記録、パーソナライズ(フィルターバブル)もありません。'
+          ko: '`referer` 헤더 유출이 없고(클릭해도 검색어가 전달되지 않음), 검색 기록 저장, 쿠키, IP 주소 로그, 개인화(필터 버블)도 없습니다.'
+          pl: 'Brak wycieku przez nagłówek `referer` (kliknięcia nie przekazują zapytania); brak zapisywania historii wyszukiwania; brak plików cookie; brak logowania adresów IP; brak personalizacji i bańki filtrującej.'
+          pt-br: 'Sem vazamento do cabeçalho `referer` (os cliques não carregam a consulta de pesquisa); sem histórico de pesquisa; sem cookies; sem registro de endereço IP; sem personalização nem bolha de filtro.'
+          pt-pt: 'Sem fuga do cabeçalho `referer` (os cliques não transportam a pesquisa efetuada); sem histórico de pesquisa; sem cookies; sem registo do endereço IP; sem personalização nem bolha de filtro.'
         confidence: 9
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
@@ -47,9 +103,23 @@ data:
         question:
           en: How do I track DuckDuckGo traffic?
           cn: 如何追踪 DuckDuckGo 流量？
+          de: 'Wie verfolge ich den Traffic von DuckDuckGo?'
+          es: '¿Cómo hago el seguimiento del tráfico de DuckDuckGo?'
+          ja: 'DuckDuckGo からのトラフィックはどう計測しますか?'
+          ko: 'DuckDuckGo 트래픽은 어떻게 추적하나요?'
+          pl: 'Jak śledzić ruch z DuckDuckGo?'
+          pt-br: 'Como acompanho o tráfego do DuckDuckGo?'
+          pt-pt: 'Como acompanho o tráfego do DuckDuckGo?'
         answer:
           en: Hard — no referer keyword, no UA snippet. Estimate via analytics by source/medium, server logs matching known DDG crawler IPs, or user surveys. In practice, DDG traffic is small but high-quality.
           cn: 难 —— 没有 referer 关键词，没有 UA 片段。按 source/medium 分析、服务器日志匹配已知 DDG 爬虫 IP、用户调查来估计。实际 DDG 流量小但质量高。
+          de: 'Schwierig – es gibt kein Keyword im Referer und keinen UA-Hinweis. Schätze ihn über die Analytics-Auswertung nach Quelle/Medium, Server-Logs mit bekannten DDG-Crawler-IPs oder Nutzerumfragen. In der Praxis ist der DDG-Traffic klein, aber hochwertig.'
+          es: 'Es difícil: no hay palabra clave en el referer ni pista en el UA. Estímalo con la analítica por fuente/medio, con los logs del servidor que coincidan con IP conocidas de rastreadores de DDG o con encuestas a usuarios. En la práctica, el tráfico de DDG es pequeño pero de alta calidad.'
+          ja: '難しいです。リファラーに検索キーワードは含まれず、UA にも手がかりがありません。アナリティクスの参照元/メディア別の集計、既知の DDG クローラー IP と照合したサーバーログ、ユーザーアンケートなどで推定します。実際のところ、DDG のトラフィックは少量ですが質の高いものです。'
+          ko: '어렵습니다. 리퍼러에 검색어가 없고 UA에도 단서가 없습니다. 애널리틱스의 소스/매체별 집계, 알려진 DDG 크롤러 IP와 대조한 서버 로그, 사용자 설문 등으로 추정하세요. 실제로 DDG 트래픽은 규모는 작지만 품질이 높습니다.'
+          pl: 'To trudne – w refererze nie ma słowa kluczowego, a w UA brak wskazówek. Szacuj go na podstawie analityki (źródło/medium), logów serwera z dopasowaniem do znanych adresów IP robotów DDG lub ankiet wśród użytkowników. W praktyce ruch z DDG jest niewielki, ale wysokiej jakości.'
+          pt-br: 'É difícil: não há palavra-chave no referer nem pista no UA. Estime pela análise de origem/mídia, pelos logs do servidor com IPs conhecidos de rastreadores do DDG ou por pesquisas com usuários. Na prática, o tráfego do DDG é pequeno, mas de alta qualidade.'
+          pt-pt: 'É difícil: não há palavra-chave no referer nem pista no UA. Estime através da análise por origem/meio, dos registos do servidor com IP de rastreadores conhecidos do DDG ou de inquéritos aos utilizadores. Na prática, o tráfego do DDG é reduzido, mas de elevada qualidade.'
         confidence: 8
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
@@ -57,14 +127,35 @@ data:
   - name:
       en: technical
       cn: 技术
+      de: 'Technik'
+      es: 'Aspectos técnicos'
+      ja: '技術'
+      ko: '기술'
+      pl: 'Aspekty techniczne'
+      pt-br: 'Técnico'
+      pt-pt: 'Técnico'
     qa:
       - id: duckduckbot
         question:
           en: What is DuckDuckBot?
           cn: 什么是 DuckDuckBot？
+          de: 'Was ist DuckDuckBot?'
+          es: '¿Qué es DuckDuckBot?'
+          ja: 'DuckDuckBot とは何ですか?'
+          ko: 'DuckDuckBot이란 무엇인가요?'
+          pl: 'Czym jest DuckDuckBot?'
+          pt-br: 'O que é o DuckDuckBot?'
+          pt-pt: 'O que é o DuckDuckBot?'
         answer:
           en: DuckDuckGo's web crawler. Mostly used for Wikipedia updates, open data sources (OpenStreetMap, Wikidata), and link validation. Most DDG web results come via Bingbot, not DuckDuckBot.
           cn: DuckDuckGo 的网页爬虫。主要用于 Wikipedia 更新、开源数据源（OpenStreetMap、Wikidata）和链接验证。大多数 DDG 网页结果来自 Bingbot 而非 DuckDuckBot。
+          de: 'Der Web-Crawler von DuckDuckGo. Er wird hauptsächlich für Wikipedia-Updates, offene Datenquellen (OpenStreetMap, Wikidata) und die Linkprüfung eingesetzt. Die meisten DDG-Webergebnisse stammen von Bingbot, nicht von DuckDuckBot.'
+          es: 'El rastreador web de DuckDuckGo. Se usa sobre todo para actualizaciones de Wikipedia, fuentes de datos abiertos (OpenStreetMap, Wikidata) y validación de enlaces. La mayoría de los resultados web de DDG proceden de Bingbot, no de DuckDuckBot.'
+          ja: 'DuckDuckGo のウェブクローラーです。主に Wikipedia の更新、オープンデータ(OpenStreetMap、Wikidata)、リンクの検証に使われます。DDG のウェブ検索結果の大半は DuckDuckBot ではなく Bingbot 経由で提供されています。'
+          ko: 'DuckDuckGo의 웹 크롤러입니다. 주로 Wikipedia 업데이트, 오픈 데이터 소스(OpenStreetMap, Wikidata), 링크 검증에 쓰입니다. DDG 웹 검색 결과의 대부분은 DuckDuckBot이 아니라 Bingbot을 통해 제공됩니다.'
+          pl: 'Robot indeksujący DuckDuckGo. Służy głównie do aktualizacji z Wikipedii, otwartych źródeł danych (OpenStreetMap, Wikidata) i weryfikacji linków. Większość wyników DDG pochodzi z Bingbota, a nie z DuckDuckBota.'
+          pt-br: 'O rastreador web do DuckDuckGo. É usado principalmente para atualizações da Wikipédia, fontes de dados abertos (OpenStreetMap, Wikidata) e validação de links. A maioria dos resultados web do DDG vem do Bingbot, não do DuckDuckBot.'
+          pt-pt: 'O rastreador web do DuckDuckGo. É usado sobretudo para atualizações da Wikipédia, fontes de dados abertos (OpenStreetMap, Wikidata) e validação de ligações. A maioria dos resultados web do DDG provém do Bingbot, não do DuckDuckBot.'
         confidence: 9
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
@@ -73,9 +164,23 @@ data:
         question:
           en: How do I do local SEO on DuckDuckGo?
           cn: 如何在 DuckDuckGo 上做本地 SEO？
+          de: 'Wie betreibe ich lokales SEO bei DuckDuckGo?'
+          es: '¿Cómo hago SEO local en DuckDuckGo?'
+          ja: 'DuckDuckGo でローカル SEO を行うにはどうすればよいですか?'
+          ko: 'DuckDuckGo에서 로컬 SEO는 어떻게 하나요?'
+          pl: 'Jak prowadzić lokalne SEO w DuckDuckGo?'
+          pt-br: 'Como faço SEO local no DuckDuckGo?'
+          pt-pt: 'Como faço SEO local no DuckDuckGo?'
         answer:
           en: DuckDuckGo Maps uses Apple Maps, not Google Maps. Optimize for Apple Maps via Apple Business Connect (businessconnect.apple.com) — claim your business, fill out the profile, encourage reviews.
           cn: DuckDuckGo Maps 用 Apple Maps 而非 Google Maps。通过 Apple Business Connect（businessconnect.apple.com）为 Apple Maps 优化——认领你的商家、填写资料、鼓励评论。
+          de: 'DuckDuckGo Maps nutzt Apple Maps, nicht Google Maps. Optimiere über Apple Business Connect (businessconnect.apple.com) für Apple Maps: Beanspruche dein Unternehmen, fülle das Profil aus und ermutige Kunden zu Bewertungen.'
+          es: 'DuckDuckGo Maps usa Apple Maps, no Google Maps. Optimiza para Apple Maps mediante Apple Business Connect (businessconnect.apple.com): reclama tu negocio, completa el perfil y fomenta las reseñas.'
+          ja: 'DuckDuckGo マップは Google マップではなく Apple マップを使っています。Apple Business Connect(businessconnect.apple.com)で Apple マップ向けに最適化しましょう。ビジネスを登録(オーナー確認)し、プロフィールを入力して、レビューの投稿を促します。'
+          ko: 'DuckDuckGo 지도는 Google 지도가 아니라 Apple 지도를 사용합니다. Apple Business Connect(businessconnect.apple.com)를 통해 Apple 지도에 맞춰 최적화하세요. 비즈니스를 등록하고, 프로필을 채우고, 리뷰를 유도합니다.'
+          pl: 'DuckDuckGo Maps korzysta z Apple Maps, a nie z Map Google. Zoptymalizuj wizytówkę w Apple Maps przez Apple Business Connect (businessconnect.apple.com): przejmij firmę, uzupełnij profil i zachęcaj do wystawiania opinii.'
+          pt-br: 'O DuckDuckGo Maps usa o Apple Maps, não o Google Maps. Otimize para o Apple Maps pelo Apple Business Connect (businessconnect.apple.com): reivindique sua empresa, preencha o perfil e incentive avaliações.'
+          pt-pt: 'O DuckDuckGo Maps usa o Apple Maps, não o Google Maps. Otimize para o Apple Maps através do Apple Business Connect (businessconnect.apple.com): reivindique a sua empresa, preencha o perfil e incentive avaliações.'
         confidence: 8
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
@@ -84,9 +189,23 @@ data:
         question:
           en: Does IndexNow cover DuckDuckGo?
           cn: IndexNow 覆盖 DuckDuckGo 吗？
+          de: 'Deckt IndexNow auch DuckDuckGo ab?'
+          es: '¿IndexNow cubre DuckDuckGo?'
+          ja: 'IndexNow は DuckDuckGo にも対応していますか?'
+          ko: 'IndexNow는 DuckDuckGo도 지원하나요?'
+          pl: 'Czy IndexNow obejmuje DuckDuckGo?'
+          pt-br: 'O IndexNow cobre o DuckDuckGo?'
+          pt-pt: 'O IndexNow abrange o DuckDuckGo?'
         answer:
           en: Yes — indirectly via Bing. DDG web search runs on Bing's index; IndexNow submissions are picked up automatically.
           cn: 是的 —— 经 Bing 间接。DDG 网页搜索跑在 Bing 索引上；IndexNow 提交自动被抓取。
+          de: 'Ja, indirekt über Bing. Die DDG-Websuche läuft auf dem Bing-Index; IndexNow-Übermittlungen werden automatisch übernommen.'
+          es: 'Sí, de forma indirecta a través de Bing. La búsqueda web de DDG funciona con el índice de Bing; los envíos de IndexNow se recogen automáticamente.'
+          ja: 'はい、Bing 経由で間接的に対応しています。DDG のウェブ検索は Bing のインデックスで動いているため、IndexNow で送信した内容は自動的に反映されます。'
+          ko: '네, Bing을 통해 간접적으로 지원합니다. DDG 웹 검색은 Bing 색인을 사용하므로 IndexNow로 제출한 내용이 자동으로 반영됩니다.'
+          pl: 'Tak, pośrednio przez Binga. Wyszukiwanie internetowe DDG działa na indeksie Binga, więc zgłoszenia IndexNow są przejmowane automatycznie.'
+          pt-br: 'Sim, indiretamente via Bing. A pesquisa web do DDG roda no índice do Bing; os envios via IndexNow são captados automaticamente.'
+          pt-pt: 'Sim, indiretamente através do Bing. A pesquisa web do DDG assenta no índice do Bing; as submissões via IndexNow são recolhidas automaticamente.'
         confidence: 8
         reference:
           - docs/2-global-engines/3-duckduckgo/en.md
